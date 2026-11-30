@@ -1,0 +1,243 @@
+{
+  "schema_version": 3,
+  "massif": "Couserans",
+  "bulletin": {
+    "id": 69,
+    "issued_at": "2026-11-29T16:00:00",
+    "valid_until": "2026-11-30T18:00:00",
+    "amended": false
+  },
+  "evalbra": {
+    "risk": {
+      "max_level": 1,
+      "comment": "Indice de risque faible.",
+      "spontaneous": "Peu probables.",
+      "triggered": "Peu probables, ou rares structures de plaques résiduelles en versants froids d'altitude.",
+      "notice": null,
+      "vigilance": null,
+      "localization": {
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
+        "zones": [
+          {
+            "id": "zone1",
+            "loc": null,
+            "risk": 1,
+            "evolution_to": null,
+            "position": null
+          }
+        ]
+      },
+      "pictogram": {
+        "template": "mf_mountain_risk_v1",
+        "split": {
+          "axis": null,
+          "label": null
+        },
+        "zones": {
+          "center": {
+            "text": "1",
+            "risk": 1,
+            "evolution_to": null
+          }
+        }
+      },
+      "j2": {
+        "max_level": 1,
+        "date": "2026-12-01",
+        "label": "Indice de risque faible",
+        "comment": "Pas d'évolution du risque envisagée.",
+        "trend": "steady"
+      }
+    },
+    "dangerous_aspects": {
+      "aspects": {
+        "N": false,
+        "NE": false,
+        "E": false,
+        "SE": false,
+        "S": false,
+        "SW": false,
+        "W": false,
+        "NW": false
+      },
+      "comment": null,
+      "icon_key": "rose-aspects",
+      "image": {
+        "filename": "BRA_69_COUSERANS_rose-pentes.png",
+        "content_type": "image/png"
+      }
+    },
+    "sat": {
+      "primary": 6,
+      "secondary": 6,
+      "labels": {
+        "6": "Pas de situation prédominante"
+      },
+      "icon_key": "sat-6"
+    },
+    "precip_cumulated": {
+      "reference_altitude_m": 1800,
+      "fresh_snow_24h": [
+        {
+          "date": "2026-11-26",
+          "min_cm": 10,
+          "max_cm": 15
+        },
+        {
+          "date": "2026-11-27",
+          "min_cm": 6,
+          "max_cm": 12,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-28",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-29",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "min_cm": 0,
+          "max_cm": 1,
+          "rain_mm": 5.0
+        },
+        {
+          "date": "2026-12-01",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        }
+      ],
+      "totals": {
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 1
+      },
+      "icon_key": "snowfall"
+    },
+    "stability": {
+      "title": "Enneigement modeste et manteau neigeux bien stabilisé.",
+      "text": "Enneigement modeste et manteau neigeux bien stabilisé.\n\nLe manteau neigeux commence à se stabiliser. Dans les versants ombragés, le risque de plaque devient faible, et au soleil, l'humidification récente limite l'activité en neige humide.\n\nDéclenchements provoqués :\nPeu probables, ou rare plaque formée par le vent dans les versants à l'ombre au-dessus de 2000m (taille 1 au maximum).\n Observables : indices de transport de neige par le vent.\n\nDéparts spontanés :\nPeu probables car l'humidification en versants ensoleillés est déjà effective en profondeur et jusqu'aux sommets depuis plusieurs jours. Des boulettes voire de très rares coulées (taille 1) sont possibles au soleil dans les pentes raides et près des rochers, pouvant éventuellement déstabiliser un skieur.",
+      "sections": null,
+      "icon_key": "stability"
+    },
+    "snow_quality": {
+      "text": "Enneigement : La montagne garde un peu de son aspect hivernal même si les récentes chutes de neige ont fondu au soleil dans les versants sud et ouest peu garnis. Les épaisseurs sont encore maigres et ne masquent pas encore bien les rochers : la neige récente repose sur une sous-couche à partir de 2000/2200 m en versants nord. Seules des pentes herbeuses et quelques couloirs ombragés sont pour l'instant skiables. \n \nQualité de la neige : Lundi matin on retrouve une très fine couche de neige fraîche au-dessus de 2000m, surplombant de la neige récente encore froide en versants nord, et au-dessus d'une croûte dans les versants ensoleillés. Plus en altitude et en se rapprochant des crêtes et sommets, elle est souvent compacte car travaillée par le vent qui a accompagné les chutes de neige. Le vent modéré d'Ouest à déjà créé des disparités avec les versants ouest et les crêtes et sommets qui restent souvent dégarnis.",
+      "icon_key": "snow-quality"
+    },
+    "weather": {
+      "comment": "Mer de nuages vers 2200m en matinée, régressant au fil des heures.",
+      "wind_altitudes_m": [
+        2000,
+        3000
+      ],
+      "periods": [
+        {
+          "time": "2026-11-30T06:00:00",
+          "sky": 81,
+          "iso0_m": 2100,
+          "rain_snow_m": 1600,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-11-30T12:00:00",
+          "sky": 7,
+          "iso0_m": 2400,
+          "rain_snow_m": null,
+          "cloud_sea_m": 2200,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-11-30T18:00:00",
+          "sky": 0,
+          "iso0_m": 2700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-01T00:00:00",
+          "sky": 1,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 10
+            }
+          ]
+        }
+      ]
+    },
+    "snowpack": {
+      "date": "2026-11-29",
+      "limits_m": {
+        "north": 1400,
+        "south": 1500
+      },
+      "levels_cm": [
+        {
+          "alt_m": 1500,
+          "N": 7,
+          "S": 7
+        },
+        {
+          "alt_m": 2000,
+          "N": 20,
+          "S": 20
+        },
+        {
+          "alt_m": 2500,
+          "N": 25,
+          "S": 25
+        }
+      ],
+      "icon_key": "snowpack",
+      "image": {
+        "filename": "BRA_69_COUSERANS_montagne-enneigement.png",
+        "content_type": "image/png"
+      }
+    }
+  }
+}

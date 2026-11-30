@@ -1,0 +1,243 @@
+{
+  "schema_version": 3,
+  "massif": "Chartreuse",
+  "bulletin": {
+    "id": 7,
+    "issued_at": "2026-11-29T15:00:00",
+    "valid_until": "2026-11-30T18:00:00",
+    "amended": false
+  },
+  "evalbra": {
+    "risk": {
+      "max_level": 1,
+      "comment": "Indice de risque faible.",
+      "spontaneous": "Peu probable, ou rare avalanche de glissement en pentes herbeuses ? (Fissures de reptation parfois visibles)",
+      "triggered": "Peu probable, ou rare coulée humide ponctuelle sous les skis",
+      "notice": null,
+      "vigilance": null,
+      "localization": {
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
+        "zones": [
+          {
+            "id": "zone1",
+            "loc": null,
+            "risk": 1,
+            "evolution_to": null,
+            "position": null
+          }
+        ]
+      },
+      "pictogram": {
+        "template": "mf_mountain_risk_v1",
+        "split": {
+          "axis": null,
+          "label": null
+        },
+        "zones": {
+          "center": {
+            "text": "1",
+            "risk": 1,
+            "evolution_to": null
+          }
+        }
+      },
+      "j2": {
+        "max_level": 1,
+        "date": "2026-12-01",
+        "label": "Indice de risque faible",
+        "comment": "Pas de changement. Plutôt un meilleur regel nocturne. tassement/stabilisation progressive",
+        "trend": "steady"
+      }
+    },
+    "dangerous_aspects": {
+      "aspects": {
+        "N": false,
+        "NE": false,
+        "E": false,
+        "SE": false,
+        "S": false,
+        "SW": false,
+        "W": false,
+        "NW": false
+      },
+      "comment": "Rares, fissurées ?",
+      "icon_key": "rose-aspects",
+      "image": {
+        "filename": "BRA_7_CHARTREUSE_rose-pentes.png",
+        "content_type": "image/png"
+      }
+    },
+    "sat": {
+      "primary": 5,
+      "secondary": null,
+      "labels": {
+        "5": "Avalanches de glissement"
+      },
+      "icon_key": "sat-5"
+    },
+    "precip_cumulated": {
+      "reference_altitude_m": 1800,
+      "fresh_snow_24h": [
+        {
+          "date": "2026-11-26",
+          "min_cm": 28,
+          "max_cm": 33
+        },
+        {
+          "date": "2026-11-27",
+          "min_cm": 5,
+          "max_cm": 8,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-28",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-29",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        }
+      ],
+      "totals": {
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 0
+      },
+      "icon_key": "snowfall"
+    },
+    "stability": {
+      "title": "MANTEAU SE STABILISANT ... RARE AVALANCHE DE GLISSEMENT,  AU TERRAIN  (EN PENTE HERBEUSE) ?",
+      "text": "MANTEAU SE STABILISANT ... RARE AVALANCHE DE GLISSEMENT,  AU TERRAIN  (EN PENTE HERBEUSE) ?\n\nLe manteau se stabilise en Chartreuse.  Au soleil, des coulées spontanées se sont déjà produites.\nDéparts spontanés :\nPeu d'activité attendue  lundi. On attendrait plutôt une rare avalanche de glissement (au terrain), en pentes herbeuses (de taille petite à moyenne). Phénomène possible à toute heure. Des fissures de reptation sont parfois visibles. \nEn faces Sud raides, rare coulée humide possible lors d'éclaircie, près des rochers. Des coulées se sont déjà produites, la neige commence à se transformer.\n\nDéclenchements provoqués :\nPeu probable, ou rare coulée humide sous les skis. En face Nord d'altitude le risque de plaque (de surface) devient faible.\n\nIndices de terrain : alternance secteurs pelés/accumulés, neige sèche  cartonnée/durcie en surface.",
+      "sections": null,
+      "icon_key": "stability"
+    },
+    "snow_quality": {
+      "text": "Qualification de l'enneigement :  L'enneigement est faible en moyenne montagne, puis devient assez bon au dessus de 1600/1800m, dans les combes.\nLimites skiables : Vers 1500/1600m, en clairières et alpages (hors sapins)...\n\nQualité de la neige : Neige souvent croutée, seulement poudreuse  en combes Nord d'altitude. A proximité des crêtes, en faces Ouest, neige très travaillée, des secteurs dégarnis, durcis. En plein Sud raide neige en partie transformée par le redoux. Lundi matin, regel de surface, puis lors d'éclaircies, possible humidification locale.",
+      "icon_key": "snow-quality"
+    },
+    "weather": {
+      "comment": "Léger regel lundi matin. Lundi nuageux sur l'Ouest du massif, des éclaircies côté Grésivaudan.",
+      "wind_altitudes_m": [
+        1500,
+        2000
+      ],
+      "periods": [
+        {
+          "time": "2026-11-30T06:00:00",
+          "sky": 3,
+          "iso0_m": 2100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 20
+            },
+            {
+              "dir": "NE",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-11-30T12:00:00",
+          "sky": 2,
+          "iso0_m": 2100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-11-30T18:00:00",
+          "sky": 3,
+          "iso0_m": 2400,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 5
+            },
+            {
+              "dir": "NE",
+              "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-12-01T00:00:00",
+          "sky": 7,
+          "iso0_m": 2300,
+          "rain_snow_m": null,
+          "cloud_sea_m": 1600,
+          "wind": [
+            {
+              "dir": "E",
+              "kmh": 5
+            },
+            {
+              "dir": "O",
+              "kmh": 5
+            }
+          ]
+        }
+      ]
+    },
+    "snowpack": {
+      "date": "2026-11-29",
+      "limits_m": {
+        "north": 1300,
+        "south": 1500
+      },
+      "levels_cm": [
+        {
+          "alt_m": 1000,
+          "N": 0,
+          "S": 0
+        },
+        {
+          "alt_m": 1500,
+          "N": 25,
+          "S": 10
+        },
+        {
+          "alt_m": 2000,
+          "N": 70,
+          "S": 55
+        }
+      ],
+      "icon_key": "snowpack",
+      "image": {
+        "filename": "BRA_7_CHARTREUSE_montagne-enneigement.png",
+        "content_type": "image/png"
+      }
+    }
+  }
+}

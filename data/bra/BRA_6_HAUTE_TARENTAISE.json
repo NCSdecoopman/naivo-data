@@ -1,0 +1,257 @@
+{
+  "schema_version": 3,
+  "massif": "Haute-Tarentaise",
+  "bulletin": {
+    "id": 6,
+    "issued_at": "2026-11-29T16:00:00",
+    "valid_until": "2026-11-30T18:00:00",
+    "amended": false
+  },
+  "evalbra": {
+    "risk": {
+      "max_level": 2,
+      "comment": "Au-dessus de 1800m indice de risque limité, plus bas indice faible.",
+      "spontaneous": "rares avalanches de glissement.",
+      "triggered": "encore quelques plaques en neige ventée, plus probables en haute montagne.",
+      "notice": null,
+      "vigilance": null,
+      "localization": {
+        "type": "altitude",
+        "threshold_m": 1800,
+        "split_axis": "horizontal",
+        "split_label": "1800m",
+        "zones": [
+          {
+            "id": "zone1",
+            "loc": "<1800",
+            "risk": 1,
+            "evolution_to": null,
+            "position": "bottom"
+          },
+          {
+            "id": "zone2",
+            "loc": ">1800",
+            "risk": 2,
+            "evolution_to": null,
+            "position": "top"
+          }
+        ]
+      },
+      "pictogram": {
+        "template": "mf_mountain_risk_v1",
+        "split": {
+          "axis": "horizontal",
+          "label": "1800m"
+        },
+        "zones": {
+          "bottom": {
+            "text": "1",
+            "risk": 1,
+            "evolution_to": null
+          },
+          "top": {
+            "text": "2",
+            "risk": 2,
+            "evolution_to": null
+          }
+        }
+      },
+      "j2": {
+        "max_level": 2,
+        "date": "2026-12-01",
+        "label": "Indice de risque limité",
+        "comment": "Mardi, magnifique journée sans un nuage ou presque en montagne. La stabilisation se poursuit, les plaques se font de plus en plus rares.",
+        "trend": "steady"
+      }
+    },
+    "dangerous_aspects": {
+      "aspects": {
+        "N": true,
+        "NE": true,
+        "E": true,
+        "SE": true,
+        "S": true,
+        "SW": true,
+        "W": true,
+        "NW": true
+      },
+      "comment": null,
+      "icon_key": "rose-aspects",
+      "image": {
+        "filename": "BRA_6_HAUTE_TARENTAISE_rose-pentes.png",
+        "content_type": "image/png"
+      }
+    },
+    "sat": {
+      "primary": 2,
+      "secondary": 3,
+      "labels": {
+        "2": "Neige ventée",
+        "3": "Couche fragile persistante"
+      },
+      "icon_key": "sat-2"
+    },
+    "precip_cumulated": {
+      "reference_altitude_m": 1800,
+      "fresh_snow_24h": [
+        {
+          "date": "2026-11-26",
+          "min_cm": 3,
+          "max_cm": 3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "min_cm": 1,
+          "max_cm": 3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-28",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-29",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "min_cm": 0,
+          "max_cm": 1,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-01",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        }
+      ],
+      "totals": {
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 1
+      },
+      "icon_key": "snowfall"
+    },
+    "stability": {
+      "title": "MANTEAU PLUTÔT STABLE, ENCORE QUELQUES PLAQUES TEMPORAIRES PERDANT EN RÉACTIVITÉ.",
+      "text": "MANTEAU PLUTÔT STABLE, ENCORE QUELQUES PLAQUES TEMPORAIRES PERDANT EN RÉACTIVITÉ.\n\nDéclenchements provoqués : encore quelques plaques en neige ventée au-dessus de 1800 m. Ces plaques deviennent de moins en moins réactives au fil des jours (instabilités temporaires). Globalement, le vent ayant soufflé plus fort à haute altitude, les accumulations pourront être plus épaisses et moins localisées au fur et à mesure qu'on gagnera en altitude durant sa sortie. Les cassures restent généralement modérées, 20-40 cm, donnant des avalanches de taille moyenne (2). Observables : accumulations, fissure devant les skis, neige soudainement plus dense ou dure, traces de transport par le vent.\nDe plus, au-delà de 2800 m, une couche fragile persistante (grains anguleux) est présente à la base du manteau neigeux, de préférence en secteur nord. Cette couche semble désormais difficilement sollicitable par des skieurs étant donné la profondeur du manteau neigeux. Cependant, en cas de déclenchement (via un départ en cascade par exemple), l'avalanche qui en résulte sera grande (taille 3) avec une cassure pouvant atteindre plusieurs mètres. \n\nDéparts spontanés : rares avalanches de glissement (plaque de fond), plutôt sous 2500 m mais parfois plus haut en sud. Uniquement sur terrain raide propice : herbe ou dalles rocheuses. Max taille 2.\n\nAutres : \n- rares petits départs ponctuels dans les pentes raides au soleil à la mi-journée (boulettes ou taille 1 au pire).\n- corniches toutes récentes et par endroit déjà assez imposantes qui pourraient céder à votre passage.",
+      "sections": null,
+      "icon_key": "stability"
+    },
+    "snow_quality": {
+      "text": "Enneigement : globalement très bon pour la saison à toutes altitudes.\n\nLimite skiable : dès 1500/1600m pour trouver un enneigement faible mais continu. 1800 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : neige croutée le matin jusqu'à assez haute altitude en plein sud, encore généralement poudreuse en secteur nord.\nAu-dessus de la croute la neige va rester froide et toujours profonde dans les secteurs à l'abri du vent, plus dense et mieux portante dans les nombreux secteurs d'altitude qui ont été exposés au vent. Les crêtes et haut de pentes sont même parfois un peu dégarnis par le vent, notamment dans les secteurs frontaliers.\nSous le soleil, les pentes sud éventuellement croutées au matin vont ramollir en journée.",
+      "icon_key": "snow-quality"
+    },
+    "weather": {
+      "comment": "Ciel encore bien chargé à l'aube puis se dégageant rapidement : le soleil règne dès le milieu de matinée.",
+      "wind_altitudes_m": [
+        2500,
+        3500
+      ],
+      "periods": [
+        {
+          "time": "2026-11-30T06:00:00",
+          "sky": 4,
+          "iso0_m": 2000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 10
+            },
+            {
+              "dir": "O",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-11-30T12:00:00",
+          "sky": 1,
+          "iso0_m": 2200,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "E",
+              "kmh": 5
+            },
+            {
+              "dir": "NE",
+              "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-11-30T18:00:00",
+          "sky": 0,
+          "iso0_m": 2300,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-12-01T00:00:00",
+          "sky": 0,
+          "iso0_m": 2300,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 10
+            }
+          ]
+        }
+      ]
+    },
+    "snowpack": {
+      "date": "2026-11-29",
+      "limits_m": {
+        "north": 1300,
+        "south": 1400
+      },
+      "levels_cm": [
+        {
+          "alt_m": 1500,
+          "N": 20,
+          "S": 15
+        },
+        {
+          "alt_m": 2000,
+          "N": 110,
+          "S": 90
+        },
+        {
+          "alt_m": 2500,
+          "N": 120,
+          "S": 100
+        }
+      ],
+      "icon_key": "snowpack",
+      "image": {
+        "filename": "BRA_6_HAUTE_TARENTAISE_montagne-enneigement.png",
+        "content_type": "image/png"
+      }
+    }
+  }
+}

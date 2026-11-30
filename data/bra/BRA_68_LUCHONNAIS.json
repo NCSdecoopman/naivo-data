@@ -1,0 +1,244 @@
+{
+  "schema_version": 3,
+  "massif": "Luchonnais",
+  "bulletin": {
+    "id": 68,
+    "issued_at": "2026-11-29T16:00:00",
+    "valid_until": "2026-11-30T18:00:00",
+    "amended": false
+  },
+  "evalbra": {
+    "risk": {
+      "max_level": 1,
+      "comment": "Indice de risque faible.",
+      "spontaneous": "En neige humide au soleil",
+      "triggered": "Plaques en cours de stabilisation en altitude",
+      "notice": null,
+      "vigilance": null,
+      "localization": {
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
+        "zones": [
+          {
+            "id": "zone1",
+            "loc": null,
+            "risk": 1,
+            "evolution_to": null,
+            "position": null
+          }
+        ]
+      },
+      "pictogram": {
+        "template": "mf_mountain_risk_v1",
+        "split": {
+          "axis": null,
+          "label": null
+        },
+        "zones": {
+          "center": {
+            "text": "1",
+            "risk": 1,
+            "evolution_to": null
+          }
+        }
+      },
+      "j2": {
+        "max_level": 1,
+        "date": "2026-12-01",
+        "label": "Indice de risque faible",
+        "comment": "Lente stabilisation en alttude, peu d'activité spontanée",
+        "trend": "steady"
+      }
+    },
+    "dangerous_aspects": {
+      "aspects": {
+        "N": false,
+        "NE": false,
+        "E": false,
+        "SE": false,
+        "S": false,
+        "SW": false,
+        "W": false,
+        "NW": false
+      },
+      "comment": "Versants ombragés",
+      "icon_key": "rose-aspects",
+      "image": {
+        "filename": "BRA_68_LUCHONNAIS_rose-pentes.png",
+        "content_type": "image/png"
+      }
+    },
+    "sat": {
+      "primary": 2,
+      "secondary": null,
+      "labels": {
+        "2": "Neige ventée"
+      },
+      "icon_key": "sat-2"
+    },
+    "precip_cumulated": {
+      "reference_altitude_m": 1800,
+      "fresh_snow_24h": [
+        {
+          "date": "2026-11-26",
+          "min_cm": 7,
+          "max_cm": 15,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "min_cm": 4,
+          "max_cm": 8,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-28",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-29",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-11-30",
+          "min_cm": 0,
+          "max_cm": 2,
+          "rain_mm": 1.0
+        },
+        {
+          "date": "2026-12-01",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        }
+      ],
+      "totals": {
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 2
+      },
+      "icon_key": "snowfall"
+    },
+    "stability": {
+      "title": "Encore quelques plaques en altitude, humidification profonde plus bas",
+      "text": "Encore quelques plaques en altitude, humidification profonde plus bas\n\nDéclenchements provoqués : Les structures de plaques présentes au-dessus de 2200m en orientations ombragées (nord-est à nord-ouest) sont en cours de stabilisation mais certaines peuvent encore être déclenchables, probablement plutôt dans les expositions nord-est où les accumulations sont plus importantes. Elles ne peuvent engendrer le plus souvent qu'une avalanche de petite taille vu les faibles quantités en place.\n\nDéparts spontanés : Des départs sont attendus au fil de l'ensoleillement dans la neige très humide en particulier sous 2000m. Le faible enneigement dans les pentes ensoleillées limite les départs à une petite taille.",
+      "sections": null,
+      "icon_key": "stability"
+    },
+    "snow_quality": {
+      "text": "Enneigement : Débutant toujours vers 1400-1500m malgré la douceur des derniers jours\n\nQualité de la neige : Le manteau est humide, lundi matin il devrait être regelé en surface. En journée, il s'humidifie dans les pentes ensoleillées mais reste dur dans les versants nord. Pas de sous-couche, mais la neige en se tassant devient plus portante.\nAu-dessus de 1800 à 2000m, on peut trouver quelques centimètres de neige fraîche sur la vieille neige humide.",
+      "icon_key": "snow-quality"
+    },
+    "weather": {
+      "comment": "Nuages bas à l'entrée des vallées en tout début de journée, refluant rapidement. Températures en hausse, mais ambiance restant fraîche à l'ombre",
+      "wind_altitudes_m": [
+        2000,
+        3000
+      ],
+      "periods": [
+        {
+          "time": "2026-11-30T06:00:00",
+          "sky": 7,
+          "iso0_m": 2100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 5
+            },
+            {
+              "dir": "O",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-11-30T12:00:00",
+          "sky": 0,
+          "iso0_m": 2500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-11-30T18:00:00",
+          "sky": 0,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-12-01T00:00:00",
+          "sky": 6,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 20
+            }
+          ]
+        }
+      ]
+    },
+    "snowpack": {
+      "date": "2026-11-29",
+      "limits_m": {
+        "north": 1500,
+        "south": 1500
+      },
+      "levels_cm": [
+        {
+          "alt_m": 1500,
+          "N": 2,
+          "S": 2
+        },
+        {
+          "alt_m": 2000,
+          "N": 20,
+          "S": 15
+        },
+        {
+          "alt_m": 2500,
+          "N": 35,
+          "S": 30
+        }
+      ],
+      "icon_key": "snowpack",
+      "image": {
+        "filename": "BRA_68_LUCHONNAIS_montagne-enneigement.png",
+        "content_type": "image/png"
+      }
+    }
+  }
+}
