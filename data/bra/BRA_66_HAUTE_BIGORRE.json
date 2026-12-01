@@ -3,79 +3,67 @@
   "massif": "Haute-Bigorre",
   "bulletin": {
     "id": 66,
-    "issued_at": "2026-11-29T16:00:00",
-    "valid_until": "2026-11-30T18:00:00",
+    "issued_at": "2026-11-30T16:00:00",
+    "valid_until": "2026-12-01T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Au-dessus de 2200m indice de risque limité, plus bas indice faible.",
-      "spontaneous": "En neige humide au soleil",
-      "triggered": "Plaques en cours de stabilisation en altitude",
+      "max_level": 1,
+      "comment": "Indice de risque faible.",
+      "spontaneous": "quelques départs de faible ampleur plein sud en neige humide.",
+      "triggered": "Peu probables.",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "altitude",
-        "threshold_m": 2200,
-        "split_axis": "horizontal",
-        "split_label": "2200m",
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2200",
+            "loc": null,
             "risk": 1,
             "evolution_to": null,
-            "position": "bottom"
-          },
-          {
-            "id": "zone2",
-            "loc": ">2200",
-            "risk": 2,
-            "evolution_to": null,
-            "position": "top"
+            "position": null
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": "horizontal",
-          "label": "2200m"
+          "axis": null,
+          "label": null
         },
         "zones": {
-          "bottom": {
+          "center": {
             "text": "1",
             "risk": 1,
-            "evolution_to": null
-          },
-          "top": {
-            "text": "2",
-            "risk": 2,
             "evolution_to": null
           }
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2026-12-01",
-        "label": "Indice de risque limité",
-        "comment": "Lente stabilisation en alttude, peu d'activité spontanée",
+        "max_level": 1,
+        "date": "2026-12-02",
+        "label": "Indice de risque faible",
+        "comment": "Stationnaires.",
         "trend": "steady"
       }
     },
     "dangerous_aspects": {
       "aspects": {
-        "N": true,
-        "NE": true,
+        "N": false,
+        "NE": false,
         "E": false,
         "SE": false,
         "S": false,
         "SW": false,
         "W": false,
-        "NW": true
+        "NW": false
       },
-      "comment": "En altitude",
+      "comment": null,
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_66_HAUTE_BIGORRE_rose-pentes.png",
@@ -83,22 +71,16 @@
       }
     },
     "sat": {
-      "primary": 2,
+      "primary": 6,
       "secondary": null,
       "labels": {
-        "2": "Neige ventée"
+        "6": "Pas de situation prédominante"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-6"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-11-26",
-          "min_cm": 15,
-          "max_cm": 30,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-11-27",
           "min_cm": 8,
@@ -120,7 +102,7 @@
         {
           "date": "2026-11-30",
           "min_cm": 0,
-          "max_cm": 5,
+          "max_cm": 1,
           "rain_mm": 2.0
         },
         {
@@ -128,91 +110,97 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-02",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
         "last_48h_min_cm": 0,
-        "last_48h_max_cm": 5
+        "last_48h_max_cm": 0
       },
       "icon_key": "snowfall"
     },
     "stability": {
       "title": "Encore quelques plaques en altitude, humidification profonde plus bas",
-      "text": "Encore quelques plaques en altitude, humidification profonde plus bas\n\nDéclenchements provoqués : Les structures de plaques présentes au-dessus de 2000m en orientations ombragées (nord-est à nord-ouest) sont en cours de stabilisation mais certaines peuvent encore être déclenchables, probablement plutôt dans les expositions nord-est où les accumulations sont plus importantes.\n\nDéparts spontanés : Des départs sont attendus au fil de l'ensoleillement dans la neige très humide en particulier sous 2000m. Souvent ponctuels et de petite taille, mais des avalanches de glissement emportant tout le manteau sont possibles, atteignant dans de rares cas une taille moyenne.",
+      "text": "Encore quelques plaques en altitude, humidification profonde plus bas\n\nDéclenchements provoqués : Peu probables en l'absence de chute de neige significative ou de transport par le vent au cours du week-end. \n\nDéparts spontanés : Le faible enneigement dans les pentes ensoleillées limite les départs à une petite taille.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Débutant toujours vers 1400-1500m malgré la douceur des derniers jours\n\nQualité de la neige : Le manteau est humide, lundi matin il devrait être regelé en surface. En journée, il s'humidifie dans les pentes ensoleillées mais reste dur dans les versants nord. Pas de sous-couche, mais la neige en se tassant devient plus portante.\nAu-dessus de 1800 à 2000m, on peut trouver quelques centimètres de neige fraîche sur la vieille neige humide.",
+      "text": "Enneigement : Débutant vers 1500/1600 m en versants nord, mais remontant progressivement au delà de 2000 m en plein soleil\n\nQualité de la neige : Manteau neigeux regelé en surface ou croûté dans quasiment toute les orientations en matinée ( non portant en versant nord ) , sauf eventuellement en haute montagne au delà de 2300/2400 m sur le fond de chaîne. Evolution en neige humide et meuble pleine sud, puis progressivement dans d'autres versants l'après-midi sous le ciel couvert.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Nuages bas à l'avant de la chaîne en tout début de journée, refluant rapidement. Températures en hausse, mais ambiance restant fraîche à l'ombre",
+      "comment": "Belle matinée, conditions plus nuageuses en fin de journée.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-11-30T06:00:00",
-          "sky": 7,
-          "iso0_m": 2100,
+          "time": "2026-12-01T06:00:00",
+          "sky": 6,
+          "iso0_m": 3200,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
+              "dir": "O",
               "kmh": 5
             },
             {
-              "dir": "SO",
+              "dir": "N",
               "kmh": 10
             }
           ]
         },
         {
-          "time": "2026-11-30T12:00:00",
-          "sky": 0,
-          "iso0_m": 2700,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 5
-            },
-            {
-              "dir": "NO",
-              "kmh": 10
-            }
-          ]
-        },
-        {
-          "time": "2026-11-30T18:00:00",
-          "sky": 1,
-          "iso0_m": 2900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 5
-            },
-            {
-              "dir": "NO",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-01T00:00:00",
+          "time": "2026-12-01T12:00:00",
           "sky": 6,
           "iso0_m": 3100,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
+              "dir": "N",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-12-01T18:00:00",
+          "sky": 4,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-02T00:00:00",
+          "sky": 2,
+          "iso0_m": 3100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
               "kmh": 5
             },
             {
@@ -224,26 +212,26 @@
       ]
     },
     "snowpack": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "limits_m": {
         "north": 1400,
-        "south": 1400
+        "south": 1600
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 15,
-          "S": 10
+          "N": 10,
+          "S": 0
         },
         {
           "alt_m": 2000,
           "N": 25,
-          "S": 20
+          "S": 15
         },
         {
           "alt_m": 2500,
           "N": 38,
-          "S": 35
+          "S": 30
         }
       ],
       "icon_key": "snowpack",

@@ -3,8 +3,8 @@
   "massif": "Cerdagne Canigou",
   "bulletin": {
     "id": 74,
-    "issued_at": "2026-11-29T16:00:00",
-    "valid_until": "2026-11-30T18:00:00",
+    "issued_at": "2026-11-30T16:00:00",
+    "valid_until": "2026-12-01T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -46,7 +46,7 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "label": "Indice de risque faible",
         "comment": "Pas d'évolution du risque envisagée.",
         "trend": "steady"
@@ -82,11 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-11-26",
-          "min_cm": 3,
-          "max_cm": 6
-        },
-        {
           "date": "2026-11-27",
           "min_cm": 0,
           "max_cm": 1,
@@ -108,10 +103,16 @@
           "date": "2026-11-30",
           "min_cm": 0,
           "max_cm": 0,
-          "rain_mm": 0.0
+          "rain_mm": 2.0
         },
         {
           "date": "2026-12-01",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-02",
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
@@ -130,69 +131,18 @@
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : \nGrâce à l'épisode neigeux de la semaine dernière, la montagne a repris des couleurs un peu plus hivernales. L'enneigement reste toutefois encore très parcellaire.\n\nQualité de la neige :\nOn retrouve lundi matin quelques traces voire quelques centimètres de neige au-dessus de 2000m. Cette couche de neige repose encore à même le sol, et atteint rarement plus de  5 à 10 cm à 2500m d'altitude. Sous l'effet du récent vent d'ouest modéré, cet enneigement est très hétérogène et les crêtes et sommets sont souvent dégarnis ou recouverts de glace ou de givre. Pas encore de quoi chausser des skis a priori.",
+      "text": "L'enneigement reste encore très parcellaire avec les cailloux très proches et sans pentes réellement skiables.\nLe massif est encore peu enneigé, avec des versants sud quasiment sec jusqu'en haut des massifs. On trouve la neige surtout dans les versants ombragés d'altitude et proche des crêtes et sommets où le vent a rendu la neige souvent dure ou glacée.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Bel ensoleillement, quelques nuages bas sur le Vallespir en après-midi.",
+      "comment": "Temps calme et ciel voilé de plus en plus épais en cours de journée.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-11-30T06:00:00",
-          "sky": 4,
-          "iso0_m": 2500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 15
-            },
-            {
-              "dir": "SO",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-11-30T12:00:00",
-          "sky": 0,
-          "iso0_m": 2500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 10
-            },
-            {
-              "dir": "SO",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-11-30T18:00:00",
-          "sky": 0,
-          "iso0_m": 2600,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 10
-            },
-            {
-              "dir": "NO",
-              "kmh": 20
-            }
-          ]
-        },
-        {
-          "time": "2026-12-01T00:00:00",
+          "time": "2026-12-01T06:00:00",
           "sky": 1,
           "iso0_m": 2800,
           "rain_snow_m": null,
@@ -203,7 +153,58 @@
               "kmh": 10
             },
             {
-              "dir": "Vrb",
+              "dir": "NE",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-01T12:00:00",
+          "sky": 6,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SE",
+              "kmh": 10
+            },
+            {
+              "dir": "E",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-01T18:00:00",
+          "sky": 3,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 10
+            },
+            {
+              "dir": "NO",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-02T00:00:00",
+          "sky": 2,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
               "kmh": 15
             }
           ]
@@ -211,10 +212,10 @@
       ]
     },
     "snowpack": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "limits_m": {
         "north": 1900,
-        "south": 2100
+        "south": 2600
       },
       "levels_cm": [
         {
@@ -230,7 +231,7 @@
         {
           "alt_m": 2500,
           "N": 5,
-          "S": 5
+          "S": 0
         }
       ],
       "icon_key": "snowpack",
