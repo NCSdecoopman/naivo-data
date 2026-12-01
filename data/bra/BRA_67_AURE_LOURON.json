@@ -3,15 +3,15 @@
   "massif": "Aure Louron",
   "bulletin": {
     "id": 67,
-    "issued_at": "2026-11-30T16:00:00",
-    "valid_until": "2026-12-01T18:00:00",
+    "issued_at": "2026-12-01T16:00:00",
+    "valid_until": "2026-12-02T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 1,
       "comment": "Indice de risque faible.",
-      "spontaneous": "quelques départs de faible ampleur plein sud en neige humide.",
+      "spontaneous": "Quelques départs en général de faible ampleur plein sud en neige humide.",
       "triggered": "Peu probables.",
       "notice": null,
       "vigilance": null,
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "label": "Indice de risque faible",
-        "comment": "Stationnaires.",
+        "comment": "Peu d'évolution",
         "trend": "steady"
       }
     },
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-11-27",
-          "min_cm": 6,
-          "max_cm": 8,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-11-28",
           "min_cm": 0,
           "max_cm": 0,
@@ -116,6 +110,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -126,24 +126,24 @@
     },
     "stability": {
       "title": "Encore quelques plaques en altitude, humidification profonde plus bas",
-      "text": "Encore quelques plaques en altitude, humidification profonde plus bas\n\nDéclenchements provoqués : Peu probables en l'absence de chute de neige significative ou de transport par le vent au cours du week-end. \n\nDéparts spontanés : Le faible enneigement dans les pentes ensoleillées limite les départs à une petite taille.",
+      "text": "Encore quelques plaques en altitude, humidification profonde plus bas\n\nDéclenchements provoqués : L'enneigement semble le plus souvent insuffisant pour permettre la présence d'une structure de plaque, sauf dans de rares zones d'accumulation évidente, au plus haut du massif, près de crêtes ou cols. Elles y sont le plus souvent difficilement déclenchables, stabilisées par le tassement et le froid nocturne.\n\nDéparts spontanés : Pas d'activité en debut de journée, puis des départs ponctuels en neige humide au fil de l'ensoleillement, limités à une petite taille par les quantités modestes en place dans les versants ensoleillés. \n\nAutres : Risque de glissade en versants nord assez bien enneigés 1500m à 1600m, dont la neige regelée ne ramollit pas sous le soleil rasant",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Débutant vers 1500/1600 m en versants nord, mais remontant progressivement au delà de 2000 m en plein soleil\n\nQualité de la neige : Manteau neigeux regelé en surface ou croûté dans quasiment toute les orientations en matinée ( non portant en versant nord ) , sauf eventuellement en haute montagne au delà de 2300/2400 m sur le fond de chaîne. Evolution en neige humide et meuble pleine sud, puis progressivement dans d'autres versants l'après-midi sous le ciel couvert.",
+      "text": "Enneigement : Débutant vers 1500 m en versants nord, plutôt déficitaire pour la saison.\n\nQualité de la neige : En sud, et en versants ombragés sous 2000 à 2200m, manteau printanier, regelé le matin, s'humidifiant au soleil. En versants ombragés, la neige reste dure toute la journée. Au-dessus de 2200m en versants ombragés, on peut encore trouver des pentes en neige sèche, éventuellement avec une croûte non portante.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Belle matinée, conditions plus nuageuses en fin de journée.",
+      "comment": "Dégagé en matinée, se voilant en fin de journée",
       "wind_altitudes_m": [
         1500,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-01T06:00:00",
-          "sky": 6,
+          "time": "2026-12-02T06:00:00",
+          "sky": 4,
           "iso0_m": 3100,
           "rain_snow_m": null,
           "cloud_sea_m": null,
@@ -154,65 +154,65 @@
             },
             {
               "dir": "N",
-              "kmh": 20
-            }
-          ]
-        },
-        {
-          "time": "2026-12-01T12:00:00",
-          "sky": 6,
-          "iso0_m": 3100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "Vrb",
-              "kmh": 5
-            },
-            {
-              "dir": "NO",
-              "kmh": 20
-            }
-          ]
-        },
-        {
-          "time": "2026-12-01T18:00:00",
-          "sky": 4,
-          "iso0_m": 3000,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "Vrb",
-              "kmh": 5
-            },
-            {
-              "dir": "NO",
               "kmh": 25
             }
           ]
         },
         {
-          "time": "2026-12-02T00:00:00",
-          "sky": 2,
-          "iso0_m": 3000,
+          "time": "2026-12-02T12:00:00",
+          "sky": 1,
+          "iso0_m": 3200,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
+              "dir": "S",
+              "kmh": 5
+            },
+            {
+              "dir": "NE",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-02T18:00:00",
+          "sky": 6,
+          "iso0_m": 3300,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 5
+            },
+            {
+              "dir": "NE",
+              "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-12-03T00:00:00",
+          "sky": 6,
+          "iso0_m": 3300,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
               "kmh": 5
             },
             {
               "dir": "N",
-              "kmh": 40
+              "kmh": 10
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "limits_m": {
         "north": 1400,
         "south": 1700

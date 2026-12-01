@@ -3,15 +3,15 @@
   "massif": "Aspe Ossau",
   "bulletin": {
     "id": 65,
-    "issued_at": "2026-11-30T17:00:00",
-    "valid_until": "2026-12-01T18:00:00",
+    "issued_at": "2026-12-01T16:00:00",
+    "valid_until": "2026-12-02T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 1,
       "comment": "Indice de risque faible.",
-      "spontaneous": "quelques départs de faible ampleur plein sud en neige humide.",
+      "spontaneous": "Quelques départs en général de faible ampleur plein sud en neige humide.",
       "triggered": "Peu probables.",
       "notice": null,
       "vigilance": null,
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "label": "Indice de risque faible",
-        "comment": "Stationnaires.",
+        "comment": "Peu d'évolution",
         "trend": "steady"
       }
     },
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-11-27",
-          "min_cm": 10,
-          "max_cm": 15,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-11-28",
           "min_cm": 0,
           "max_cm": 0,
@@ -116,6 +110,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-03",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -126,76 +126,42 @@
     },
     "stability": {
       "title": "Encore quelques plaques en altitude, humidification profonde plus bas",
-      "text": "Encore quelques plaques en altitude, humidification profonde plus bas\n\nDéclenchements provoqués : Sauf configuration trés particulière ( goulet de haute montagne chargé par un effet venturi trés localisé), peu probables en l'absence de chute de neige significative ou de transport par le vent au cours du week-end. \n\nDéparts spontanés : Le faible enneigement dans les pentes ensoleillées limite les départs à une petite taille.",
+      "text": "Encore quelques plaques en altitude, humidification profonde plus bas\n\nDéclenchements provoqués : Les structures de plaques sont détruites en toutes expositions par l'humidification sous 2000 à 2200m. Plus haut, s'il reste des pentes en neige sèche dans les versants nord, le tassement et le froid nocturne ont détruit la majorité des structures de plaques, sauf éventuellement au plus haut du massif, a proximité de crêtes ou cols.\n\nDéparts spontanés : Pas d'activité en debut de journée, puis des départs ponctuels en neige humide au fil de l'ensoleillement, limités à une petite taille par les quantités modestes en place dans les versants ensoleillés. Une plaque de fond est possible sur les pentes herbeuses, atteignant dans de rares configurations une taille moyenne.\n\nAutres : Risque de glissade en versants nord assez bien enneigés dès 1500m, dont la neige regelée ne ramollit pas sous le soleil rasant",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Débutant vers 1500/1600 m en versants nord, mais remontant progressivement au delà de 2000 m en plein soleil\n\nQualité de la neige : Manteau neigeux regelé en surface ou croûté dans quasiment toute les orientations en matinée ( non portant en versant nord ) , sauf eventuellement en haute montagne au delà de 2300/2400 m sur le fond de chaîne. Evolution en neige humide et meuble pleine sud, puis progressivement dans d'autres versants l'après-midi sous le ciel couvert.",
+      "text": "Enneigement : Débutant vers 1400 m en versants nord, correct pour la saison, plutôt déficitaire en versants sud d'altitude.\n\nQualité de la neige : En sud, et en versants ombragés sous 2000 à 2200m, manteau printanier, regelé le matin, s'humidifiant au soleil. En versants ombragés, la neige reste dure toute la journée. Au-dessus de 2200m en versants ombragés, on peut encore trouver des pentes en neige sèche, éventuellement avec une croûte non portante.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Belle matinée, conditions plus nuageuses en fin de journée.",
+      "comment": "Dégagé en matinée, se voilant en fin de journée",
       "wind_altitudes_m": [
         1500,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-01T06:00:00",
-          "sky": 6,
-          "iso0_m": 3200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
-              "kmh": 5
-            },
-            {
-              "dir": "NE",
-              "kmh": 5
-            }
-          ]
-        },
-        {
-          "time": "2026-12-01T12:00:00",
-          "sky": 6,
-          "iso0_m": 3100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 5
-            },
-            {
-              "dir": "NE",
-              "kmh": 10
-            }
-          ]
-        },
-        {
-          "time": "2026-12-01T18:00:00",
+          "time": "2026-12-02T06:00:00",
           "sky": 4,
-          "iso0_m": 3000,
+          "iso0_m": 3200,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 5
+              "dir": "E",
+              "kmh": 10
             },
             {
-              "dir": "NE",
+              "dir": "E",
               "kmh": 10
             }
           ]
         },
         {
-          "time": "2026-12-02T00:00:00",
-          "sky": 2,
-          "iso0_m": 3200,
+          "time": "2026-12-02T12:00:00",
+          "sky": 1,
+          "iso0_m": 3300,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -204,15 +170,49 @@
               "kmh": 5
             },
             {
-              "dir": "NE",
+              "dir": "SE",
               "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-12-02T18:00:00",
+          "sky": 6,
+          "iso0_m": 3400,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "E",
+              "kmh": 5
+            },
+            {
+              "dir": "NO",
+              "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-12-03T00:00:00",
+          "sky": 6,
+          "iso0_m": 3400,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SE",
+              "kmh": 5
+            },
+            {
+              "dir": "Vrb",
+              "kmh": 5
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "limits_m": {
         "north": 1400,
         "south": 1600
