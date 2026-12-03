@@ -3,79 +3,67 @@
   "massif": "Belledonne",
   "bulletin": {
     "id": 8,
-    "issued_at": "2026-11-30T15:00:00",
-    "valid_until": "2026-12-01T18:00:00",
+    "issued_at": "2026-12-03T15:00:00",
+    "valid_until": "2026-12-04T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Au-dessus de 2200m indice de risque limité, plus bas indice faible.",
-      "spontaneous": "Peu probable, ou rare avalanche de glissement (au terrain) en pentes herbeuses (secteurs fissurés)",
-      "triggered": "Rares plaques résiduelles, plutôt à l'abri du vent de Nord, à l'abord des crêtes/croupes...",
+      "max_level": 1,
+      "comment": "Indice de risque faible.",
+      "spontaneous": "Peu probables. En pleine Sud raide, près des rochers, possible coulée humide de surface. En pentes herbeuses/fissurées, très rare avalanche de glissement.",
+      "triggered": "Peu probables. Rares petites plaques (dures) résiduelles, plutôt à l'abord des crêtes sommitales, en faces ombragées/peu fréquentées.",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "altitude",
-        "threshold_m": 2200,
-        "split_axis": "horizontal",
-        "split_label": "2200m",
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2200",
+            "loc": null,
             "risk": 1,
             "evolution_to": null,
-            "position": "bottom"
-          },
-          {
-            "id": "zone2",
-            "loc": ">2200",
-            "risk": 2,
-            "evolution_to": null,
-            "position": "top"
+            "position": null
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": "horizontal",
-          "label": "2200m"
+          "axis": null,
+          "label": null
         },
         "zones": {
-          "bottom": {
+          "center": {
             "text": "1",
             "risk": 1,
-            "evolution_to": null
-          },
-          "top": {
-            "text": "2",
-            "risk": 2,
             "evolution_to": null
           }
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2026-12-02",
-        "label": "Indice de risque limité",
-        "comment": "Mercredi, légère baisse du risque d'avalanche .",
+        "max_level": 1,
+        "date": "2026-12-05",
+        "label": "Indice de risque faible",
+        "comment": "Pas d'évolution du risque. Temps sec et calme samedi.",
         "trend": "steady"
       }
     },
     "dangerous_aspects": {
       "aspects": {
-        "N": true,
-        "NE": true,
-        "E": true,
+        "N": false,
+        "NE": false,
+        "E": false,
         "SE": false,
         "S": false,
         "SW": false,
-        "W": true,
-        "NW": true
+        "W": false,
+        "NW": false
       },
-      "comment": "Isolées, crêtes ?",
+      "comment": "Très rares",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_8_BELLEDONNE_rose-pentes.png",
@@ -83,35 +71,16 @@
       }
     },
     "sat": {
-      "primary": 2,
-      "secondary": 5,
+      "primary": 6,
+      "secondary": null,
       "labels": {
-        "2": "Neige ventée",
-        "5": "Avalanches de glissement"
+        "6": "Pas de situation prédominante"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-6"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-11-27",
-          "min_cm": 3,
-          "max_cm": 8,
-          "rain_mm": 0.0
-        },
-        {
-          "date": "2026-11-28",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-11-30",
           "min_cm": 0,
@@ -121,11 +90,28 @@
         {
           "date": "2026-12-01",
           "min_cm": 0,
+          "max_cm": 0
+        },
+        {
+          "date": "2026-12-02",
+          "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
@@ -138,108 +124,108 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "ASSEZ STABLE ;  RISQUE RESIDUEL DE PLAQUES, PLUTOT A PROXIMITE DES CRETES D'ALTITUDE...",
-      "text": "ASSEZ STABLE ;  RISQUE RESIDUEL DE PLAQUES, PLUTOT A PROXIMITE DES CRETES D'ALTITUDE...\n\nLa neige récente tend se stabiliser. \nDéclenchements provoqués : \nMardi, le risque de plaques se raréfie. Il serait cantonné à proximité de certaines crêtes d'altitude (au dessus de 2100/2230m) , en ruptures de terrain (en pentes froides). Cassures a priori peu larges  sur 10/30 cm environ.\nIndices observables : Neige ventée en surface et plus légère en profondeur, proximité de secteurs dégarnis...\nEn pentes raides/ couloirs bien poudreux, possibles coulées rapides sous les skis (neige sans cohésion en surface)\n\nDéparts spontanés :\nPeu probables, ou rare coulée possible au Sud, près des rochers ? La neige commence à se transformer...\nEn pentes herbeuses/secteurs de reptation, une rare avalanche de glissement n'est pas exclue, à toute heure (avalanche de taille moyenne).",
+      "title": "MANTEAU ASSEZ STABLE... TRES RARES PETITES PLAQUES",
+      "text": "MANTEAU ASSEZ STABLE... TRES RARES PETITES PLAQUES\n\nLe manteau se stabilise progressivement en Belledonne.\nDéclenchements provoqués : \nMardi, le risque de plaques devient faible. Tout au plus on peut redouter de petites plaques dures à l'abord des hautes crêtes.\nEn combes Nord la brise a parfois rebouché les traces, sans plus.\nVigilance dans de rares pentes froides, exposées.\n\nDéparts spontanés :\nPeu probables, ou très rare coulée humide (de surface) en pentes Sud, près des rochers.\nEn pentes herbeuses/secteurs de reptation, une rare avalanche de glissement n'est pas exclue, à toute heure (avalanche de taille moyenne ?).",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : L'enneigement est devenu bon pour la saison dès 1600/1800m, excédentaire en combes/ couloirs d'altitude. Les croupes sont plus dégarnies\nLimites skiables : Dés 1400/1600m, hors sapins (roches affleurantes en bas de pente)...\n\nQualité de la neige : \nAu dessus de 1800m en pentes peu ensoleillées/abritées du vent, poudreuse encore agréable, assez épaisse.\nEn secteurs ouverts neige plus travaillée par le vent, ridée ou durcie, ski plus irrégulier.\nEn plein Sud raide neige un peu transformée par le soleil, croutée/cassante. De restes de récentes coulées.",
+      "text": "Qualification de l'enneigement :  L'enneigement est déficitaire en moyenne montagne, puis devient  plutôt bon au dessus de 1800m, dans les vallons/combes.\nLimites skiables : Vers 1500/1700m, en clairières et alpages.\n\nQualité de la neige : Neige de moins en moins meuble ;  poudreuse (dense) seulement en combes Nord préservées du vent (et peu fréquentées...). Sinon, neige travaillée par le vent, ski plus irrégulier. Vers les crêtes des croutes de glace.\nAu soleil, neige souvent croutée/cassante, parfois mieux transformée en Sud raide sous 2200/2400m.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Temps calme, regel nocturne. Rares nuages bas matinaux, puis soleil en journée. Redoux temporaire en pentes Sud.",
+      "comment": "Temps calme, sec. Ciel souvent dégagé avec quelques nuages élevés. Redoux relatif en pentes Sud.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-01T06:00:00",
-          "sky": 2,
-          "iso0_m": 2300,
+          "time": "2026-12-04T06:00:00",
+          "sky": 6,
+          "iso0_m": 2900,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SE",
+              "dir": "SO",
               "kmh": 5
             },
-            {
-              "dir": "N",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-01T12:00:00",
-          "sky": 7,
-          "iso0_m": 2500,
-          "rain_snow_m": null,
-          "cloud_sea_m": 1300,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 5
-            },
-            {
-              "dir": "N",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-01T18:00:00",
-          "sky": 0,
-          "iso0_m": 2600,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
             {
               "dir": "NO",
               "kmh": 5
-            },
-            {
-              "dir": "N",
-              "kmh": 15
             }
           ]
         },
         {
-          "time": "2026-12-02T00:00:00",
-          "sky": 0,
-          "iso0_m": 2600,
+          "time": "2026-12-04T12:00:00",
+          "sky": 1,
+          "iso0_m": 2800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SE",
+              "dir": "E",
+              "kmh": 5
+            },
+            {
+              "dir": "SO",
+              "kmh": 5
+            }
+          ]
+        },
+        {
+          "time": "2026-12-04T18:00:00",
+          "sky": 1,
+          "iso0_m": 2700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 5
+            },
+            {
+              "dir": "SO",
+              "kmh": 5
+            }
+          ]
+        },
+        {
+          "time": "2026-12-05T00:00:00",
+          "sky": 1,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
               "kmh": 5
             },
             {
               "dir": "NE",
-              "kmh": 15
+              "kmh": 10
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-11-30",
+      "date": "2026-12-03",
       "limits_m": {
-        "north": 1400,
-        "south": 1600
+        "north": 1500,
+        "south": 1700
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 20,
+          "N": 15,
           "S": 0
         },
         {
           "alt_m": 2000,
           "N": 110,
-          "S": 70
+          "S": 65
         },
         {
           "alt_m": 2500,

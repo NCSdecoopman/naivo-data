@@ -3,34 +3,34 @@
   "massif": "Champsaur",
   "bulletin": {
     "id": 19,
-    "issued_at": "2026-12-01T16:00:00",
-    "valid_until": "2026-12-02T18:00:00",
+    "issued_at": "2026-12-03T16:00:00",
+    "valid_until": "2026-12-04T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
-      "comment": "Au-dessus de 2200m indice de risque limité, plus bas indice faible.",
-      "spontaneous": "très rares avalanches de glissement",
-      "triggered": "rares avalanches de plaque en neige sèche en altitude",
+      "comment": "Au-dessus de 2800m indice de risque limité, plus bas indice faible.",
+      "spontaneous": "peu probables.",
+      "triggered": "rares plaques résiduelles dans la neige ventée en altitude.",
       "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2200,
+        "threshold_m": 2800,
         "split_axis": "horizontal",
-        "split_label": "2200m",
+        "split_label": "2800m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2200",
+            "loc": "<2800",
             "risk": 1,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2200",
+            "loc": ">2800",
             "risk": 2,
             "evolution_to": null,
             "position": "top"
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2200m"
+          "label": "2800m"
         },
         "zones": {
           "bottom": {
@@ -58,7 +58,7 @@
       },
       "j2": {
         "max_level": 2,
-        "date": "2026-12-03",
+        "date": "2026-12-05",
         "label": "Indice de risque limité",
         "comment": "Risque stable ou en baisse. Maintien des conditions anticycloniques",
         "trend": "steady"
@@ -75,7 +75,7 @@
         "W": true,
         "NW": true
       },
-      "comment": "altitude / crêtes",
+      "comment": null,
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_19_CHAMPSAUR_rose-pentes.png",
@@ -84,28 +84,15 @@
     },
     "sat": {
       "primary": 2,
-      "secondary": 5,
+      "secondary": null,
       "labels": {
-        "2": "Neige ventée",
-        "5": "Avalanches de glissement"
+        "2": "Neige ventée"
       },
       "icon_key": "sat-2"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-11-28",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-11-30",
           "min_cm": 0,
@@ -129,6 +116,18 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-05",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -138,25 +137,25 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "PLAQUES RÉSIDUELLES DANS LA NEIGE VENTÉE EN ALTITUDE",
-      "text": "PLAQUES RÉSIDUELLES DANS LA NEIGE VENTÉE EN ALTITUDE\n\nDéclenchements provoqués : structures de plaque résiduelles au-dessus de 2200/2400 m, pouvant être déclenchées au passage d’un skieur ou randonneur. Instabilités dans les zones d’accumulation de neige par le vent, présentes plutôt dans les versants ombragés où la neige est restée froide et sèche, mais possibles en toute orientation à très haute altitude. Avalanches de taille petite, plus rarement moyenne. À très haute altitude, il n’est pas exclu qu’une première rupture de plaque puisse venir solliciter une éventuelle couche fragile profondément enfouie, engendrant ainsi une grande avalanche.\n\nDéparts spontanés :  très rares avalanches de glissement plutôt sous 2300/2500 m, possibles à tout heure. Taille petite à moyenne. \nÉventuels petits départs ponctuels en pentes raides au soleil dès la mi-journée, près des rochers.",
+      "title": "RARES PLAQUES RÉSIDUELLES DANS LA NEIGE VENTÉE EN ALTITUDE",
+      "text": "RARES PLAQUES RÉSIDUELLES DANS LA NEIGE VENTÉE EN ALTITUDE\n\nDéclenchements provoqués :  structures de plaque résiduelles dans la neige venté au-dessus de 2000/2200 m environ, devenant généralement difficiles à déclencher au passage d’un pratiquant. Instabilités présentes dans les zones d’accumulation de neige par le vent, plutôt dans les versants froids, mais possibles en toutes orientations au-dessus de 2600/2800m. Avalanches de taille petite, très rarement moyenne. Au dessus de 2800/3000 m, il n’est pas exclu qu’un premier départ superficiel puisse venir solliciter une éventuelle couche fragile profondément enfouie, engendrant ainsi une grande avalanche.\n\nDéparts spontanés : peu probables, très rares avalanches de glissement au soleil généralement de petites taille.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  normal, voire très excédentaire à haute altitude, mais malgré tout hétérogène en fonction de l'exposition des pentes au vent.\nDonnées observées : 65 cm à Orcières à 2280 m, 88 cm au-dessus de Prapic à 2480 m.  \n\nLimite de l'enneigement skiable : à partir de 1600/1800 m en pentes herbeuses.\n\nÉtat de la neige de surface : en versants ombragés, neige plus ou moins densifiée par le vent, encore légère dans les pentes en secteurs abrités. En versants bien ensoleillés raides, neige croutée en surface le matin jusqu'à 2700/2800 m environ, s'humidifiant en journée.",
+      "text": "Qualification de l'enneigement :  normal, voire très excédentaire à haute altitude, mais malgré tout hétérogène en fonction de l'exposition des pentes au vent.\nDonnées observées : 62 cm à Orcières à 2280 m, 87 cm au-dessus de Prapic à 2480 m.  \n\nLimite de l'enneigement skiable : à partir de 1500/1700 m en pentes herbeuses.\n\nÉtat de la neige de surface :  neige plus ou moins densifiée par le vent, encore légère dans les secteurs abrités. Localement l'ancienne croute affleure. En versants bien ensoleillés raides sous 2600/2800 m, neige croutée en surface le matin, s'humidifiant légèrement en journée.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Bien ensoleillé, vent faible. Douceur après les gelées matinales.",
+      "comment": "Temps sec, encore légèrement voilé le matin, et bien ensoleillé l'après-midi.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-02T06:00:00",
-          "sky": 0,
+          "time": "2026-12-04T06:00:00",
+          "sky": 6,
           "iso0_m": 2800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
@@ -167,14 +166,14 @@
             },
             {
               "dir": "E",
-              "kmh": 10
+              "kmh": 5
             }
           ]
         },
         {
-          "time": "2026-12-02T12:00:00",
-          "sky": 0,
-          "iso0_m": 3000,
+          "time": "2026-12-04T12:00:00",
+          "sky": 1,
+          "iso0_m": 2800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -183,15 +182,32 @@
               "kmh": 5
             },
             {
-              "dir": "NE",
+              "dir": "SO",
               "kmh": 5
             }
           ]
         },
         {
-          "time": "2026-12-02T18:00:00",
+          "time": "2026-12-04T18:00:00",
           "sky": 0,
-          "iso0_m": 3100,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 5
+            },
+            {
+              "dir": "SO",
+              "kmh": 5
+            }
+          ]
+        },
+        {
+          "time": "2026-12-05T00:00:00",
+          "sky": 0,
+          "iso0_m": 2800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -202,30 +218,13 @@
             {
               "dir": "NE",
               "kmh": 5
-            }
-          ]
-        },
-        {
-          "time": "2026-12-03T00:00:00",
-          "sky": 6,
-          "iso0_m": 3200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "E",
-              "kmh": 5
-            },
-            {
-              "dir": "E",
-              "kmh": 10
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "limits_m": {
         "north": 1400,
         "south": 1600

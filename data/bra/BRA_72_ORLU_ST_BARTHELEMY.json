@@ -3,16 +3,16 @@
   "massif": "Orlu St-Barthelemy",
   "bulletin": {
     "id": 72,
-    "issued_at": "2026-12-01T16:00:00",
-    "valid_until": "2026-12-02T18:00:00",
+    "issued_at": "2026-12-03T16:00:00",
+    "valid_until": "2026-12-04T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 1,
       "comment": "Indice de risque faible.",
-      "spontaneous": "Très peu probables",
-      "triggered": "Très peu probables",
+      "spontaneous": "Très peu probables.",
+      "triggered": "Très peu probables.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-03",
+        "date": "2026-12-05",
         "label": "Indice de risque faible",
-        "comment": "Pas d'évolution prévue avec encore un journée calme.",
+        "comment": "Rien à signaler en l'absence de chute de neige significative.",
         "trend": "steady"
       }
     },
@@ -82,18 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-11-28",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
-          "date": "2026-11-29",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-11-30",
           "min_cm": 0,
           "max_cm": 0,
@@ -108,12 +96,26 @@
         {
           "date": "2026-12-02",
           "min_cm": 0,
-          "max_cm": 0
+          "max_cm": 0,
+          "rain_mm": 0.0
         },
         {
           "date": "2026-12-03",
           "min_cm": 0,
-          "max_cm": 0
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 1.0
+        },
+        {
+          "date": "2026-12-05",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -123,24 +125,24 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Manteau neigeux peu épais",
-      "text": "Manteau neigeux peu épais\n\nLe manteau neigeux est encore peu épais et s'est stabilisé depuis les chutes de neige de la semaine dernière. \n\nDéclenchements provoqués :\nPeu probable : le manteau neigeux est peu épais et les structures de plaque formées par le vent la semaine dernière sont maintenant stabilisées. Les plaques souvent dures devraient encore être identifiables avec des indices de transport de neige par le vent et des accumulations présentes notamment dans les secteurs Nord à Est en altitude.\n\nDéparts spontanés :\nTout au plus quelques boulettes dans les pentes raides ou proche des rochers avec le faible enneigement et après les différents cycles de gel/dégel. En pentes raides ensoleillées, les éventuelles coulées sont déjà partis.",
+      "title": "Petite humidification jusqu'en haute montagne.",
+      "text": "Petite humidification jusqu'en haute montagne. \n\nLe manteau neigeux est encore peu épais et s'est stabilisé depuis les chutes de neige de la semaine dernière. \n\nDéclenchements provoqués :\nTrès peu probable : le manteau neigeux est trop peu épais. \n\nDéparts spontanés :\nTout au plus quelques boulettes dans les pentes raides plein sud ou proche des rochers en journée.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement :\nEnneigement encore peu épais avec de nombreux cailloux et sans pentes réellement skiables.\nLa neige débute au mieux vers 1500/1600 m en versants ombragés mais remonte petit à petit dans les versants prenant le soleil avec de la neige au mieux vers 1900/2000 m désormais et parfois plus haut notamment vers la crête frontalière sud où les cumuls ont été moins importants.\n\nQualité de la neige :\nMercredi, le manteau neigeux reprend un nouveau cycle de gel/dégel avec le matin des croutes portantes et bien regelées. L’humidification reprend ensuite en journée d’abord dans les versants Est puis Sud et Ouest avec l’ensoleillement généreux et la douceur. On doit pouvoir trouver de la neige sêche et encore légère (ou même poudreuse par transformation de gradients marqués) dans des combes ne prenant pas le soleil et en altitude à partir de 2200/2400 m.\nVers les crêtes et sommets, l’enneigement est souvent hétérogène avec des versants ouest souvent plus pelés sous l’effet du vent d’ouest pendant les chutes de neige de la semaine passée.",
+      "text": "Enneigement :\nCouverture nuageuse et masse d'air temporairement plus humide ont fait souffrir ce jeudi le déjà maigre manteau neigeux. \nLa limite d'enneigement devrait remonter vers 1900/2000 m en versants nord. \n\nQualité de la neige :\nLes petites pluies de la veille devraient avoir légèrement humidifié la surface du manteau neigeux dans tous les versants jusqu'à 2400/2500 m. Sous le ciel dégagé de la journée de vendredi, une croûte de regel devrait rester présente dans les secteurs ombragés ou d'ensoleillement rasant. Neige plus humide plein sud.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Beau temps calme avec quelques bancs de nuages élevés l'après-midi.",
+      "comment": "Belle journée.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-02T06:00:00",
+          "time": "2026-12-04T06:00:00",
           "sky": 6,
           "iso0_m": 2900,
           "rain_snow_m": null,
@@ -148,52 +150,52 @@
           "wind": [
             {
               "dir": "SO",
+              "kmh": 5
+            },
+            {
+              "dir": "SE",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-04T12:00:00",
+          "sky": 6,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "Vrb",
+              "kmh": 5
+            },
+            {
+              "dir": "NO",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-04T18:00:00",
+          "sky": 1,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 5
+            },
+            {
+              "dir": "NO",
               "kmh": 10
-            },
-            {
-              "dir": "N",
-              "kmh": 20
             }
           ]
         },
         {
-          "time": "2026-12-02T12:00:00",
+          "time": "2026-12-05T00:00:00",
           "sky": 0,
-          "iso0_m": 3100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 5
-            },
-            {
-              "dir": "N",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-02T18:00:00",
-          "sky": 6,
-          "iso0_m": 3200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 5
-            },
-            {
-              "dir": "E",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-03T00:00:00",
-          "sky": 6,
-          "iso0_m": 3200,
+          "iso0_m": 2800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -210,21 +212,21 @@
       ]
     },
     "snowpack": {
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "limits_m": {
-        "north": 1500,
-        "south": 1900
+        "north": 1900,
+        "south": 2100
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 3,
+          "N": 0,
           "S": 0
         },
         {
           "alt_m": 2000,
           "N": 15,
-          "S": 5
+          "S": 0
         },
         {
           "alt_m": 2500,
