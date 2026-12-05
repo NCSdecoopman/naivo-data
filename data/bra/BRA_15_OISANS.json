@@ -3,79 +3,67 @@
   "massif": "Oisans",
   "bulletin": {
     "id": 15,
-    "issued_at": "2026-12-03T15:00:00",
-    "valid_until": "2026-12-04T18:00:00",
+    "issued_at": "2026-12-05T16:00:00",
+    "valid_until": "2026-12-06T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Au-dessus de 3000m indice de risque limité, plus bas indice faible.",
-      "spontaneous": "Peu probable, ou rare avalanche de glissement en pentes herbeuses (de taille petite à moyenne)",
+      "max_level": 1,
+      "comment": "Indice de risque faible.",
+      "spontaneous": "Peu probable, ou très rare avalanche de glissement en pentes herbeuses (de taille petite à moyenne)",
       "triggered": "Plaques dures résiduelles en secteur froid, à l'abord des crêtes sommitales.",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "altitude",
-        "threshold_m": 3000,
-        "split_axis": "horizontal",
-        "split_label": "3000m",
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
         "zones": [
           {
             "id": "zone1",
-            "loc": "<3000",
+            "loc": null,
             "risk": 1,
             "evolution_to": null,
-            "position": "bottom"
-          },
-          {
-            "id": "zone2",
-            "loc": ">3000",
-            "risk": 2,
-            "evolution_to": null,
-            "position": "top"
+            "position": null
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": "horizontal",
-          "label": "3000m"
+          "axis": null,
+          "label": null
         },
         "zones": {
-          "bottom": {
+          "center": {
             "text": "1",
             "risk": 1,
-            "evolution_to": null
-          },
-          "top": {
-            "text": "2",
-            "risk": 2,
             "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-05",
+        "date": "2026-12-07",
         "label": "Indice de risque faible",
-        "comment": "Risque d'avalanche en légère baisse. Temps sec et calme samedi.",
-        "trend": "down"
+        "comment": "Pas d'évolution lundi, avec un manteau neigeux stable.",
+        "trend": "steady"
       }
     },
     "dangerous_aspects": {
       "aspects": {
-        "N": true,
-        "NE": true,
-        "E": true,
+        "N": false,
+        "NE": false,
+        "E": false,
         "SE": false,
         "S": false,
         "SW": false,
-        "W": true,
-        "NW": true
+        "W": false,
+        "NW": false
       },
-      "comment": "Rares/altitude ?",
+      "comment": "près des crêtes",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_15_OISANS_rose-pentes.png",
@@ -83,27 +71,17 @@
       }
     },
     "sat": {
-      "primary": 2,
-      "secondary": null,
+      "primary": 5,
+      "secondary": 2,
       "labels": {
+        "5": "Avalanches de glissement",
         "2": "Neige ventée"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-5"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-11-30",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
-          "date": "2026-12-01",
-          "min_cm": 0,
-          "max_cm": 0
-        },
         {
           "date": "2026-12-02",
           "min_cm": 0,
@@ -127,6 +105,16 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-06",
+          "min_cm": 0,
+          "max_cm": 0
+        },
+        {
+          "date": "2026-12-07",
+          "min_cm": 0,
+          "max_cm": 0
         }
       ],
       "totals": {
@@ -136,27 +124,27 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "MANTEAU ASSEZ STABLE.  RARES PLAQUES A PROXIMITE DES CRETES D'ALTITUDE...",
-      "text": "MANTEAU ASSEZ STABLE.  RARES PLAQUES A PROXIMITE DES CRETES D'ALTITUDE...\n\nLe manteau se stabilise progressivement.\nDéclenchements provoqués : \nLe risque de plaques est faible ou limité à de rares pentes froides de haute montagne, non loin des  crêtes d'altitude. Risque plutôt de plaque dure de taille modeste.\nNoter qu'en terrain glaciaire, des couches fragiles sont enfouies à la base du manteau neigeux, il n'est pas exclue qu'une rupture de surface puisse entrainer une épaisse cassure... \nIndices observables : Neige ventée en surface et plus légère en profondeur, proximité de secteurs dégarnis...\nEn pentes raides/ couloirs bien poudreux, possibles coulées rapides sous les skis (neige sans cohésion en surface)\n\nDéparts spontanés :\nPeu probables, ou une rare coulée possible en faces Sud, près des rochers  sous 2500m environ..\nEn pentes herbeuses/secteurs de reptation, une rare avalanche de glissement n'est pas exclue, à toute heure (secteur Emparis par exemple)",
+      "title": "MANTEAU STABLE. RARES PETITES PLAQUES DURES EN ALTITUDE, ET RARES REPTATIONS EN LARGE SUD",
+      "text": "MANTEAU STABLE. RARES PETITES PLAQUES DURES EN ALTITUDE, ET RARES REPTATIONS EN LARGE SUD \n\nDéparts spontanés :\nPeu probables, ou une très rare coulée humide de petite taille possible aux heures chaudes en face Sud, sous un rocher. Plutôt sous 2500m environ.\nEn pentes herbeuses/secteurs de reptation, une très rare avalanche de glissement n'est pas exclue, à toute heure.\n\nDéclenchements provoqués : \nEn faces Nord d'altitude, surtout à proximité des crêtes sommitales, de rares plaques dures peuvent subsister. Elles sont en cours de stabilisation et sont devenues dures à déclencher. De tailles modestes. \nIndices observables : Neige ventée en surface et plus légère en profondeur, proximité de secteurs dégarnis...\nEn Nord au-dessus de 3000m, des couches fragiles sont parfois enfouies profondément dans le manteau. Déclenchement très peu probable par des skieurs. Le risque (très faible) serait surtout de faire partir une avalanche de surface qui déclencherait en cascade une avalanche pouvant être de grande taille.\nEn Sud raide, possible départ d'une petite coulée ponctuelle en neige humide sous les skis.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  L'enneigement est déficitaire en moyenne montagne, puis devient plutôt bon au dessus de 1800m, dans les  vallons/combes. Glaciers mieux fournis, croupes dégarnies. \nEn moyenne, secteur Ecrins/Meije un peu moins favorisé.\nLimites skiables : Vers 1500/1800m.\n\nQualité de la neige : Neige souvent croutée,  elle est en poudreuse dense seulement en combes Nord/couloirs bien préservée du vent. Ailleurs, neige travaillée par le vent durcie, ski plus irrégulier.\nEn Sud, neige un peu transformée par le soleil sous 2200/2400m, ailleurs croutée/cassante.",
+      "text": "Qualification de l'enneigement :  L'enneigement est déficitaire en moyenne montagne, puis devient plutôt bon au dessus de 1800m, dans les  vallons/combes. Glaciers mieux fournis, croupes dégarnies.\nLimites skiables : Vers 1500/1800m en Nord. Limite skiable remontant vers 1900 / 2000m en Sud.\n\nQualité de la neige : En versants Sud ( sous 2500m en moyenne, mais plus haut en pente raide), conditions presque printanières, avec un bon regel nocturne, et une neige de printemps en journée. En Nord, encore un peu de poudreuse légère dans les combes d'altitude, préservées du vent. Elle est plus dense voire cartonnée ailleurs. Sous 2200m environ, on retrouve une croute même en Nord, souvent non portante.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Temps calme, sec. Ciel souvent dégagé avec quelques nuages élevés. Redoux relatif en pentes Sud.",
+      "comment": "Très belle journée ensoleillée. Grande douceur en versants Sud.",
       "wind_altitudes_m": [
         2500,
         3500
       ],
       "periods": [
         {
-          "time": "2026-12-04T06:00:00",
-          "sky": 6,
-          "iso0_m": 3000,
-          "rain_snow_m": 2500,
+          "time": "2026-12-06T06:00:00",
+          "sky": 0,
+          "iso0_m": 2600,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -164,58 +152,58 @@
               "kmh": 5
             },
             {
-              "dir": "O",
-              "kmh": 5
+              "dir": "E",
+              "kmh": 15
             }
           ]
         },
         {
-          "time": "2026-12-04T12:00:00",
-          "sky": 1,
+          "time": "2026-12-06T12:00:00",
+          "sky": 0,
           "iso0_m": 3000,
-          "rain_snow_m": 2200,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "S",
+              "dir": "E",
               "kmh": 5
             },
             {
-              "dir": "S",
+              "dir": "E",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-06T18:00:00",
+          "sky": 0,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "E",
+              "kmh": 5
+            },
+            {
+              "dir": "NE",
               "kmh": 10
             }
           ]
         },
         {
-          "time": "2026-12-04T18:00:00",
-          "sky": 1,
+          "time": "2026-12-07T00:00:00",
+          "sky": 0,
           "iso0_m": 3000,
-          "rain_snow_m": 2200,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
+              "dir": "NO",
               "kmh": 5
             },
             {
-              "dir": "SO",
-              "kmh": 5
-            }
-          ]
-        },
-        {
-          "time": "2026-12-05T00:00:00",
-          "sky": 1,
-          "iso0_m": 2900,
-          "rain_snow_m": 2100,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 5
-            },
-            {
-              "dir": "SO",
+              "dir": "NE",
               "kmh": 10
             }
           ]
@@ -223,7 +211,7 @@
       ]
     },
     "snowpack": {
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "limits_m": {
         "north": 1400,
         "south": 1600
@@ -231,18 +219,18 @@
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 25,
+          "N": 20,
           "S": 0
         },
         {
           "alt_m": 2000,
-          "N": 90,
-          "S": 70
+          "N": 85,
+          "S": 65
         },
         {
           "alt_m": 2500,
-          "N": 190,
-          "S": 155
+          "N": 185,
+          "S": 150
         }
       ],
       "icon_key": "snowpack",
