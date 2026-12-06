@@ -3,8 +3,8 @@
   "massif": "Cerdagne Canigou",
   "bulletin": {
     "id": 74,
-    "issued_at": "2026-12-05T16:00:00",
-    "valid_until": "2026-12-06T18:00:00",
+    "issued_at": "2026-12-06T16:00:00",
+    "valid_until": "2026-12-07T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -46,7 +46,7 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "label": "Indice de risque faible",
         "comment": "RAS",
         "trend": "steady"
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-02",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-03",
           "min_cm": 0,
           "max_cm": 0,
@@ -106,18 +100,23 @@
         },
         {
           "date": "2026-12-06",
-          "min_cm": 2,
-          "max_cm": 5
+          "min_cm": 1,
+          "max_cm": 3
         },
         {
           "date": "2026-12-07",
           "min_cm": 0,
           "max_cm": 0
+        },
+        {
+          "date": "2026-12-08",
+          "min_cm": 0,
+          "max_cm": 0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 2,
-        "last_48h_max_cm": 5
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 0
       },
       "icon_key": "snowfall"
     },
@@ -128,91 +127,91 @@
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec jusqu'à présent un seul épisode neigeux significatif depuis le début de la saison. L'enneigement débute autour de 1800 à 2000m dans les pentes ombragées mais devient continue que vers 2300m sur le plat. Au soleil, certains massifs sont parfois déneigés jusqu'aux sommets.\n\nQualité de la neige :\nDimanche matin, les averses de samedi ont déposé une fine couche de neige inférieure à 5 cm à partir de 1800m environ. Elle repose soit au sol, soit sur une neige croûtée au soleil, soit sur une neige sans consistance (gros sel) dans les pentes bien ombragées.\n\n Attention : Un peu de pluie verglaçante a pu se produire en altitude (>2000m) dans la nuit déposant une fine couche de glace translucide sur les sentiers parfois difficile à détecter.",
+      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec jusqu'à présent un seul épisode neigeux significatif depuis le début de la saison. L'enneigement débute autour de 1800 à 2000m dans les pentes ombragées mais certains massifs sont parfois déneigés jusqu'aux sommets dans les pentes ensoleillées.\n\nQualité de la neige :\nLundi matin, les averses de samedi soir ont déposé une petite couche de neige de 3 à 5 cm à partir de 1800m environ. Elle a fondu au soleil. sur le plat et dans les pentes voyant peu le soleil, elle repose soit directement au sol, soit sur une neige croûtée, soit sur une neige sans consistance (gros sel) dans les pentes bien ombragées d'altitude (>2500m).\n Les conditions semblent encore trop justes pour se déplacer sereinement à ski en dehors des pistes aménagées.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Retour du soleil",
+      "comment": "Belle journée",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-06T06:00:00",
-          "sky": 80,
-          "iso0_m": 2200,
-          "rain_snow_m": 1700,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 10
-            },
-            {
-              "dir": "E",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-06T12:00:00",
-          "sky": 1,
-          "iso0_m": 2400,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "E",
-              "kmh": 15
-            },
-            {
-              "dir": "E",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-06T18:00:00",
-          "sky": 0,
-          "iso0_m": 2500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "E",
-              "kmh": 15
-            },
-            {
-              "dir": "E",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-07T00:00:00",
+          "time": "2026-12-07T06:00:00",
           "sky": 0,
           "iso0_m": 2600,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
+              "dir": "SE",
               "kmh": 10
             },
             {
+              "dir": "E",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-12-07T12:00:00",
+          "sky": 0,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 15
+            },
+            {
+              "dir": "NO",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-07T18:00:00",
+          "sky": 0,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 15
+            },
+            {
+              "dir": "NO",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-08T00:00:00",
+          "sky": 0,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
               "dir": "NE",
               "kmh": 20
+            },
+            {
+              "dir": "NO",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "limits_m": {
         "north": 1900,
-        "south": 2700
+        "south": 2000
       },
       "levels_cm": [
         {
@@ -222,13 +221,13 @@
         },
         {
           "alt_m": 2000,
-          "N": 2,
-          "S": 0
+          "N": 5,
+          "S": 2
         },
         {
           "alt_m": 2500,
-          "N": 5,
-          "S": 0
+          "N": 10,
+          "S": 5
         }
       ],
       "icon_key": "snowpack",

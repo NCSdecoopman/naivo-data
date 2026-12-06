@@ -3,77 +3,65 @@
   "massif": "Ubaye",
   "bulletin": {
     "id": 21,
-    "issued_at": "2026-12-05T16:00:00",
-    "valid_until": "2026-12-06T18:00:00",
+    "issued_at": "2026-12-06T16:00:00",
+    "valid_until": "2026-12-07T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Au-dessus de 2600m indice de risque limité, plus bas indice faible.",
-      "spontaneous": "rare avalanche de glissement + quelques boulettes au soleil.",
-      "triggered": "rares petites plaques à haute altitude, formées par le vent d'est.",
+      "max_level": 1,
+      "comment": "Indice de risque faible.",
+      "spontaneous": "peu probables ou rare avalanche de glissement",
+      "triggered": "très rares avalanches de plaque en secteur froid d'altitude",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "altitude",
-        "threshold_m": 2600,
-        "split_axis": "horizontal",
-        "split_label": "2600m",
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2600",
+            "loc": null,
             "risk": 1,
             "evolution_to": null,
-            "position": "bottom"
-          },
-          {
-            "id": "zone2",
-            "loc": ">2600",
-            "risk": 2,
-            "evolution_to": null,
-            "position": "top"
+            "position": null
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": "horizontal",
-          "label": "2600m"
+          "axis": null,
+          "label": null
         },
         "zones": {
-          "bottom": {
+          "center": {
             "text": "1",
             "risk": 1,
-            "evolution_to": null
-          },
-          "top": {
-            "text": "2",
-            "risk": 2,
             "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "label": "Indice de risque faible",
-        "comment": "Stabilisation des rares petites plaques superficielles. Temps ensoleillé, vent faible.",
-        "trend": "down"
+        "comment": "Pas d'évolution. Manteau neigeux stable. Temps calme, sec et ensoleillé.",
+        "trend": "steady"
       }
     },
     "dangerous_aspects": {
       "aspects": {
-        "N": true,
-        "NE": true,
+        "N": false,
+        "NE": false,
         "E": false,
         "SE": false,
         "S": false,
-        "SW": true,
-        "W": true,
-        "NW": true
+        "SW": false,
+        "W": false,
+        "NW": false
       },
       "comment": null,
       "icon_key": "rose-aspects",
@@ -83,22 +71,16 @@
       }
     },
     "sat": {
-      "primary": 2,
+      "primary": 6,
       "secondary": null,
       "labels": {
-        "2": "Neige ventée"
+        "6": "Pas de situation prédominante"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-6"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-02",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-03",
           "min_cm": 0,
@@ -128,6 +110,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -137,60 +125,26 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "RARES PETITES PLAQUES LOCALISÉES À HAUTE ALTITUDE",
-      "text": "RARES PETITES PLAQUES LOCALISÉES À HAUTE ALTITUDE\n\nDéclenchements provoqués : au-dessus de 2600 m environ, de rares petites plaques superficielles se forment en cours de nuit de samedi à dimanche et dimanche matin, seulement dans les quelques secteurs exposés au vent d'est. Elle se trouvent là où le vent modéré parvient à transporter un peu de neige ancienne et former quelques accumulations de surface (essentiellement en Haute-Ubaye). Instabilités peu épaisses et localisées. Observables : un peu de transport de neige, accumulations récentes. \nLà où le vent n'aura pas soufflé, le manteau neigeux est bien stabilisé.\n\nDéparts spontanés : une rare avalanche de glissement possible à n'importe quelle heure du jour et de la nuit, en pentes herbeuses raides ou dalles rocheuses.\nSinon, quelques boulettes près des rochers, dans les pentes raides ensoleillées.",
+      "title": "MANTEAU NEIGEUX STABLE - TRÈS RARES PETITES PLAQUES EN ALTITUDE",
+      "text": "MANTEAU NEIGEUX STABLE - TRÈS RARES PETITES PLAQUES EN ALTITUDE\n\nDéclenchements provoqués : le manteau neigeux est bien stabilisé. Seules de rares et petites structures de plaque récentes peuvent être en place au-dessus de 2400/2600 m dans les orientations ombragées. En effet, le vent d’est modéré dans la nuit de samedi à dimanche a pu localement transporter un peu de neige ancienne en altitude et former de rares accumulations superficielles. \n\nDéparts spontanés : une rare avalanche de glissement n'est pas exclue à n’importe quelle heure du jour ou de la nuit, en pentes raides herbeuses ou dalles rocheuses.\nQuelques boulettes en pentes raides ensoleillées, près des rochers.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : proche des normales pour un début décembre, mais assez hétérogène. Il n'a désormais pas neigé depuis une dizaine de jours. L'enneigement continue de régresser dans les pentes sud.\nMesures de neige : environ 55 cm à la Nivôse de Restefond à 2550 m, 30 cm vers 2000 m après Maljasset, 25 cm au-dessus de Larche vers 2270 m.\n\nLimites de l'enneigement skiable : en ubacs, vers 1500/1700 m sur pentes herbeuses favorables, mais il faut monter à plus de 2000/2200 m dans les adrets avec un peu de pente. Les rochers sont encore peu enfouis en ce début de saison, il faut viser les combes d'altitude mieux enneigées pour espérer un ski un peu plus confortable.\n\nÉtat de la neige de surface : la neige conserve un aspect plutôt poudreux dans les ubacs abrités (évolution vers de la vieille neige sans cohésion), alors qu'elle est souvent plus hétérogène et parfois densifiée/durcie près des crêtes. Dans les adrets, elle est plus ou moins croutée, puis s'humidifie de façon superficielle au soleil en cours de journée.",
+      "text": "Qualification de l'enneigement : proche des normales. Il n'a pas neigé depuis le 26 novembre.\nMesures de neige : 57 cm à la nivôse de Restefond à 2550 m, 29 cm au-dessus de Maljasset vers 2000 m, 23 cm au-dessus de Larche vers 2270 m.\n\nLimites de l'enneigement skiable : en ubacs vers 1500/1700 m sur pentes herbeuses favorables, mais il faut monter à plus de 2000/2200 m dans les adrets avec un peu de pente. Les rochers sont peu enfouis en ce début de saison, il faut viser les combes d'altitude mieux enneigées pour espérer un ski un peu plus confortables. \n\nÉtat de la neige de surface : la neige conserve un aspect plutôt poudreux dans les ubacs abrités (évolution vers de la vieille neige sans cohésion), alors qu'elle est le plus souvent hétérogène et parfois densifiée/durcie près des crêtes. Dans les adrets, neige plus ou moins croutée, qui s'humidifie superficiellement au soleil en cours de journée.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Temps ensoleillé et doux au soleil. Le vent d'est sensible à haute altitude dans la nuit faiblit rapidement en matinée de dimanche.",
+      "comment": "Temps ensoleillé et doux au soleil",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-06T06:00:00",
-          "sky": 0,
-          "iso0_m": 2600,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "E",
-              "kmh": 10
-            },
-            {
-              "dir": "E",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-06T12:00:00",
-          "sky": 0,
-          "iso0_m": 2700,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 10
-            },
-            {
-              "dir": "E",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-06T18:00:00",
-          "sky": 0,
-          "iso0_m": 2700,
+          "time": "2026-12-07T06:00:00",
+          "sky": 1,
+          "iso0_m": 2900,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -199,32 +153,66 @@
               "kmh": 5
             },
             {
-              "dir": "SE",
+              "dir": "NO",
               "kmh": 10
             }
           ]
         },
         {
-          "time": "2026-12-07T00:00:00",
+          "time": "2026-12-07T12:00:00",
+          "sky": 0,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SE",
+              "kmh": 5
+            },
+            {
+              "dir": "NE",
+              "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-12-07T18:00:00",
           "sky": 0,
           "iso0_m": 2800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SE",
+              "dir": "E",
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-08T00:00:00",
+          "sky": 0,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "E",
               "kmh": 5
             },
             {
-              "dir": "N",
-              "kmh": 10
+              "dir": "NE",
+              "kmh": 15
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "limits_m": {
         "north": 1500,
         "south": 1900
@@ -232,7 +220,7 @@
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 10,
+          "N": 5,
           "S": 0
         },
         {

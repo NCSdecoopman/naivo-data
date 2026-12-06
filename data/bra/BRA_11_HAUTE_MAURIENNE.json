@@ -3,8 +3,8 @@
   "massif": "Haute-Maurienne",
   "bulletin": {
     "id": 11,
-    "issued_at": "2026-12-05T16:00:00",
-    "valid_until": "2026-12-06T18:00:00",
+    "issued_at": "2026-12-06T16:00:00",
+    "valid_until": "2026-12-07T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -46,7 +46,7 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "label": "Indice de risque faible",
         "comment": "Nouvelle belle et calme journée en montagne, les conditions évoluent très peu, le manteau reste globalement stable.",
         "trend": "steady"
@@ -83,12 +83,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-02",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-03",
           "min_cm": 0,
           "max_cm": 0,
@@ -117,6 +111,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -127,75 +127,24 @@
     },
     "stability": {
       "title": "MANTEAU STABLE, RARES PLAQUES RÉSIDUELLES EN HAUTE MONTAGNE",
-      "text": "MANTEAU STABLE, RARES PLAQUES RÉSIDUELLES EN HAUTE MONTAGNE\n\nDéclenchements provoqués : rares plaques en neige ventée, généralement localisées près des crêtes ou dans les couloirs très sujets au vent. Ces plaques sont principalement en neige dure et difficiles à déclencher. Elles occasionnent des petites (1) avalanches, éventuellement moyennes (2) au-delà de 2400 m, avec des cassures globalement modestes de 10-30 cm. A la marge, une couche fragile persistante (grains anguleux) est présente à la base du manteau neigeux en plein nord au-delà de 3000 m. Même si cela semble désormais improbable, on ne peut pas exclure un très rare départ en cascade mobilisant cette couche et donnant une grande avalanche (taille 3) avec une cassure pouvant atteindre 1 mètre dans ces secteurs.\n\nDéparts spontanés : \n- rares avalanches de glissement (plaques de fonds) et reptations, généralement sous 2500 m mais parfois plus haut en sud. Elles se déclenchent sur terrain raide propice : herbe ou dalles rocheuses. Tailles 1 à 2.\n- retour des rares petits départs ponctuels en neige humide, dans les versants sud raides bien ensoleillés. Boulettes ou taille 1.",
+      "text": "MANTEAU STABLE, RARES PLAQUES RÉSIDUELLES EN HAUTE MONTAGNE\n\nDéclenchements provoqués : rares plaques en neige ventée, généralement localisées près des crêtes ou dans les couloirs très sujets au vent. Ces plaques sont principalement en neige dure et difficiles à déclencher. Elles occasionnent des petites (1) avalanches, éventuellement moyennes (2) au-delà de 2400 m, avec des cassures globalement modestes de 10-30 cm. A la marge, une couche fragile persistante (grains anguleux) est présente à la base du manteau neigeux en plein nord au-delà de 3000 m. Même si cela semble désormais improbable, on ne peut pas exclure un très rare départ en cascade mobilisant cette couche et donnant une grande avalanche (taille 3) avec une cassure pouvant atteindre 1 mètre dans ces secteurs.\n\nDéparts spontanés : \n- rares avalanches de glissement (plaques de fonds) et reptations, généralement sous 2500 m mais parfois plus haut en sud. Elles se déclenchent sur terrain raide propice : herbe ou dalles rocheuses. Tailles 1 à 2.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : correct pour la saison à toutes altitudes.\n\nLimite skiable : 1600 m sur l'herbe, et plutôt 1800 m sur terrain accidenté en slalomant entre les cailloux... \n \nQualité de la neige : neige croutée le matin, jusqu'à 1800 m en nord et jusqu'à assez haut en sud. Cette croute est bien souvent non portante et pénible sauf en plein sud très raide et bas en altitude où il peut y avoir possibilité de faire du ski de printemps avec la neige qui ramollit dans l'après-midi. Plus haut, vieille poudre légère ou frisette, assez régulièrement cartonnée par le vent (lorsque le carton devient portant sous les skis, il faut se poser la question de la présence d'une plaque dure !).",
+      "text": "Enneigement : correct pour la saison à toutes altitudes.\n\nLimite skiable : 1600 m sur l'herbe, et plutôt 1800 m sur terrain accidenté en slalomant entre les cailloux... \n \nQualité de la neige : neige croutée le matin, parfois jusqu'à 1800 m en nord et jusqu'à assez haut en sud. Cette croute est bien souvent non portante et pénible sauf en plein sud très raide et bas en altitude où il peut y avoir possibilité de faire du ski de printemps avec la neige qui ramollit dans l'après-midi. Plus haut, vieille poudre légère ou frisette, parfois cartonnée par le vent (lorsque le carton devient portant sous les skis, il faut se poser la question de la présence d'une plaque dure !).",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Très belle journée, vent faible.",
+      "comment": "Très belle journée, faible bise.",
       "wind_altitudes_m": [
         2500,
         3500
       ],
       "periods": [
         {
-          "time": "2026-12-06T06:00:00",
-          "sky": 0,
-          "iso0_m": 2600,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "E",
-              "kmh": 10
-            },
-            {
-              "dir": "E",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-06T12:00:00",
-          "sky": 0,
-          "iso0_m": 3000,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "E",
-              "kmh": 10
-            },
-            {
-              "dir": "E",
-              "kmh": 20
-            }
-          ]
-        },
-        {
-          "time": "2026-12-06T18:00:00",
-          "sky": 0,
-          "iso0_m": 3000,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 5
-            },
-            {
-              "dir": "NE",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-07T00:00:00",
-          "sky": 0,
+          "time": "2026-12-07T06:00:00",
+          "sky": 1,
           "iso0_m": 2900,
           "rain_snow_m": null,
           "cloud_sea_m": null,
@@ -206,14 +155,65 @@
             },
             {
               "dir": "NE",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-07T12:00:00",
+          "sky": 0,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SE",
               "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-07T18:00:00",
+          "sky": 0,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-08T00:00:00",
+          "sky": 0,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "limits_m": {
         "north": 1300,
         "south": 1600

@@ -3,8 +3,8 @@
   "massif": "Embrunais Parpaillon",
   "bulletin": {
     "id": 20,
-    "issued_at": "2026-12-05T16:00:00",
-    "valid_until": "2026-12-06T18:00:00",
+    "issued_at": "2026-12-06T15:00:00",
+    "valid_until": "2026-12-07T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -12,7 +12,7 @@
       "max_level": 1,
       "comment": "Indice de risque faible.",
       "spontaneous": "rares en neige humide",
-      "triggered": "rares et peu volumineux",
+      "triggered": "très rares et généralement peu volumineux",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,7 +46,7 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "label": "Indice de risque faible",
         "comment": "Pas d'évolution de la situation nivologique. Indice de danger faible.",
         "trend": "steady"
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-02",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-03",
           "min_cm": 0,
           "max_cm": 0,
@@ -116,6 +110,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-08",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -125,97 +125,97 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "RARES INSTABILITÉS RÉSIDUELLES, BIEN IDENTIFIABLES",
-      "text": "RARES INSTABILITÉS RÉSIDUELLES, BIEN IDENTIFIABLES\n\nDéclenchements provoqués :  le manteau neigeux est bien stabilisé. De rares structures de plaque peuvent encore être présentes en altitude. Ces instabilités, difficiles à déclencher au passage d’un pratiquant, ne génèrent que des avalanches de taille petite, rarement moyenne. Elles sont situées dans les zones d'accumulation par le vent, à partir de 2200 m dans les pentes peu ensoleillées. Formées il y a 10 jours lors de la dernière chute de neige ventée, ces instabilités se sont pour la plupart déstructurées. Les plaques résiduelles sont ainsi dures et bien identifiables. \n\nDéparts spontanés :  rares départs de neige humide. Ponctuels et le plus souvent superficiels, ils peuvent générer une avalanche de petite taille.",
+      "title": "TRÈS RARES INSTABILITÉS RÉSIDUELLES",
+      "text": "TRÈS RARES INSTABILITÉS RÉSIDUELLES \n\nDéclenchements provoqués :  le manteau neigeux est bien stabilisé. De rares structures de plaque peuvent encore être présentes en altitude. Ces instabilités, difficiles à déclencher au passage d’un pratiquant, ne génèrent que des avalanches de taille petite, rarement moyenne. Elles sont situées dans les zones où la neige a été fortement durcie par le vent, à partir de 2200 m dans les pentes peu ensoleillées. Formées il y a 10 jours lors de la dernière chute de neige ventée, ces instabilités se sont pour la plupart déstructurées.\n\nDéparts spontanés :  rares départs de neige humide. Ponctuels et le plus souvent superficiels, ils peuvent générer une avalanche de petite taille, éventuellement sous forme d'avalanche de fond.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : proche des normales ou déficitaire sous 2000 m, il devient excédentaire à haute altitude, à partir de 2300/2400 m.\nDonnées observées : 38 cm à la nivôse du Parpaillon à 2550 m.\n\nLimite de l'enneigement skiable : on peut chausser les skis à partir de 1600/1700 m en versant nord, 2000/2100 m en sud, l'enneigement devient bien confortable 200 à 300 m au-dessus.\n\nÉtat de la neige de surface : neige souvent d'aspect poudreux, durcie par le vent à proximité des crêtes. En adrets pentus, manteau printanier, croûté en surface le matin, s'humidifiant superficiellement en journée.",
+      "text": "Qualification de l'enneigement : proche des normales ou déficitaire sous 2000 m, il devient excédentaire à haute altitude, à partir de 2400/2500 m.\nDonnées observées : 37 cm à la nivôse du Parpaillon à 2550 m.\n\nLimite de l'enneigement skiable : on peut chausser les skis à partir de 1600/1700 m en versant nord, 2000/2100 m en sud. Les cailloux sont peu enfouis à ces altitudes, l'enneigement devient plus confortable pour descendre à skis 200 à 300 m au-dessus.\n\nÉtat de la neige de surface : neige souvent d'aspect poudreux, plus souvent durcie par le vent à proximité des crêtes. En adrets pentus, manteau printanier, croûté en surface le matin, s'humidifiant superficiellement en journée.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Très ensoleillé, la lombarde encore sensible le matin (rafales 30/40 km/h) s'atténue en journée.",
+      "comment": "toujours très ensoleillé, et peu venté",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-06T06:00:00",
-          "sky": 0,
-          "iso0_m": 2600,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 25
-            },
-            {
-              "dir": "E",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-06T12:00:00",
-          "sky": 0,
-          "iso0_m": 2800,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 20
-            },
-            {
-              "dir": "E",
-              "kmh": 20
-            }
-          ]
-        },
-        {
-          "time": "2026-12-06T18:00:00",
-          "sky": 0,
-          "iso0_m": 2800,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 5
-            },
-            {
-              "dir": "NE",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-07T00:00:00",
-          "sky": 0,
+          "time": "2026-12-07T06:00:00",
+          "sky": 1,
           "iso0_m": 2900,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NE",
+              "dir": "O",
               "kmh": 5
             },
             {
               "dir": "NE",
               "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-07T12:00:00",
+          "sky": 0,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-07T18:00:00",
+          "sky": 0,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 5
+            },
+            {
+              "dir": "NE",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-12-08T00:00:00",
+          "sky": 0,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 5
+            },
+            {
+              "dir": "NE",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "limits_m": {
         "north": 1600,
-        "south": 2000
+        "south": 2100
       },
       "levels_cm": [
         {
@@ -226,7 +226,7 @@
         {
           "alt_m": 2000,
           "N": 35,
-          "S": 5
+          "S": 0
         },
         {
           "alt_m": 2500,
