@@ -3,52 +3,64 @@
   "massif": "Thabor",
   "bulletin": {
     "id": 13,
-    "issued_at": "2026-12-06T15:00:00",
-    "valid_until": "2026-12-07T18:00:00",
+    "issued_at": "2026-12-07T16:00:00",
+    "valid_until": "2026-12-08T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 1,
-      "comment": "Indice de risque faible.",
-      "spontaneous": "rares en neige humide",
-      "triggered": "très rares et généralement peu volumineux",
+      "max_level": 2,
+      "comment": "Au-dessus de 2800m indice de risque faible évoluant en limité, plus bas indice faible.",
+      "spontaneous": "peu probables ou rares avalanche de glissement",
+      "triggered": "rares petites plaques localisées à haute altitude",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "none",
-        "threshold_m": null,
-        "split_axis": null,
-        "split_label": null,
+        "type": "altitude",
+        "threshold_m": 2800,
+        "split_axis": "horizontal",
+        "split_label": "2800m",
         "zones": [
           {
             "id": "zone1",
-            "loc": null,
+            "loc": "<2800",
             "risk": 1,
             "evolution_to": null,
-            "position": null
+            "position": "bottom"
+          },
+          {
+            "id": "zone2",
+            "loc": ">2800",
+            "risk": 1,
+            "evolution_to": 2,
+            "position": "top"
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": null,
-          "label": null
+          "axis": "horizontal",
+          "label": "2800m"
         },
         "zones": {
-          "center": {
+          "bottom": {
             "text": "1",
             "risk": 1,
             "evolution_to": null
+          },
+          "top": {
+            "text": "1→2",
+            "risk": 1,
+            "evolution_to": 2
           }
         }
       },
       "j2": {
-        "max_level": 1,
-        "date": "2026-12-08",
-        "label": "Indice de risque faible",
-        "comment": "Pas d'évolution de la situation nivologique. Indice de danger faible.",
+        "max_level": 2,
+        "date": "2026-12-09",
+        "label": "Indice de risque limité",
+        "comment": "Risque en hausse mais restant limité. Renforcement du vent de nord générant des plaques friables en haute montagne.",
         "trend": "steady"
       }
     },
@@ -57,9 +69,9 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": false,
-        "S": false,
-        "SW": false,
+        "SE": true,
+        "S": true,
+        "SW": true,
         "W": true,
         "NW": true
       },
@@ -71,22 +83,16 @@
       }
     },
     "sat": {
-      "primary": 6,
+      "primary": 2,
       "secondary": null,
       "labels": {
-        "6": "Pas de situation prédominante"
+        "2": "Neige ventée"
       },
-      "icon_key": "sat-6"
+      "icon_key": "sat-2"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-03",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-04",
           "min_cm": 0,
@@ -116,6 +122,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -125,8 +137,8 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "TRÈS RARES INSTABILITÉS RÉSIDUELLES",
-      "text": "TRÈS RARES INSTABILITÉS RÉSIDUELLES \n\nDéclenchements provoqués :  le manteau neigeux est bien stabilisé. De très rares structures de plaque peuvent encore être présentes en altitude. Ces instabilités, difficiles à déclencher au passage d’un pratiquant, ne génèrent que des avalanches de taille petite, rarement moyenne. Elles sont situées dans les zones où la neige a été fortement durcie par le vent, à partir de 2200 m dans les pentes peu ensoleillées. Formées il y a 10 jours lors de la dernière chute de neige ventée, ces instabilités se sont pour la plupart déstructurées. Plus rarement encore, au-dessus de 2800 m en versants froids, on ne peut totalement exclure une grande avalanche, en cas de sollicitation d'une couche fragile persistante très enfouie et très difficilement déclenchable par un seul pratiquant.\n\nDéparts spontanés :  rares départs de neige humide. Ponctuels et le plus souvent superficiels, ils peuvent générer une avalanche de petite taille, éventuellement sous forme d'avalanche de fond.",
+      "title": "FORMATION DE PETITES INSTABILITÉS SOUS LE VENT DE NORD",
+      "text": "FORMATION DE PETITES INSTABILITÉS SOUS LE VENT DE NORD\n\nDéclenchements provoqués :  manteau neigeux plutôt stabilisé. De très rares structures de plaque dure peuvent encore être présentes en versants froids de haute altitude. Avalanches de taille petite, rarement moyenne au delà de 2400/2500 m. Par ailleurs, au dessus de 2800/3000 m, mardi après-midi, le vent de nord pourrait générer des plaques friables superficielles en toute orientation, mais réactives au passage d'un skieur.\n\nDéparts spontanés :  rares départs de neige humide. Ponctuels et le plus souvent superficiels, ils peuvent générer une avalanche de taille 1, éventuellement sous forme d'avalanche de fond.",
       "sections": null,
       "icon_key": "stability"
     },
@@ -135,50 +147,16 @@
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "toujours très ensoleillé, et peu venté",
+      "comment": "Soleil se voilant l'après-midi. Bise en haute montagne. +7° à 2000 m et 0 à 3000 m",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-07T06:00:00",
+          "time": "2026-12-08T06:00:00",
           "sky": 1,
-          "iso0_m": 2900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 5
-            },
-            {
-              "dir": "NO",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-07T12:00:00",
-          "sky": 0,
-          "iso0_m": 2800,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 10
-            },
-            {
-              "dir": "NO",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-07T18:00:00",
-          "sky": 0,
-          "iso0_m": 2800,
+          "iso0_m": 2600,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -188,31 +166,65 @@
             },
             {
               "dir": "N",
-              "kmh": 10
+              "kmh": 15
             }
           ]
         },
         {
-          "time": "2026-12-08T00:00:00",
+          "time": "2026-12-08T12:00:00",
           "sky": 0,
+          "iso0_m": 2600,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 20
+            },
+            {
+              "dir": "N",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-08T18:00:00",
+          "sky": 3,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 25
+            },
+            {
+              "dir": "N",
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2026-12-09T00:00:00",
+          "sky": 4,
           "iso0_m": 2800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "E",
-              "kmh": 10
+              "dir": "NO",
+              "kmh": 25
             },
             {
-              "dir": "NO",
-              "kmh": 10
+              "dir": "N",
+              "kmh": 35
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "limits_m": {
         "north": 1300,
         "south": 1900

@@ -3,8 +3,8 @@
   "massif": "Ubaye",
   "bulletin": {
     "id": 21,
-    "issued_at": "2026-12-06T16:00:00",
-    "valid_until": "2026-12-07T18:00:00",
+    "issued_at": "2026-12-07T16:00:00",
+    "valid_until": "2026-12-08T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -45,11 +45,11 @@
         }
       },
       "j2": {
-        "max_level": 1,
-        "date": "2026-12-08",
-        "label": "Indice de risque faible",
-        "comment": "Pas d'évolution. Manteau neigeux stable. Temps calme, sec et ensoleillé.",
-        "trend": "steady"
+        "max_level": 2,
+        "date": "2026-12-09",
+        "label": "Indice de risque limité",
+        "comment": "Risque en hausse en altitude en lien avec la formation de structures de plaque avec le transport de la vieille neige mobilisable par le vent de nord.",
+        "trend": "up"
       }
     },
     "dangerous_aspects": {
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-03",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-04",
           "min_cm": 0,
           "max_cm": 0,
@@ -116,6 +110,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -126,30 +126,47 @@
     },
     "stability": {
       "title": "MANTEAU NEIGEUX STABLE - TRÈS RARES PETITES PLAQUES EN ALTITUDE",
-      "text": "MANTEAU NEIGEUX STABLE - TRÈS RARES PETITES PLAQUES EN ALTITUDE\n\nDéclenchements provoqués : le manteau neigeux est bien stabilisé. Seules de rares et petites structures de plaque récentes peuvent être en place au-dessus de 2400/2600 m dans les orientations ombragées. En effet, le vent d’est modéré dans la nuit de samedi à dimanche a pu localement transporter un peu de neige ancienne en altitude et former de rares accumulations superficielles. \n\nDéparts spontanés : une rare avalanche de glissement n'est pas exclue à n’importe quelle heure du jour ou de la nuit, en pentes raides herbeuses ou dalles rocheuses.\nQuelques boulettes en pentes raides ensoleillées, près des rochers.",
+      "text": "MANTEAU NEIGEUX STABLE - TRÈS RARES PETITES PLAQUES EN ALTITUDE\n\nDéclenchements provoqués : le manteau neigeux est bien stabilisé. Seules de rares et petites structures de plaque récentes peuvent être en place au-dessus de 2400/2600 m dans les orientations ombragées. En effet, le vent de nord à est, par moments modéré, a pu localement transporter un peu de neige ancienne en altitude et former de rares accumulations superficielles. \n\nDéparts spontanés : une rare avalanche de glissement n'est pas exclue à n’importe quelle heure du jour ou de la nuit, en pentes raides herbeuses ou dalles rocheuses.\nQuelques boulettes en pentes raides ensoleillées, près des rochers.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : proche des normales. Il n'a pas neigé depuis le 26 novembre.\nMesures de neige : 57 cm à la nivôse de Restefond à 2550 m, 29 cm au-dessus de Maljasset vers 2000 m, 23 cm au-dessus de Larche vers 2270 m.\n\nLimites de l'enneigement skiable : en ubacs vers 1500/1700 m sur pentes herbeuses favorables, mais il faut monter à plus de 2000/2200 m dans les adrets avec un peu de pente. Les rochers sont peu enfouis en ce début de saison, il faut viser les combes d'altitude mieux enneigées pour espérer un ski un peu plus confortables. \n\nÉtat de la neige de surface : la neige conserve un aspect plutôt poudreux dans les ubacs abrités (évolution vers de la vieille neige sans cohésion), alors qu'elle est le plus souvent hétérogène et parfois densifiée/durcie près des crêtes. Dans les adrets, neige plus ou moins croutée, qui s'humidifie superficiellement au soleil en cours de journée.",
+      "text": "Qualification de l'enneigement : proche des normales. Il n'a pas neigé depuis le 26 novembre.\nMesures de neige : 57 cm à la nivôse de Restefond à 2550 m, 29 cm au-dessus de Maljasset vers 2000 m, 23 cm au-dessus de Larche vers 2270 m.\n\nLimites de l'enneigement skiable : en ubacs vers 1500/1700 m sur pentes herbeuses favorables, mais il faut monter à plus de 2000/2200 m dans les adrets avec un peu de pente. Les rochers sont peu enfouis en ce début de saison, il faut viser les combes d'altitude mieux enneigées pour espérer un ski un peu plus confortables. \n\nÉtat de la neige de surface : la neige conserve un aspect plutôt poudreux dans les ubacs abrités (évolution vers de la vieille neige sans cohésion), alors qu'elle est le plus souvent hétérogène et parfois densifiée/durcie près des crêtes. Dans les adrets, neige d'aspect printanier plus ou moins croutée, qui s'humidifie superficiellement au soleil en cours de journée.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Temps ensoleillé et doux au soleil",
+      "comment": "Arrivée de voiles nuageux de haute altitude en cours / fin de matinée. Encore doux.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-07T06:00:00",
-          "sky": 1,
-          "iso0_m": 2900,
+          "time": "2026-12-08T06:00:00",
+          "sky": 0,
+          "iso0_m": 2700,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SE",
+              "dir": "O",
+              "kmh": 5
+            },
+            {
+              "dir": "E",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-08T12:00:00",
+          "sky": 1,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
               "kmh": 5
             },
             {
@@ -159,60 +176,43 @@
           ]
         },
         {
-          "time": "2026-12-07T12:00:00",
-          "sky": 0,
-          "iso0_m": 2900,
+          "time": "2026-12-08T18:00:00",
+          "sky": 6,
+          "iso0_m": 3000,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SE",
-              "kmh": 5
+              "dir": "NO",
+              "kmh": 10
             },
             {
-              "dir": "NE",
-              "kmh": 10
+              "dir": "N",
+              "kmh": 20
             }
           ]
         },
         {
-          "time": "2026-12-07T18:00:00",
-          "sky": 0,
-          "iso0_m": 2800,
+          "time": "2026-12-09T00:00:00",
+          "sky": 6,
+          "iso0_m": 3100,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "E",
+              "dir": "N",
               "kmh": 10
             },
             {
-              "dir": "NE",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-08T00:00:00",
-          "sky": 0,
-          "iso0_m": 2900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "E",
-              "kmh": 5
-            },
-            {
-              "dir": "NE",
-              "kmh": 15
+              "dir": "N",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "limits_m": {
         "north": 1500,
         "south": 1900
@@ -220,18 +220,18 @@
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 5,
+          "N": 3,
           "S": 0
         },
         {
           "alt_m": 2000,
           "N": 25,
-          "S": 10
+          "S": 5
         },
         {
           "alt_m": 2500,
-          "N": 65,
-          "S": 40
+          "N": 60,
+          "S": 35
         }
       ],
       "icon_key": "snowpack",

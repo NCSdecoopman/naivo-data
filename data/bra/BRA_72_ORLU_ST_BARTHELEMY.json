@@ -3,8 +3,8 @@
   "massif": "Orlu St-Barthelemy",
   "bulletin": {
     "id": 72,
-    "issued_at": "2026-12-06T16:00:00",
-    "valid_until": "2026-12-07T18:00:00",
+    "issued_at": "2026-12-07T17:00:00",
+    "valid_until": "2026-12-08T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -46,7 +46,7 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "label": "Indice de risque faible",
         "comment": "Pas d'évolution",
         "trend": "steady"
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-03",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-04",
           "min_cm": 0,
           "max_cm": 0,
@@ -101,7 +95,7 @@
         {
           "date": "2026-12-06",
           "min_cm": 1,
-          "max_cm": 2
+          "max_cm": 3
         },
         {
           "date": "2026-12-07",
@@ -110,6 +104,11 @@
         },
         {
           "date": "2026-12-08",
+          "min_cm": 0,
+          "max_cm": 0
+        },
+        {
+          "date": "2026-12-09",
           "min_cm": 0,
           "max_cm": 0
         }
@@ -121,77 +120,26 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Manteau neigeux encore trop mince.",
-      "text": "Manteau neigeux encore trop mince.\n\nLe manteau neigeux est encore peu épais, insuffisant pour déclencher une avalanche significative\n\nDéclenchements provoqués :\nTrès peu probable : le manteau neigeux est trop peu épais.\n\n\nDéparts spontanés :\nPeu probable..",
+      "title": "Manteau neigeux encore peu épais",
+      "text": "Manteau neigeux encore peu épais\n\nLe manteau neigeux est encore peu épais, insuffisant pour déclencher une avalanche significative\n\nDéclenchements provoqués :\nTrès peu probable : le manteau neigeux est trop peu épais. La récente chute de neige de samedi soir a pu favoriser la formation de petites plaques en altitude pas encore complètement stabilisées. Elles pourraient céder au passage d'un randonneur, mais leur faible épaisseur ne pourrait que le faire chuter sans risque objectif d'ensevelissement. \n\nDéparts spontanés :\nTrès peu probable.\n\nAutre :  La neige très dure, voire glacée, présente par endroits est favorable aux chutes et glissades.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec jusqu'à présent un seul épisode neigeux significatif depuis le début de la saison. L'enneigement débute autour de 1600 à 1800m dans les pentes ombragées mais ne devient continue que vers 2000m sur le plat. Au soleil, certains massifs sont souvent déneigés jusqu'aux sommets.\n\nQualité de la neige :\nUne fine couche de neige tombée dans la nuit de samedi à dimanche à partir de 1700m est encore présente ce lundi matin dans les pentes ombragées, elle a rapidement fondue au soleil. Elle repose soit au sol, soit sur une neige sans consistance (gros sel) en altitude dans les pentes nord. Les conditions sont donc encore souvent trop justes pour pouvoir se déplacer à ski.",
+      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec jusqu'à présent un seul épisode neigeux significatif depuis le début de la saison. L'enneigement débute autour de 1600 à 1800m en forêt et dans les pentes ombragées, mais est rapidement maigre, voire inexistant dans toutes les pentes au soleil.\n\nQualité de la neige :\nUne fine couche de neige tombée dans la nuit de samedi à dimanche à partir de 1600/1800m résiste bien dans les pentes ombragées. Elle repose soit au sol, soit sur une neige croûtée, soit sur une neige sans consistance (gros sel) en altitude dans les pentes nord. Les conditions sont donc encore souvent trop juste pour pouvoir se déplacer à ski sereinement à l'exception éventuellement de quelques combes au-dessus de 2500m.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Grand beau",
+      "comment": "Grand soleil",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-07T06:00:00",
-          "sky": 0,
-          "iso0_m": 2600,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 10
-            },
-            {
-              "dir": "E",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-07T12:00:00",
-          "sky": 0,
-          "iso0_m": 2700,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 10
-            },
-            {
-              "dir": "NE",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-07T18:00:00",
-          "sky": 0,
+          "time": "2026-12-08T06:00:00",
+          "sky": 6,
           "iso0_m": 2800,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 15
-            },
-            {
-              "dir": "Vrb",
-              "kmh": 20
-            }
-          ]
-        },
-        {
-          "time": "2026-12-08T00:00:00",
-          "sky": 0,
-          "iso0_m": 2900,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -201,17 +149,68 @@
             },
             {
               "dir": "N",
-              "kmh": 25
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2026-12-08T12:00:00",
+          "sky": 1,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 15
+            },
+            {
+              "dir": "N",
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2026-12-08T18:00:00",
+          "sky": 6,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 20
+            },
+            {
+              "dir": "N",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-09T00:00:00",
+          "sky": 6,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 20
+            },
+            {
+              "dir": "N",
+              "kmh": 30
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "limits_m": {
         "north": 1800,
-        "south": 1800
+        "south": 2000
       },
       "levels_cm": [
         {
@@ -221,13 +220,13 @@
         },
         {
           "alt_m": 2000,
-          "N": 10,
-          "S": 2
+          "N": 8,
+          "S": 1
         },
         {
           "alt_m": 2500,
-          "N": 20,
-          "S": 5
+          "N": 15,
+          "S": 2
         }
       ],
       "icon_key": "snowpack",

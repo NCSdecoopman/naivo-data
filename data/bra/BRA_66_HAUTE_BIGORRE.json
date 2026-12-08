@@ -3,8 +3,8 @@
   "massif": "Haute-Bigorre",
   "bulletin": {
     "id": 66,
-    "issued_at": "2026-12-06T16:00:00",
-    "valid_until": "2026-12-07T18:00:00",
+    "issued_at": "2026-12-07T15:00:00",
+    "valid_until": "2026-12-08T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "label": "Indice de risque faible",
-        "comment": "Pas d'évolution nivologique",
+        "comment": "En l'absence de nouvelles chutes de neige, peu d'évolution.",
         "trend": "steady"
       }
     },
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-03",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-04",
           "min_cm": 0,
           "max_cm": 0,
@@ -116,6 +110,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-09",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -126,75 +126,75 @@
     },
     "stability": {
       "title": "MANTEAU STABLE",
-      "text": "MANTEAU STABLE\n\nDéclenchements provoqués : Les anciennes structures de plaques sont détruites en toutes expositions et toutes altitudes. Dans les pentes nord au-dessus de 2300 m, on trouve souvent de la neige sans cohésion. \n\nDéparts spontanés : Il y a trop peu de neige dans les pentes pouvant être à risque (pentes ensoleillées).",
+      "text": "MANTEAU STABLE\n\nDéclenchements provoqués : Manteau neigeux stable et enneigement modeste. \n\nDéparts spontanés : Petite coulée peu probable, mais encore possible très localement près des rochers au fil de l'ensoleillement (quantités modestes en place dans les versants ensoleillés).",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Débutant vers 1400 m en versants nord, 1800 m en sud.\n\nQualité de la neige : \nEn versants sud, manteau printanier, humidifié sur toute l'épaisseur. Dans les pentes bien ombragées, au-dessus de 2300, il est possible de trouver de la vielle poudreuse. Au petit matin, dans les pentes ensoleillé, la neige est regelée à toutes altitudes et se ramollit lentement au fil de l'ensoleillement. Sous 2300 en versant nord,  la neige est dure, souvent croutée. \n\nAutres : Risque de glissades dans les pentes regelées, en nord, la neige ne ramollit pas sous le soleil rasant.",
+      "text": "Enneigement : Débutant vers 1500 m en versants nord, 1900 m en sud.\n\nQualité de la neige : \nEn versants sud, manteau printanier, humidifié sur toute l'épaisseur. Dans les pentes bien ombragées, au-dessus de 2300, il est possible de trouver de la vielle poudreuse. Au petit matin, dans les pentes ensoleillé, la neige est regelée à toutes altitudes et se ramollit lentement au fil de l'ensoleillement. Sous 2300 en versant nord,  la neige est dure, souvent croutée. \n\nAutres : Risque de glissades dans les pentes regelées, en nord, la neige ne ramollit pas sous le soleil rasant.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Conditions anticycloniques, le soleil brille sans partage. L'isotherme 0°C repart en hausse.",
+      "comment": "Belle journée",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-07T06:00:00",
-          "sky": 0,
-          "iso0_m": 2700,
+          "time": "2026-12-08T06:00:00",
+          "sky": 1,
+          "iso0_m": 3100,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SE",
-              "kmh": 10
-            },
-            {
-              "dir": "SE",
-              "kmh": 20
-            }
-          ]
-        },
-        {
-          "time": "2026-12-07T12:00:00",
-          "sky": 0,
-          "iso0_m": 2800,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "E",
+              "dir": "N",
               "kmh": 5
             },
             {
-              "dir": "E",
+              "dir": "NE",
               "kmh": 20
             }
           ]
         },
         {
-          "time": "2026-12-07T18:00:00",
-          "sky": 0,
+          "time": "2026-12-08T12:00:00",
+          "sky": 1,
           "iso0_m": 3000,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NE",
-              "kmh": 5
+              "kmh": 10
             },
             {
               "dir": "NE",
-              "kmh": 20
+              "kmh": 30
             }
           ]
         },
         {
-          "time": "2026-12-08T00:00:00",
-          "sky": 0,
+          "time": "2026-12-08T18:00:00",
+          "sky": 6,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-09T00:00:00",
+          "sky": 6,
           "iso0_m": 3100,
           "rain_snow_m": null,
           "cloud_sea_m": null,
@@ -205,14 +205,14 @@
             },
             {
               "dir": "NE",
-              "kmh": 20
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "limits_m": {
         "north": 1500,
         "south": 2000
@@ -225,7 +225,7 @@
         },
         {
           "alt_m": 2000,
-          "N": 25,
+          "N": 20,
           "S": 2
         },
         {
