@@ -3,8 +3,8 @@
   "massif": "Luchonnais",
   "bulletin": {
     "id": 68,
-    "issued_at": "2026-12-07T15:00:00",
-    "valid_until": "2026-12-08T18:00:00",
+    "issued_at": "2026-12-08T15:00:00",
+    "valid_until": "2026-12-09T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "label": "Indice de risque faible",
-        "comment": "En l'absence de nouvelles chutes de neige, peu d'évolution.",
+        "comment": "Pas d'évolution, arrivée d'une perturbation la nuit suivante.",
         "trend": "steady"
       }
     },
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-04",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 2.0
-        },
-        {
           "date": "2026-12-05",
           "min_cm": 0,
           "max_cm": 0,
@@ -116,6 +110,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -125,97 +125,97 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Faible enneigement.",
-      "text": "Faible enneigement. \n\nDéclenchements provoqués : Manteau neigeux stable et enneigement modeste. \n\nDéparts spontanés : Petite coulée peu probable, mais encore possible très localement près des rochers au fil de l'ensoleillement (quantités modestes en place dans les versants ensoleillés).",
+      "title": "MANTEAU STABLE",
+      "text": "MANTEAU STABLE\n\nDéclenchements provoqués : Manteau neigeux stable et enneigement modeste. \n\nDéparts spontanés : Petit coulé peu probable, (quantités modestes en place dans les versants ensoleillés).",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Débutant vers 1800/1900 m en versants nord, 2000/2100 m en sud.\n\nQualité de la neige : \nEn versants sud, manteau printanier, humidifié sur toute l'épaisseur. Dans les pentes bien ombragées, au-dessus de 2300, il est possible de trouver de la vielle poudreuse. Au petit matin, dans les pentes ensoleillé, la neige est regelée à toutes altitudes et se ramollit lentement au fil de l'ensoleillement. Sous 2300 en versant nord,  la neige est dure, souvent croutée. \n\nAutres : Risque de glissades dans les pentes regelées, en nord, la neige ne ramollit pas sous le soleil rasant.",
+      "text": "Enneigement : Débutant vers 1800 m en versants nord, 2200 m en sud.\n\nQualité de la neige : \nEn versants sud, manteau printanier, humidifié sur toute l'épaisseur. Dans les pentes bien ombragées, au-dessus de 2300 m, il est possible de trouver de la vielle poudreuse. Au petit matin, dans les pentes ensoleillé, la neige est regelée à toutes altitudes et se ramollit lentement au fil de l'ensoleillement. Sous 2300 m en versant nord,  la neige est dure, souvent croutée. \n\nAutres : Risque de glissades dans les pentes regelées en nord, la neige ne ramollit pas sous le soleil rasant.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Belle journée",
+      "comment": "Le temps est sec et assez bien ensoleillé malgrés un voil d'altitude plus ou moins présent. Petit renforcement du vent en altitude l'après-midi.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-08T06:00:00",
-          "sky": 1,
-          "iso0_m": 2900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 10
-            },
-            {
-              "dir": "NE",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-08T12:00:00",
-          "sky": 1,
-          "iso0_m": 2900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 10
-            },
-            {
-              "dir": "NE",
-              "kmh": 35
-            }
-          ]
-        },
-        {
-          "time": "2026-12-08T18:00:00",
-          "sky": 6,
-          "iso0_m": 2900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 10
-            },
-            {
-              "dir": "NE",
-              "kmh": 35
-            }
-          ]
-        },
-        {
-          "time": "2026-12-09T00:00:00",
+          "time": "2026-12-09T06:00:00",
           "sky": 6,
           "iso0_m": 3000,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
+              "dir": "E",
               "kmh": 10
             },
             {
+              "dir": "NO",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-09T12:00:00",
+          "sky": 6,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 25
+            },
+            {
+              "dir": "N",
+              "kmh": 50
+            }
+          ]
+        },
+        {
+          "time": "2026-12-09T18:00:00",
+          "sky": 2,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
               "dir": "NE",
               "kmh": 30
+            },
+            {
+              "dir": "NE",
+              "kmh": 65
+            }
+          ]
+        },
+        {
+          "time": "2026-12-10T00:00:00",
+          "sky": 0,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 25
+            },
+            {
+              "dir": "N",
+              "kmh": 50
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "limits_m": {
         "north": 1800,
-        "south": 2100
+        "south": 2200
       },
       "levels_cm": [
         {
@@ -231,7 +231,7 @@
         {
           "alt_m": 2500,
           "N": 30,
-          "S": 18
+          "S": 15
         }
       ],
       "icon_key": "snowpack",

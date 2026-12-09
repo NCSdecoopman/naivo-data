@@ -3,36 +3,36 @@
   "massif": "Vanoise",
   "bulletin": {
     "id": 10,
-    "issued_at": "2026-12-07T16:00:00",
-    "valid_until": "2026-12-08T18:00:00",
+    "issued_at": "2026-12-08T16:00:00",
+    "valid_until": "2026-12-09T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
-      "comment": "Au-dessus de 2800m indice de risque faible évoluant en limité, plus bas indice faible.",
-      "spontaneous": "rares avalanches de glissement et rares nouvelles plaques ventées à haute altitude.",
-      "triggered": "quelques nouvelles plaques ventées avec le vent à haute altitude.",
+      "comment": "Au-dessus de 2200m indice de risque limité, plus bas indice faible.",
+      "spontaneous": "rares départs en neige ventée, rares avalanches de glissement.",
+      "triggered": "quelques instabilités en neige ventées.",
       "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2800,
+        "threshold_m": 2200,
         "split_axis": "horizontal",
-        "split_label": "2800m",
+        "split_label": "2200m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2800",
+            "loc": "<2200",
             "risk": 1,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2800",
-            "risk": 1,
-            "evolution_to": 2,
+            "loc": ">2200",
+            "risk": 2,
+            "evolution_to": null,
             "position": "top"
           }
         ]
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2800m"
+          "label": "2200m"
         },
         "zones": {
           "bottom": {
@@ -50,17 +50,17 @@
             "evolution_to": null
           },
           "top": {
-            "text": "1→2",
-            "risk": 1,
-            "evolution_to": 2
+            "text": "2",
+            "risk": 2,
+            "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 2,
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "label": "Indice de risque limité",
-        "comment": "Avec le vent et l'arrivée d'une perturbation, de nouvelles instabilités sont attendues.",
+        "comment": "Nouvelle perturbation et maintient du vent : formation de quelques instabilités.",
         "trend": "steady"
       }
     },
@@ -69,9 +69,9 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": true,
-        "S": true,
-        "SW": true,
+        "SE": false,
+        "S": false,
+        "SW": false,
         "W": true,
         "NW": true
       },
@@ -94,12 +94,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-04",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-05",
           "min_cm": 0,
@@ -129,103 +123,109 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-10",
+          "min_cm": 5,
+          "max_cm": 10,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 0,
-        "last_48h_max_cm": 0
+        "last_48h_min_cm": 5,
+        "last_48h_max_cm": 10
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "MANTEAU STABLE MAIS FORMATION DE NOUVELLES PLAQUES EN HAUTE MONTAGNE.",
-      "text": "MANTEAU STABLE MAIS FORMATION DE NOUVELLES PLAQUES EN HAUTE MONTAGNE.\n\nDéclenchements provoqués : formations de quelques nouvelles instabilités en neige ventée par le vent de nord-ouest qui se lève dans l'après midi à haute altitude au dessus de 2800/3000 m.  Près des crêtes ou des ruptures de pentes, ces plaques, friables ou densifiées, sont bien réactives au passage d'un skieur. Plus fréquentes au fil de l'après-midi avec le transport par le vent, elles se génèrent par transport de la vielle neige dans les secteurs restés poudreux (frisette de faces planes). Elles occasionnent des petites à moyennes avalanches (taille 1 à 2), avec des cassures globalement modestes de 10-30 cm.\nObservables : accumulations, fissure devant les skis, transport de la neige en cours.\n\nDéparts spontanés : \n- Rares nouveaux départs en neige ventée, avec le vent de secteur nord qui se lève dans l'après-midi au dessus de 2800/3000m, près des crêtes et des ruptures de pentes.\n- rares avalanches de glissement (plaques de fonds) et reptations, généralement sous 2500 m mais parfois plus haut en sud. Elles se déclenchent sur terrain raide propice : herbe ou dalles rocheuses. Tailles 1 à 2.",
+      "title": "Nouvelles plaques ventées.",
+      "text": "Nouvelles plaques ventées.\n\nDéclenchements provoqués : quelques plaques en neige ventée, dans les ruptures de pentes ou près des crêtes au dessus de 2200 m en ouest, nord et est. Ces plaques friables ou densifiées sont faciles à déclencher au passage d'un skieur. Elles sont formées par le transport de la vielle neige restée poudreuse (frisette de faces planes) par le vent de secteur nord. Elles occasionnent des petites à moyennes avalanches (tailles 1 à 2), avec des cassures globalement de 20-40 cm.\nObservables : accumulations, fissure devant les skis, signes de transport de la neige.\n\nDéparts spontanés :\n- rares départs en neige ventée, près des crêtes ou des talus raides au fil du transport par le vent de la neige restée poudreuse en ouest, nord et est. Au dessus de 2800 m, on ne peut exclure une (très) rare grande (taille 3) avalanche dans le cas d'un départ en cascade sollicitant des couches fragiles persistantes enfouies.\n- rares avalanches de glissement (plaques de fonds), généralement sous 2500 m mais parfois plus haut en sud. Elles se déclenchent sur terrain raide propice : herbe ou dalles rocheuses. Tailles 1 à 2.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : globalement très bon pour la saison à toutes altitudes.\n\nLimite skiable : dès 1500/1600m pour trouver un enneigement faible mais continu. 1800 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : neige croutée le matin parfois jusqu'à 2200 m en nord et même beaucoup plus haut en sud. Cette croute est bien souvent non portante et pénible sauf en plein sud très raide et bas en altitude où il peut y avoir possibilité de faire du ski de printemps avec la neige qui ramollit un peu dans l'après-midi. Plus haut, vieille poudre légère ou frisette. Cette poudreuse est en passe d'être cartonnée par le vent au dessus de 2800/3000 m. (Si le carton devient portant sous les skis, il faut se poser la question de la présence d'une plaque dure !).",
+      "text": "Enneigement : globalement très bon pour la saison à toutes altitudes.\n\nLimite skiable : dès 1500/1600m pour trouver un enneigement faible mais continu. 1800 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : neige croutée le matin parfois jusqu'à 2200 m en nord et même beaucoup plus haut en sud. Plus haut, vieille poudre légère ou frisette en train d'être cartonnée par le vent au dessus de 2800/3000 m. (Si le carton devient portant sous les skis, il faut se poser la question de la présence d'une plaque dure !).",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Dégagé mais nombreux nuages d'altitude, jour blanc possible.",
+      "comment": "Nuageux le matin, faibles chutes en début de soirée l'après-midi, vent de secteur nord 40 à 60 km/h.",
       "wind_altitudes_m": [
         2500,
         3500
       ],
       "periods": [
         {
-          "time": "2026-12-08T06:00:00",
+          "time": "2026-12-09T06:00:00",
+          "sky": 0,
+          "iso0_m": 2400,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-09T12:00:00",
           "sky": 1,
-          "iso0_m": 2700,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 5
-            },
-            {
-              "dir": "N",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-08T12:00:00",
-          "sky": 6,
-          "iso0_m": 2800,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 10
-            },
-            {
-              "dir": "N",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-08T18:00:00",
-          "sky": 6,
-          "iso0_m": 2600,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 10
-            },
-            {
-              "dir": "N",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-09T00:00:00",
-          "sky": 3,
-          "iso0_m": 2500,
+          "iso0_m": 1900,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 10
+              "kmh": 15
             },
             {
               "dir": "N",
-              "kmh": 45
+              "kmh": 50
+            }
+          ]
+        },
+        {
+          "time": "2026-12-09T18:00:00",
+          "sky": 3,
+          "iso0_m": 1800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 25
+            },
+            {
+              "dir": "N",
+              "kmh": 55
+            }
+          ]
+        },
+        {
+          "time": "2026-12-10T00:00:00",
+          "sky": 61,
+          "iso0_m": 1800,
+          "rain_snow_m": 1400,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 30
+            },
+            {
+              "dir": "NO",
+              "kmh": 55
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "limits_m": {
         "north": 1300,
         "south": 1500
