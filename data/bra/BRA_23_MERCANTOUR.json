@@ -3,16 +3,16 @@
   "massif": "Mercantour",
   "bulletin": {
     "id": 23,
-    "issued_at": "2026-12-08T15:00:00",
-    "valid_until": "2026-12-09T18:00:00",
+    "issued_at": "2026-12-09T16:00:00",
+    "valid_until": "2026-12-10T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 1,
-      "comment": "Indice de risque faible.",
-      "spontaneous": "peu probables",
-      "triggered": "rares et petites instabilités en formation",
+      "max_level": 2,
+      "comment": "Indice de risque limité.",
+      "spontaneous": "petits départs sous l'effet du vent, en Haute Tinée",
+      "triggered": "instabilités peu volumineuses mais facilement déclenchables en Haute Tinée",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -24,7 +24,7 @@
           {
             "id": "zone1",
             "loc": null,
-            "risk": 1,
+            "risk": 2,
             "evolution_to": null,
             "position": null
           }
@@ -38,17 +38,17 @@
         },
         "zones": {
           "center": {
-            "text": "1",
-            "risk": 1,
+            "text": "2",
+            "risk": 2,
             "evolution_to": null
           }
         }
       },
       "j2": {
-        "max_level": 1,
-        "date": "2026-12-10",
-        "label": "Indice de risque faible",
-        "comment": "Instabilités formées par le vent encore en place. Indice de danger limité.",
+        "max_level": 2,
+        "date": "2026-12-11",
+        "label": "Indice de risque limité",
+        "comment": "Peu d'évolution de la situation nivologique, pilotée par le transport de vieille neige par le vent. Indice de danger limité.",
         "trend": "steady"
       }
     },
@@ -56,11 +56,11 @@
       "aspects": {
         "N": true,
         "NE": true,
-        "E": false,
+        "E": true,
         "SE": false,
         "S": false,
         "SW": false,
-        "W": false,
+        "W": true,
         "NW": true
       },
       "comment": null,
@@ -81,12 +81,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-05",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-06",
           "min_cm": 0,
@@ -114,8 +108,12 @@
         {
           "date": "2026-12-10",
           "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
+          "max_cm": 0
+        },
+        {
+          "date": "2026-12-11",
+          "min_cm": 0,
+          "max_cm": 0
         }
       ],
       "totals": {
@@ -125,94 +123,94 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "MANTEAU NEIGEUX STABLE - TRÈS RARES PETITES PLAQUES EN ALTITUDE",
-      "text": "MANTEAU NEIGEUX STABLE - TRÈS RARES PETITES PLAQUES EN ALTITUDE\n\nDéclenchements provoqués : le manteau neigeux est bien stabilisé. Toutefois, de rares instabilités parviennent à se former l'après-midi à haute altitude, notamment en Haute Tinée, au-dessus de 2400 m environ. Un seul pratiquant peut déclencher une petite avalanche de plaques. Ces instabilités se forment sous l'effet du vent, dans les pentes d'un large secteur nord où la neige était restée d'aspect poudreux. Elles se matérialisent sous forme de plaques d'aspect friable, difficilement détectables par le pratiquant.\n\nDéparts spontanés : une avalanche de plaque à vent de petite taille est possible en fin de journée, dans les pentes d'altitude chargées par le vent de nord en Haute Tinée.",
+      "title": "INSTABILITÉS SUPERFICIELLES ET RÉACTIVES EN HAUTE TINÉE",
+      "text": "INSTABILITÉS SUPERFICIELLES ET RÉACTIVES EN HAUTE TINÉE\n\nDéclenchements provoqués : instabilités limitées aux pentes d'altitude concernées par le transport de neige par le vent. Déclenchables par un seul pratiquant, elles peuvent générer une avalanche de plaques, restant généralement de petite taille (taille 1), et sont plus fréquentes en Haute Tinée. Ces instabilités se situent plutôt en orientations ouest, nord et est au-dessus de 2400 m, là où la neige était resté d'aspect poudreux, et le transport par le vent efficace.\n\nDéparts spontanés : une avalanche de plaque à vent de petite taille reste possible dans les pentes d'altitude chargées par le vent de nord en Haute Tinée.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : tout juste correct pour un début décembre en Haute-Tinée, globalement déficitaire sur le reste du massif.  Il n'a pas neigé depuis le 26 novembre.\nDonnée observée : 22 cm à la station nivôse de Millefonts à 2430 m.\n\nLimites de l'enneigement skiable : en ubacs vers 1600/1800 m sur pentes herbeuses favorables, mais cailloux très peu enfouis. Pratique du ski limitée à quelques combes d'altitude. Les adrets ne sont que rarement skiables, encore peu de neige sur le massif.\n\nÉtat de la neige de surface : souvent durcie par le vent ,d'aspect encore poudreux (vieille poudreuse sans cohésion) en secteurs peu ensoleillés ni ventés.  Dans les adrets, neige d'aspect printanier plus ou moins croutée, s'humidifiant un peu moins que les derniers jours.",
+      "text": "Qualification de l'enneigement : tout juste correct pour un début décembre en Haute-Tinée, globalement déficitaire sur le reste du massif.  Il n'a pas neigé depuis le 26 novembre.\nDonnée observée : 22 cm à la station nivôse de Millefonts à 2430 m.\n\nLimites de l'enneigement skiable : en ubacs vers 1600/1800 m sur pentes herbeuses favorables, mais cailloux très peu enfouis. Pratique du ski limitée à quelques combes d'altitude. Les adrets ne sont que rarement skiables, encore peu de neige sur le massif.\n\nÉtat de la neige de surface : souvent durcie par le vent près des crêtes exposées, d'aspect encore poudreux (vieille poudreuse sans cohésion) en secteurs peu ensoleillés ni ventés. Dans les adrets, Dans les adrets, neige dure, regelée, humidification limitée en journée.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Bien ensoleillé, vent assez fort sur les crêtes l'après-midi",
+      "comment": "assez ensoleillé en journée, accalmie du vent en journée. Il se renforce fortement en soirée",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-09T06:00:00",
-          "sky": 0,
-          "iso0_m": 2900,
+          "time": "2026-12-10T06:00:00",
+          "sky": 6,
+          "iso0_m": 2600,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "Vrb",
-              "kmh": 5
+              "dir": "NO",
+              "kmh": 20
             },
             {
               "dir": "NO",
-              "kmh": 15
+              "kmh": 40
             }
           ]
         },
         {
-          "time": "2026-12-09T12:00:00",
-          "sky": 1,
+          "time": "2026-12-10T12:00:00",
+          "sky": 6,
           "iso0_m": 2700,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 5
+              "kmh": 15
             },
             {
               "dir": "NO",
-              "kmh": 20
+              "kmh": 30
             }
           ]
         },
         {
-          "time": "2026-12-09T18:00:00",
-          "sky": 0,
-          "iso0_m": 2600,
+          "time": "2026-12-10T18:00:00",
+          "sky": 6,
+          "iso0_m": 2800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 10
+              "kmh": 15
             },
             {
-              "dir": "N",
-              "kmh": 40
+              "dir": "NO",
+              "kmh": 30
             }
           ]
         },
         {
-          "time": "2026-12-10T00:00:00",
-          "sky": 0,
-          "iso0_m": 2600,
+          "time": "2026-12-11T00:00:00",
+          "sky": 6,
+          "iso0_m": 2700,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 20
+              "kmh": 60
             },
             {
-              "dir": "N",
-              "kmh": 55
+              "dir": "NO",
+              "kmh": 80
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "limits_m": {
         "north": 1800,
         "south": 2200

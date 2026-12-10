@@ -3,64 +3,52 @@
   "massif": "Thabor",
   "bulletin": {
     "id": 13,
-    "issued_at": "2026-12-08T16:00:00",
-    "valid_until": "2026-12-09T18:00:00",
+    "issued_at": "2026-12-09T16:00:00",
+    "valid_until": "2026-12-10T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Au-dessus de 2200m indice de risque limité, plus bas indice faible.",
-      "spontaneous": "rares ruptures spontanées dans les accumulations",
-      "triggered": "plaques ventée en formation sous le fort vent de nord",
+      "max_level": 3,
+      "comment": "Indice de risque limité évoluant en marqué.",
+      "spontaneous": "en cas de surcharge du au vent.",
+      "triggered": "plaques ventées en place et en formation sous le fort vent de nord.",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "altitude",
-        "threshold_m": 2200,
-        "split_axis": "horizontal",
-        "split_label": "2200m",
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2200",
-            "risk": 1,
-            "evolution_to": null,
-            "position": "bottom"
-          },
-          {
-            "id": "zone2",
-            "loc": ">2200",
+            "loc": null,
             "risk": 2,
-            "evolution_to": null,
-            "position": "top"
+            "evolution_to": 3,
+            "position": null
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": "horizontal",
-          "label": "2200m"
+          "axis": null,
+          "label": null
         },
         "zones": {
-          "bottom": {
-            "text": "1",
-            "risk": 1,
-            "evolution_to": null
-          },
-          "top": {
-            "text": "2",
-            "risk": 2,
-            "evolution_to": null
+          "center": {
+            "text": "2→3",
+            "risk": 3,
+            "evolution_to": 3
           }
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2026-12-10",
-        "label": "Indice de risque limité",
-        "comment": "Risque en hausse mais restant limité. Sous le fort vent de nord et l'arrivée d'un perturbation en fin de journée, de nouvelles instabilités sont attendues.",
+        "max_level": 3,
+        "date": "2026-12-11",
+        "label": "Indice de risque marqué",
+        "comment": "Maintien d'un risque marqué. De nouvelles chutes de neige sont attendues sur le nord du massif dans la nuit de jeudi à vendredi. Formation de nouvelles plaques encore sensibles au passage d'un skieur.",
         "trend": "steady"
       }
     },
@@ -94,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-05",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-06",
           "min_cm": 0,
           "max_cm": 0,
@@ -128,52 +110,58 @@
           "min_cm": 1,
           "max_cm": 3,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-11",
+          "min_cm": 1,
+          "max_cm": 10,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 1,
-        "last_48h_max_cm": 3
+        "last_48h_min_cm": 2,
+        "last_48h_max_cm": 13
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "FORMATION DE NOUVELLES INSTABILITÉS EN NEIGE VENTÉE EN ALTITUDE",
-      "text": "FORMATION DE NOUVELLES INSTABILITÉS EN NEIGE VENTÉE EN ALTITUDE\n\nDéclenchements provoqués :  plaques en formation au dessus de 2200 m, sous l'action d'un fort vent de nord qui transporte la vieille poudreuse des versants froids. Plus fréquentes au fil de la journée, ces plaques sont bien réactives et peuvent occasionner de petites ou moyennes avalanches (taille 1 à 2). Par ailleurs, au dessus de 2800/3000 m et en toute orientation, une grande avalanche de taille 3 non exclue en cas de départ en cascade. \n\nDéparts spontanés :  une plaque surchargée par le vent peut céder spontanément. Taille 1 à 2.",
+      "title": "NOMBREUSES INSTABILITÉS FACILEMENT DÉCLENCHABLES DANS LA NEIGE VENTÉE",
+      "text": "NOMBREUSES INSTABILITÉS FACILEMENT DÉCLENCHABLES DANS LA NEIGE VENTÉE\n\nDéclenchements provoqués :  nombreuses plaques en place et en formation sous l'action du fort vent de nord qui transporte de la neige sans cohésion présente principalement dans les versants froids (ouest à est en passant par le nord) au-dessus de 2000/2200 m environ. Ces plaques, d'aspect durci par le vent, deviennent très facilement déclenchables au passage d'un skieur. Elles génèrent des avalanches de taille petite (taille 1) à moyenne (taille 2) et sont possibles en toutes orientations, même si plus nombreuses dans les versants froids. Par ailleurs, au dessus de 2800/3000 m et en toute orientation, une grande avalanche de taille 3 non exclue en cas de départ en cascade. \nEn soirée et nuit de jeudi à vendredi, de nouvelles plaques réactives se forment sur le nord du massif avec la mise en place de faibles chutes de neige encore très ventées. \n\nDéparts spontanés : avalanches de taille petite (taille 1) à moyenne (taille 2) par surcharge du au vent.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : proche des normales pour un début décembre.\nDonnées observées : vers 2500 m, 50 cm dans le vallon du Chardonnet, et 37 cm à la nivôse du Galibier.\n\nLimite de l'enneigement skiable : on peut chausser les skis à partir de 1400/1500 m en versant nord, 1900/2000 m en sud.\n\nÉtat de la neige de surface :  souvent durcie par le vent, encore d'aspect poudreux dans les secteurs bien abrités du vent, notamment loin des crêtes ou en parties supérieures de forêts. En adrets pentus, manteau neigeux bien croûté en surface.",
+      "text": "Qualification de l'enneigement : proche des normales pour un début décembre.\nDonnées observées : vers 2500 m, 51 cm dans le vallon du Chardonnet, et 37 cm à la nivôse du Galibier.\n\nLimite de l'enneigement skiable : on peut chausser les skis à partir de 1400/1500 m en versant nord, 1900/2000 m en sud.\n\nÉtat de la neige de surface :  souvent durcie par le vent, encore d'aspect poudreux dans les secteurs bien abrités du vent, notamment loin des crêtes ou en parties supérieures de forêts. En adrets pentus, manteau neigeux bien croûté en surface.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Dégradation en fin de journée. Un peu de neige le soir 1/3 cm.",
+      "comment": "Ensoleillé en journée. Devenant nuageux en fin de journée. Faibles chutes de neige la nuit suivante vers la Savoie, jusqu'à 10 cm vers le Thabor.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-09T06:00:00",
+          "time": "2026-12-10T06:00:00",
           "sky": 6,
-          "iso0_m": 2700,
+          "iso0_m": 2000,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 30
+              "kmh": 40
             },
             {
-              "dir": "N",
-              "kmh": 40
+              "dir": "NO",
+              "kmh": 60
             }
           ]
         },
         {
-          "time": "2026-12-09T12:00:00",
-          "sky": 0,
-          "iso0_m": 2300,
+          "time": "2026-12-10T12:00:00",
+          "sky": 6,
+          "iso0_m": 2100,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -188,24 +176,24 @@
           ]
         },
         {
-          "time": "2026-12-09T18:00:00",
-          "sky": 3,
-          "iso0_m": 2100,
+          "time": "2026-12-10T18:00:00",
+          "sky": 6,
+          "iso0_m": 2400,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 45
+              "kmh": 35
             },
             {
-              "dir": "N",
+              "dir": "NO",
               "kmh": 60
             }
           ]
         },
         {
-          "time": "2026-12-10T00:00:00",
+          "time": "2026-12-11T00:00:00",
           "sky": 61,
           "iso0_m": 2000,
           "rain_snow_m": 1500,
@@ -213,18 +201,18 @@
           "wind": [
             {
               "dir": "NO",
-              "kmh": 50
+              "kmh": 40
             },
             {
               "dir": "NO",
-              "kmh": 65
+              "kmh": 55
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "limits_m": {
         "north": 1300,
         "south": 1900

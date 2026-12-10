@@ -3,8 +3,8 @@
   "massif": "Couserans",
   "bulletin": {
     "id": 69,
-    "issued_at": "2026-12-08T16:00:00",
-    "valid_until": "2026-12-09T18:00:00",
+    "issued_at": "2026-12-09T16:00:00",
+    "valid_until": "2026-12-10T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -45,11 +45,11 @@
         }
       },
       "j2": {
-        "max_level": 1,
-        "date": "2026-12-10",
-        "label": "Indice de risque faible",
-        "comment": "Pas d'évolution attendue du risque",
-        "trend": "steady"
+        "max_level": 2,
+        "date": "2026-12-11",
+        "label": "Indice de risque limité",
+        "comment": "Évolution possible en risque 2 selon les cumuls neigeux attendus au-delà de 2000 m en journée de vendredi.",
+        "trend": "up"
       }
     },
     "dangerous_aspects": {
@@ -82,11 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-05",
-          "min_cm": 0,
-          "max_cm": 0
-        },
-        {
           "date": "2026-12-06",
           "min_cm": 2,
           "max_cm": 4
@@ -99,17 +94,26 @@
         {
           "date": "2026-12-08",
           "min_cm": 0,
-          "max_cm": 0
+          "max_cm": 0,
+          "rain_mm": 0.0
         },
         {
           "date": "2026-12-09",
           "min_cm": 0,
-          "max_cm": 0
+          "max_cm": 0,
+          "rain_mm": 0.0
         },
         {
           "date": "2026-12-10",
           "min_cm": 0,
-          "max_cm": 0
+          "max_cm": 0,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-11",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 3.0
         }
       ],
       "totals": {
@@ -120,7 +124,7 @@
     },
     "stability": {
       "title": "Manteau neigeux encore peu épais",
-      "text": "Manteau neigeux encore peu épais\n\nLe manteau neigeux est encore peu épais, insuffisant pour déclencher une avalanche significative\n\nDéclenchements provoqués :\nTrès peu probable : le manteau neigeux est trop peu épais.\n\nDéparts spontanés :\nTrès peu probable.\n\nAutre :  La neige très dure, voire glacée, présente par endroits est favorable aux chutes et glissades.",
+      "text": "Manteau neigeux encore peu épais\n\nLe manteau neigeux est encore peu épais, insuffisant pour déclencher une avalanche significative\nDéclenchements provoqués :\nTrès peu probable : le manteau neigeux est trop peu épais.\n\nDéparts spontanés :\nTrès peu probable.\n\nAutre :  La neige très dure, voire glacée, présente par endroits est favorable aux chutes et glissades.",
       "sections": null,
       "icon_key": "stability"
     },
@@ -129,50 +133,16 @@
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Journée plutôt ensoleillée, parfois voilée",
+      "comment": "Ensoleillée sur le haut relief, plus incertain en moyenne montagne et vallées.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-09T06:00:00",
-          "sky": 6,
-          "iso0_m": 2900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 10
-            },
-            {
-              "dir": "N",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-09T12:00:00",
-          "sky": 6,
+          "time": "2026-12-10T06:00:00",
+          "sky": 1,
           "iso0_m": 2300,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 15
-            },
-            {
-              "dir": "N",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-09T18:00:00",
-          "sky": 6,
-          "iso0_m": 2100,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -187,26 +157,60 @@
           ]
         },
         {
-          "time": "2026-12-10T00:00:00",
-          "sky": 1,
+          "time": "2026-12-10T12:00:00",
+          "sky": 6,
+          "iso0_m": 2400,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 15
+            },
+            {
+              "dir": "Vrb",
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2026-12-10T18:00:00",
+          "sky": 7,
           "iso0_m": 2200,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 10
+              "dir": "O",
+              "kmh": 20
             },
             {
               "dir": "N",
+              "kmh": 40
+            }
+          ]
+        },
+        {
+          "time": "2026-12-11T00:00:00",
+          "sky": 4,
+          "iso0_m": 2200,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
               "kmh": 30
+            },
+            {
+              "dir": "N",
+              "kmh": 55
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "limits_m": {
         "north": 1700,
         "south": 2600
@@ -219,12 +223,12 @@
         },
         {
           "alt_m": 2000,
-          "N": 11,
+          "N": 10,
           "S": 0
         },
         {
           "alt_m": 2500,
-          "N": 19,
+          "N": 20,
           "S": 0
         }
       ],
