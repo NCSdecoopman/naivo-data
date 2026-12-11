@@ -3,52 +3,64 @@
   "massif": "Chablais",
   "bulletin": {
     "id": 1,
-    "issued_at": "2026-12-09T16:00:00",
-    "valid_until": "2026-12-10T18:00:00",
+    "issued_at": "2026-12-10T16:00:00",
+    "valid_until": "2026-12-11T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Indice de risque limité évoluant en marqué.",
-      "spontaneous": "Départs au sol.",
-      "triggered": "plaques à vents près des crêtes",
+      "comment": "Au-dessus de 1800m indice de risque marqué, plus bas indice limité.",
+      "spontaneous": "départ dans la neige fraiche.",
+      "triggered": "nombreuses plaques dans la neige fraiche",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "none",
-        "threshold_m": null,
-        "split_axis": null,
-        "split_label": null,
+        "type": "altitude",
+        "threshold_m": 1800,
+        "split_axis": "horizontal",
+        "split_label": "1800m",
         "zones": [
           {
             "id": "zone1",
-            "loc": null,
+            "loc": "<1800",
             "risk": 2,
-            "evolution_to": 3,
-            "position": null
+            "evolution_to": null,
+            "position": "bottom"
+          },
+          {
+            "id": "zone2",
+            "loc": ">1800",
+            "risk": 3,
+            "evolution_to": null,
+            "position": "top"
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": null,
-          "label": null
+          "axis": "horizontal",
+          "label": "1800m"
         },
         "zones": {
-          "center": {
-            "text": "2→3",
+          "bottom": {
+            "text": "2",
+            "risk": 2,
+            "evolution_to": null
+          },
+          "top": {
+            "text": "3",
             "risk": 3,
-            "evolution_to": 3
+            "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "label": "Indice de risque marqué",
-        "comment": "Risque marqué dans la neige fraiche. Temps nuageux avec encore quelques averses de neige en première partie de journée.",
+        "comment": "En cours de stabilisation en adret, toujours une instabilité marquée dans un large secteur W/N/E. Temps plus clément et ensoleillé.",
         "trend": "steady"
       }
     },
@@ -71,22 +83,17 @@
       }
     },
     "sat": {
-      "primary": 2,
-      "secondary": null,
+      "primary": 1,
+      "secondary": 3,
       "labels": {
-        "2": "Neige ventée"
+        "1": "Neige fraîche",
+        "3": "Couche fragile persistante"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-06",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-07",
           "min_cm": 0,
@@ -113,106 +120,112 @@
         },
         {
           "date": "2026-12-11",
-          "min_cm": 15,
-          "max_cm": 25,
+          "min_cm": 20,
+          "max_cm": 30,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "min_cm": 3,
+          "max_cm": 7,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 20,
-        "last_48h_max_cm": 35
+        "last_48h_min_cm": 23,
+        "last_48h_max_cm": 37
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Instabilités en hausse en journée.",
-      "text": "Instabilités en hausse en journée.\n\nDéclenchements provoqués : \n* Plaques à vent dans la neige froide, principalement au-dessus de 1800 m. De plus en plus nombreuses au fil de la journée, car elles se forment sous le vent de N/NO sensible. Principalement vers les crêtes/arêtes. Ces plaques sont très sensibles quand elles s'accumulent dans les secteurs W/N/E. Taille 1 plus rarement 2 (petite rarement moyenne). \nObservables : transport de neige par le vent, zones d'accumulations, fissures sous les skis…\n* En soirée, de nouvelles plaques se forment dans les chutes de neige fraiche ventée. Ces plaques sont très sensibles, surtout dans un large secteur W/N/E. Elles sont de plus en plus épaisses au fil des heures.\n\nDéparts spontanés : \n* Plaques de fond/avalanches de glissement : possible en tous versants. Départ possible à toute heure du jour et de la nuit, dans les pentes raides et lisses (zones herbeuses, dalles rocheuses). Taille 1 à 2 (petite à moyenne). \nObservables : reptations, gueules de baleine.",
+      "title": "Instabilités dans la neige fraiche ventée.",
+      "text": "Instabilités dans la neige fraiche ventée. \n\nDéclenchements provoqués : \n* Nombreuses plaques dans la neige fraiche ventée. Plus nombreuses, épaisses en altitudes et dans les accumulations formées par le vent de N/NO. Ces plaques sont encore plus sensibles au-dessus de 1800/2000 m dans les pentes W/N/E dû à la présence d'une sous-couche fragile persistante. Taille 1 à 2 (petite à moyenne). \nObservables : épaisseur de neige fraiche, zones d'accumulations, fissures sous les skis…\n\nDéparts spontanés : \n* Sous les chutes de neige les plus intenses de la nuit, départs ponctuels dans la neige fraiche. Départ plus probable en altitude et dans les secteurs W/N/E dû à la présence de sous-couche fragile persistante. Taille 1 à 2 (petite à moyenne).\n* En journée (moins probables que pendant la nuit), sous l'effet du transport de neige par le vent, départ possibles d'une plaque à vent. Taille 1 à 2 (petite à moyenne)",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : \nPour la saison, l’enneigement est correct, sous 2000 m et bon au-dessus de 2000 m.  \nOn peut chausser les skis au-dessus de 1400 m en nord et 1500 m en sud. Il reste encore quelques cailloux qui ne sont pas ou à peine recouvert de neige. Quantité de neige beaucoup plus faible en forêt. \n\nQualité de la neige jeudi :\n* En dessous de 1700/1800 m : très fine couche de neige fraiche sur un fond de neige dure regelée.\n* Au-dessus de 1800 m : fine couche de neige fraiche reposant sur un fond dense en adret, vieille poudreuse en ubacs. Près des crêtes la neige est plus soufflée. Des accumulations se forment en journée sous l'effet du vent de N/NO surtout près des crêtes.",
+      "text": "Enneigement : \nPour la saison, l’enneigement est correct, sous 2000 m et bon au-dessus de 2000 m.  \nOn peut chausser les skis au-dessus de 1300 m environ. Il reste encore quelques cailloux qui ne sont pas ou à peine recouvert de neige. Quantité de neige beaucoup plus faible en forêt. \n\nQualité de la neige vendredi :\n* En dessous de 1700/1800 m : 10/20 cm de neige fraiche sur un fond de neige dure regelée jusqu'à 1500 m environ, sans sous couche en dessous de 1300/1500 m.\n* Au-dessus de 1800 m : 20/30 cm de neige fraiche reposant sur un fond dense en adret, vieille poudreuse en ubacs. Près des crêtes la neige est plus soufflée. Des accumulations se forment en journée sous l'effet du vent de N/NO surtout près des crêtes.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Faibles averses de neige et vent sensible avant l'arrivée d'une perturbation en soirée. Températures à 2000 m :  de -4°C à 1°C.",
+      "comment": "En journée, nuageux avec quelques averses de neige. Températures à 2000 m : de -5 à -2°C.",
       "wind_altitudes_m": [
         2000,
         2500
       ],
       "periods": [
         {
-          "time": "2026-12-10T06:00:00",
+          "time": "2026-12-11T06:00:00",
           "sky": 80,
-          "iso0_m": 1700,
+          "iso0_m": 1600,
           "rain_snow_m": 1200,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "O",
-              "kmh": 20
-            },
-            {
-              "dir": "NO",
+              "dir": "SO",
               "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-10T12:00:00",
-          "sky": 80,
-          "iso0_m": 1700,
-          "rain_snow_m": 1300,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 15
-            },
-            {
-              "dir": "NO",
-              "kmh": 35
-            }
-          ]
-        },
-        {
-          "time": "2026-12-10T18:00:00",
-          "sky": 63,
-          "iso0_m": 1900,
-          "rain_snow_m": 1500,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 25
-            },
-            {
-              "dir": "O",
-              "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2026-12-11T00:00:00",
-          "sky": 63,
-          "iso0_m": 1700,
-          "rain_snow_m": 1200,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 35
             },
             {
               "dir": "NO",
               "kmh": 65
             }
           ]
+        },
+        {
+          "time": "2026-12-11T12:00:00",
+          "sky": 80,
+          "iso0_m": 1500,
+          "rain_snow_m": 1200,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 35
+            },
+            {
+              "dir": "NO",
+              "kmh": 45
+            }
+          ]
+        },
+        {
+          "time": "2026-12-11T18:00:00",
+          "sky": 80,
+          "iso0_m": 1500,
+          "rain_snow_m": 1200,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 35
+            },
+            {
+              "dir": "NO",
+              "kmh": 45
+            }
+          ]
+        },
+        {
+          "time": "2026-12-12T00:00:00",
+          "sky": 81,
+          "iso0_m": 1300,
+          "rain_snow_m": 1000,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 30
+            },
+            {
+              "dir": "N",
+              "kmh": 45
+            }
+          ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "limits_m": {
         "north": 1300,
         "south": 1500
@@ -225,13 +238,13 @@
         },
         {
           "alt_m": 1500,
-          "N": 30,
-          "S": 10
+          "N": 35,
+          "S": 15
         },
         {
           "alt_m": 2000,
-          "N": 60,
-          "S": 40
+          "N": 65,
+          "S": 45
         }
       ],
       "icon_key": "snowpack",

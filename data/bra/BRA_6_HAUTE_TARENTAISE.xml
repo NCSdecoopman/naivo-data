@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <?xml-stylesheet type="text/xsl" href="../web/bra.xslt"?>
-<BULLETINS_NEIGE_AVALANCHE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" TYPEBULLETIN="BRA" ID="6" MASSIF="Haute-Tarentaise" DATEBULLETIN="2026-12-09T16:00:00" DATEECHEANCE="2026-12-10T18:00:00" DATEVALIDITE="2026-12-10T18:00:00" DATEDIFFUSION="2026-12-09T16:02:00" AMENDEMENT="false">
-  <DateValidite>2026-12-10T18:00:00</DateValidite>
+<BULLETINS_NEIGE_AVALANCHE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" TYPEBULLETIN="BRA" ID="6" MASSIF="Haute-Tarentaise" DATEBULLETIN="2026-12-10T16:00:00" DATEECHEANCE="2026-12-11T18:00:00" DATEVALIDITE="2026-12-11T18:00:00" DATEDIFFUSION="2026-12-10T16:27:00" AMENDEMENT="false">
+  <DateValidite>2026-12-11T18:00:00</DateValidite>
   <CARTOUCHERISQUE>
-    <RISQUE RISQUE1="2" EVOLURISQUE1="3" LOC1="" ALTITUDE="" RISQUE2="" EVOLURISQUE2="" LOC2="" RISQUEMAXI="3" COMMENTAIRE="Indice de risque limité évoluant en marqué." RISQUEMAXIJ2="3" DATE_RISQUE_J2="2026-12-11T00:00:00"/>
+    <RISQUE RISQUE1="2" EVOLURISQUE1="" LOC1="&lt;1800" ALTITUDE="1800" RISQUE2="3" EVOLURISQUE2="" LOC2="&gt;1800" RISQUEMAXI="3" COMMENTAIRE="Au-dessus de 1800m indice de risque marqué, plus bas indice limité." RISQUEMAXIJ2="3" DATE_RISQUE_J2="2026-12-12T00:00:00"/>
     <PENTE NE="true" E="true" SE="true" S="true" SW="true" W="true" NW="true" N="true" COMMENTAIRE=""/>
-    <ACCIDENTEL><![CDATA[instabilités en neige ventées de plus en plus nombreuses.]]></ACCIDENTEL>
+    <ACCIDENTEL><![CDATA[nombreuses instabilités dans la neige ventées.]]></ACCIDENTEL>
     <NATUREL><![CDATA[quelques départs en neige ventée, rares avalanches de glissement.]]></NATUREL>
     <RESUME><![CDATA[Départs spontanés : quelques départs en neige ventée, rares avalanches de glissement.
-Déclenchements skieurs : instabilités en neige ventées de plus en plus nombreuses.]]></RESUME>
+Déclenchements skieurs : nombreuses instabilités dans la neige ventées.]]></RESUME>
     <RisqueJ2><![CDATA[Indice de risque marqué]]></RisqueJ2>
-    <CommentaireRisqueJ2><![CDATA[Chutes de neige ventées dans la nuit de jeudi à vendredi, reposant sur une couche de faible cohésion : augmentation nette du risque.]]></CommentaireRisqueJ2>
+    <CommentaireRisqueJ2><![CDATA[Le vent continue de souffler et alimente les instabilités : le risque reste marqué.]]></CommentaireRisqueJ2>
     <AVIS/>
     <VIGILANCE/>
     <ImageRisque>montagne_risques_6.png</ImageRisque>
@@ -18,26 +18,20 @@ Déclenchements skieurs : instabilités en neige ventées de plus en plus nombre
   </CARTOUCHERISQUE>
   <STABILITE>
     <SitAvalTyp SAT1="2" SAT2="3"/>
-    <TITRE><![CDATA[Transport de neige par le vent gagnant en efficacité, puis chutes de neige : nouvelles instabilités réactives.]]></TITRE>
-    <TEXTESANSTITRE><![CDATA[Déclenchements provoqués :
- - Quelques plaques sont déjà en place ce jeudi matin, elles sont de plus en plus fréquentes en journée là où le vent transporte la neige (dès 2200/2400 m, selon l'exposition au vent). Essentiellement des avalanches de taille 1 avec cassure de 20 à 40 cm.
- - En soirée de jeudi, ces plaques deviennent nombreuses avec les chutes de neige ventées. On attend des avalanche de taille 1 à 2, avec des cassures allant jusqu’à 60 cm.
-Dans tous les cas, on les trouve surtout derrière les ruptures de pente et sous les crêtes. Elles sont réactives partout où la surface était jusqu'alors en vieille poudre (grains anguleux), c-à-d dès 1800/2000 m en Nord, plus haut selon l'orientation et la pente. 
+    <TITRE><![CDATA[Chutes de neige et vent : nouvelles instabilités réactives.]]></TITRE>
+    <TEXTESANSTITRE><![CDATA[Déclenchements provoqués : De nombreuses instabilités sont en place. Elles se sont formées avec l'épisode de vent débuté mercredi, et ont été alimentées par les chutes de neige ventées de la nuit de jeudi à vendredi. Le vent ce vendredi entretient ces instabilités. Ces dernières sont très réactives dans les pentes restées poudreuses jusqu'alors (vieille poudre, grains anguleux = couche fragile persistante), c-a-d potentiellement partout où la pente n'était pas suffisamment basse, raide ou Sud pour être croutée. Par exemple, on trouvait encore de la vieille poudre dès 1800 m en Nord, donc les nouvelles plaques y sont réactives. Les avalanches sont généralement de taille 1 à 2, voire taille 3 au-dessus de 2500 m, avec des cassures allant jusqu'à  80 cm.
 Observables : accumulations, fissure devant les skis, signes de transport de la neige, densité plus importante en surface.
 
 Départs spontanés :
- - Au-dessus de 2500 m, quelques départs en neige ventée sont possibles en journée et à fortiori en soirée, près des crêtes ou des talus raides au fil du transport par le vent. Tailles 1 à 2.
+ - Au-dessus de l'altitude des forêts, quelques départs spontanés en neige ventée sont possibles près des crêtes ou des talus raides, au fil du transport par le vent. Tailles 1 à 2, localement 3 à  haute altitude.
  - Rares avalanches de glissement (plaques de fonds), généralement sous 2500 m mais parfois plus haut en sud. Elles se déclenchent sur terrain raide propice : herbe ou dalles rocheuses. Tailles 1 à 2.]]></TEXTESANSTITRE>
-    <TEXTE><![CDATA[Transport de neige par le vent gagnant en efficacité, puis chutes de neige : nouvelles instabilités réactives.
+    <TEXTE><![CDATA[Chutes de neige et vent : nouvelles instabilités réactives.
 
-Déclenchements provoqués :
- - Quelques plaques sont déjà en place ce jeudi matin, elles sont de plus en plus fréquentes en journée là où le vent transporte la neige (dès 2200/2400 m, selon l'exposition au vent). Essentiellement des avalanches de taille 1 avec cassure de 20 à 40 cm.
- - En soirée de jeudi, ces plaques deviennent nombreuses avec les chutes de neige ventées. On attend des avalanche de taille 1 à 2, avec des cassures allant jusqu’à 60 cm.
-Dans tous les cas, on les trouve surtout derrière les ruptures de pente et sous les crêtes. Elles sont réactives partout où la surface était jusqu'alors en vieille poudre (grains anguleux), c-à-d dès 1800/2000 m en Nord, plus haut selon l'orientation et la pente. 
+Déclenchements provoqués : De nombreuses instabilités sont en place. Elles se sont formées avec l'épisode de vent débuté mercredi, et ont été alimentées par les chutes de neige ventées de la nuit de jeudi à vendredi. Le vent ce vendredi entretient ces instabilités. Ces dernières sont très réactives dans les pentes restées poudreuses jusqu'alors (vieille poudre, grains anguleux = couche fragile persistante), c-a-d potentiellement partout où la pente n'était pas suffisamment basse, raide ou Sud pour être croutée. Par exemple, on trouvait encore de la vieille poudre dès 1800 m en Nord, donc les nouvelles plaques y sont réactives. Les avalanches sont généralement de taille 1 à 2, voire taille 3 au-dessus de 2500 m, avec des cassures allant jusqu'à  80 cm.
 Observables : accumulations, fissure devant les skis, signes de transport de la neige, densité plus importante en surface.
 
 Départs spontanés :
- - Au-dessus de 2500 m, quelques départs en neige ventée sont possibles en journée et à fortiori en soirée, près des crêtes ou des talus raides au fil du transport par le vent. Tailles 1 à 2.
+ - Au-dessus de l'altitude des forêts, quelques départs spontanés en neige ventée sont possibles près des crêtes ou des talus raides, au fil du transport par le vent. Tailles 1 à 2, localement 3 à  haute altitude.
  - Rares avalanches de glissement (plaques de fonds), généralement sous 2500 m mais parfois plus haut en sud. Elles se déclenchent sur terrain raide propice : herbe ou dalles rocheuses. Tailles 1 à 2.]]></TEXTE>
   </STABILITE>
   <QUALITE>
@@ -45,37 +39,33 @@ Départs spontanés :
 
 Limite skiable : dès 1500/1600 m pour trouver un enneigement faible mais continu. 1800 m pour trouver une épaisseur conséquente . 
  
-Qualité de la neige : croûte plus ou moins portante jusqu'à 1800/2000 m en nord et même beaucoup plus haut en sud. Plus haut la vieille poudre est en train d'être cartonnée par le vent. (Si le carton devient portant sous les skis, il faut se poser la question de la présence d'une plaque dure !). La surface est parfois recouverte de quelques centimètres de neige fraîche redistribuée par le vent. Nouvelle couche en constitution à partir de la fin d'après-midi.]]></TEXTE>
+Qualité de la neige : saupoudrage dès 1300 m. On trouve une sous-couche à partir de 1400 m en Nord et 1500/1600 m en Sud. Vers 1800/2000 m, il y a 15/20 cm de neige fraîche (voire 30 cm sur le Nord du massif) parfois densifiée par le vent. Au-delà de la limite de la forêt, et jusqu’aux sommets, les cumuls sont rendus hétérogènes par le vent. La neige en surface est alors parfois en poudre dense, cartonnée voire dure. Attention, les accumulations peuvent héberger des structures de plaques.]]></TEXTE>
   </QUALITE>
-  <ENNEIGEMENT DATE="2026-12-09T00:00:00" LimiteSud="1500" LimiteNord="1300">
-    <NIVEAU ALTI="1500" N="20" S="10"/>
+  <ENNEIGEMENT DATE="2026-12-10T00:00:00" LimiteSud="800" LimiteNord="800">
+    <NIVEAU ALTI="1500" N="22" S="12"/>
     <NIVEAU ALTI="2000" N="100" S="90"/>
     <NIVEAU ALTI="2500" N="120" S="90"/>
     <ImageEnneigement>montagne_enneigement_6.png</ImageEnneigement>
   </ENNEIGEMENT>
   <NEIGEFRAICHE ALTITUDESS="1800">
-    <NEIGE24H DATE="2026-12-06T00:00:00" SS24Min="0" SS24Max="0" RR24="0"/>
     <NEIGE24H DATE="2026-12-07T00:00:00" SS24Min="0" SS24Max="0" RR24="0"/>
     <NEIGE24H DATE="2026-12-08T00:00:00" SS24Min="0" SS24Max="0" RR24="0"/>
     <NEIGE24H DATE="2026-12-09T00:00:00" SS24Min="0" SS24Max="0" RR24="0"/>
     <NEIGE24H DATE="2026-12-10T00:00:00" SS24Min="2" SS24Max="4" RR24="0"/>
     <NEIGE24H DATE="2026-12-11T00:00:00" SS24Min="15" SS24Max="30" RR24="0"/>
+    <NEIGE24H DATE="2026-12-12T00:00:00" SS24Min="1" SS24Max="3" RR24="0"/>
     <ImageNeigeFraiche>graphe_neige_fraiche_6.png</ImageNeigeFraiche>
   </NEIGEFRAICHE>
   <METEO ALTITUDEVENT1="2500" ALTITUDEVENT2="3500">
-    <COMMENTAIRE>Couvert toute la journée, bouché et brouillard de pente intermittent. Quelques flocons en journée, fortes chutes de neige en soirée. Vent sensible en altitude.</COMMENTAIRE>
-    <ECHEANCE DATE="2026-12-10T06:00:00" FF1="30" DD1="NO" FF2="65" DD2="N" ISO0="2000" PLUIENEIGE="1500" TEMPSSENSIBLE="81" MERNUAGES="-1"/>
-    <ECHEANCE DATE="2026-12-10T12:00:00" FF1="20" DD1="NO" FF2="55" DD2="N" ISO0="1900" PLUIENEIGE="1500" TEMPSSENSIBLE="81" MERNUAGES="-1"/>
-    <ECHEANCE DATE="2026-12-10T18:00:00" FF1="25" DD1="NO" FF2="55" DD2="NO" ISO0="2000" PLUIENEIGE="1000" TEMPSSENSIBLE="80" MERNUAGES="-1"/>
-    <ECHEANCE DATE="2026-12-11T00:00:00" FF1="40" DD1="O" FF2="70" DD2="O" ISO0="1900" PLUIENEIGE="1000" TEMPSSENSIBLE="63" MERNUAGES="-1"/>
+    <COMMENTAIRE>Après les chutes de neige de la nuit, le ciel reste bouché en journée, avec quelques flocons sur le relief. Rares eclaircies en fin d'après-midi. Le vent très sensible faiblit un peu en journée.</COMMENTAIRE>
+    <ECHEANCE DATE="2026-12-11T06:00:00" FF1="45" DD1="NO" FF2="70" DD2="NO" ISO0="1900" PLUIENEIGE="1100" TEMPSSENSIBLE="63" MERNUAGES="-1"/>
+    <ECHEANCE DATE="2026-12-11T12:00:00" FF1="40" DD1="NO" FF2="70" DD2="NO" ISO0="1600" PLUIENEIGE="1200" TEMPSSENSIBLE="61" MERNUAGES="-1"/>
+    <ECHEANCE DATE="2026-12-11T18:00:00" FF1="35" DD1="NO" FF2="55" DD2="NO" ISO0="1500" PLUIENEIGE="1100" TEMPSSENSIBLE="81" MERNUAGES="-1"/>
+    <ECHEANCE DATE="2026-12-12T00:00:00" FF1="30" DD1="NO" FF2="55" DD2="NO" ISO0="1500" PLUIENEIGE="1000" TEMPSSENSIBLE="81" MERNUAGES="-1"/>
     <ImageMeteo>apercu_meteo_6.png</ImageMeteo>
   </METEO>
   <BSH>
     <METEO>
-      <ECHEANCE DATE="2026-12-03T06:00:00" FF1="5" DD1="Vrb" FF2="10" DD2="NE" ISO0="3100" PLUIENEIGE="-1" TEMPSSENSIBLE="6"/>
-      <ECHEANCE DATE="2026-12-03T12:00:00" FF1="10" DD1="Vrb" FF2="15" DD2="O" ISO0="3100" PLUIENEIGE="-1" TEMPSSENSIBLE="6"/>
-      <ECHEANCE DATE="2026-12-03T18:00:00" FF1="5" DD1="Vrb" FF2="15" DD2="O" ISO0="3100" PLUIENEIGE="-1" TEMPSSENSIBLE="6"/>
-      <ECHEANCE DATE="2026-12-04T00:00:00" FF1="5" DD1="Vrb" FF2="10" DD2="S" ISO0="3100" PLUIENEIGE="-1" TEMPSSENSIBLE="6"/>
       <ECHEANCE DATE="2026-12-04T06:00:00" FF1="5" DD1="Vrb" FF2="10" DD2="SO" ISO0="2900" PLUIENEIGE="-1" TEMPSSENSIBLE="6"/>
       <ECHEANCE DATE="2026-12-04T12:00:00" FF1="5" DD1="Vrb" FF2="10" DD2="SO" ISO0="2900" PLUIENEIGE="-1" TEMPSSENSIBLE="3"/>
       <ECHEANCE DATE="2026-12-04T18:00:00" FF1="5" DD1="Vrb" FF2="10" DD2="O" ISO0="2800" PLUIENEIGE="-1" TEMPSSENSIBLE="3"/>
@@ -99,14 +89,13 @@ Qualité de la neige : croûte plus ou moins portante jusqu'à 1800/2000 m en no
       <ECHEANCE DATE="2026-12-09T06:00:00" FF1="10" DD1="O" FF2="30" DD2="NO" ISO0="2300" PLUIENEIGE="-1" TEMPSSENSIBLE="0"/>
       <ECHEANCE DATE="2026-12-09T12:00:00" FF1="15" DD1="O" FF2="45" DD2="NO" ISO0="2100" PLUIENEIGE="-1" TEMPSSENSIBLE="7"/>
       <ECHEANCE DATE="2026-12-09T18:00:00" FF1="25" DD1="NO" FF2="55" DD2="NO" ISO0="1900" PLUIENEIGE="1200" TEMPSSENSIBLE="61"/>
-      <ECHEANCE DATE="2026-12-10T00:00:00" FF1="30" DD1="NO" FF2="60" DD2="NO" ISO0="1800" PLUIENEIGE="1500" TEMPSSENSIBLE="61"/>
+      <ECHEANCE DATE="2026-12-10T00:00:00" FF1="30" DD1="NO" FF2="60" DD2="NO" ISO0="1800" PLUIENEIGE="700" TEMPSSENSIBLE="61"/>
+      <ECHEANCE DATE="2026-12-10T06:00:00" FF1="30" DD1="NO" FF2="65" DD2="N" ISO0="2000" PLUIENEIGE="1400" TEMPSSENSIBLE="81"/>
+      <ECHEANCE DATE="2026-12-10T12:00:00" FF1="20" DD1="NO" FF2="55" DD2="N" ISO0="1900" PLUIENEIGE="1500" TEMPSSENSIBLE="81"/>
+      <ECHEANCE DATE="2026-12-10T18:00:00" FF1="25" DD1="NO" FF2="55" DD2="NO" ISO0="2000" PLUIENEIGE="1200" TEMPSSENSIBLE="80"/>
+      <ECHEANCE DATE="2026-12-11T00:00:00" FF1="40" DD1="O" FF2="70" DD2="O" ISO0="1900" PLUIENEIGE="800" TEMPSSENSIBLE="63"/>
     </METEO>
     <ENNEIGEMENTS>
-      <ENNEIGEMENT DATE="2026-12-03T00:00:00" LimiteSud="1500" LimiteNord="1300">
-        <NIVEAU ALTI="1500" N="20" S="10"/>
-        <NIVEAU ALTI="2000" N="100" S="90"/>
-        <NIVEAU ALTI="2500" N="120" S="90"/>
-      </ENNEIGEMENT>
       <ENNEIGEMENT DATE="2026-12-04T00:00:00" LimiteSud="1500" LimiteNord="1300">
         <NIVEAU ALTI="1500" N="20" S="10"/>
         <NIVEAU ALTI="2000" N="100" S="90"/>
@@ -137,23 +126,28 @@ Qualité de la neige : croûte plus ou moins portante jusqu'à 1800/2000 m en no
         <NIVEAU ALTI="2000" N="100" S="90"/>
         <NIVEAU ALTI="2500" N="120" S="90"/>
       </ENNEIGEMENT>
+      <ENNEIGEMENT DATE="2026-12-10T00:00:00" LimiteSud="800" LimiteNord="800">
+        <NIVEAU ALTI="1500" N="22" S="12"/>
+        <NIVEAU ALTI="2000" N="100" S="90"/>
+        <NIVEAU ALTI="2500" N="120" S="90"/>
+      </ENNEIGEMENT>
     </ENNEIGEMENTS>
     <NEIGEFRAICHE ALTITUDESS="1800">
-      <NEIGE24H DATE="2026-12-04T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-05T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-06T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-07T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-08T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-09T00:00:00" SS24Min="0" SS24Max="0"/>
+      <NEIGE24H DATE="2026-12-10T00:00:00" SS24Min="2" SS24Max="4"/>
     </NEIGEFRAICHE>
     <RISQUES>
-      <RISQUE DATE="2026-12-03T00:00:00" RISQUEMAXI="2"/>
       <RISQUE DATE="2026-12-04T00:00:00" RISQUEMAXI="2"/>
       <RISQUE DATE="2026-12-05T00:00:00" RISQUEMAXI="2"/>
       <RISQUE DATE="2026-12-06T00:00:00" RISQUEMAXI="1"/>
       <RISQUE DATE="2026-12-07T00:00:00" RISQUEMAXI="1"/>
       <RISQUE DATE="2026-12-08T00:00:00" RISQUEMAXI="2"/>
       <RISQUE DATE="2026-12-09T00:00:00" RISQUEMAXI="2"/>
+      <RISQUE DATE="2026-12-10T00:00:00" RISQUEMAXI="3"/>
     </RISQUES>
     <Image7derniersjours>sept_derniers_jours_6.png</Image7derniersjours>
     <Image7derniersjours_portrait>sept_derniers_jours_portrait_6.png</Image7derniersjours_portrait>

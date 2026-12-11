@@ -3,16 +3,16 @@
   "massif": "Cerdagne Canigou",
   "bulletin": {
     "id": 74,
-    "issued_at": "2026-12-09T16:00:00",
-    "valid_until": "2026-12-10T18:00:00",
+    "issued_at": "2026-12-10T16:00:00",
+    "valid_until": "2026-12-11T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 1,
       "comment": "Indice de risque faible.",
-      "spontaneous": "Très peu probables",
-      "triggered": "Très peu probables",
+      "spontaneous": "Très peu probables.",
+      "triggered": "Très peu probables.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "label": "Indice de risque faible",
-        "comment": "Pas d'évolution attendue du risque",
+        "comment": "Pas d'évolution du risque prévue.",
         "trend": "steady"
       }
     },
@@ -82,11 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-06",
-          "min_cm": 1,
-          "max_cm": 3
-        },
-        {
           "date": "2026-12-07",
           "min_cm": 0,
           "max_cm": 0
@@ -114,17 +109,23 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-12",
+          "min_cm": 0,
+          "max_cm": 1,
+          "rain_mm": 1.0
         }
       ],
       "totals": {
         "last_48h_min_cm": 0,
-        "last_48h_max_cm": 0
+        "last_48h_max_cm": 1
       },
       "icon_key": "snowfall"
     },
     "stability": {
       "title": "Manteau neigeux encore très peu épais",
-      "text": "Manteau neigeux encore très peu épais\n\nLe manteau neigeux est encore très peu épais, insuffisant pour déclencher une avalanche significative\n\nDéclenchements provoqués :\nTrès peu probable.\n\nDéparts spontanés :\nTrès peu probable.\n\nAutre :  La neige très dure, voire glacée, présente par endroits est favorable aux chutes et glissades.",
+      "text": "Manteau neigeux encore très peu épais\n\nLe manteau neigeux est encore très peu épais, insuffisant pour déclencher une avalanche significative.\n\nDéclenchements provoqués :\nTrès peu probable.\n\nDéparts spontanés :\nTrès peu probable.\n\nAutre :  La neige très dure, voire glacée, présente par endroits est favorable aux chutes et glissades.",
       "sections": null,
       "icon_key": "stability"
     },
@@ -133,84 +134,84 @@
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Assez bien ensoleillé.",
+      "comment": "Quelques rares flocons en matinée, éclaircies dans l'après-midi.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-10T06:00:00",
+          "time": "2026-12-11T06:00:00",
+          "sky": 81,
+          "iso0_m": 2200,
+          "rain_snow_m": 1800,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 50
+            },
+            {
+              "dir": "NO",
+              "kmh": 70
+            }
+          ]
+        },
+        {
+          "time": "2026-12-11T12:00:00",
+          "sky": 81,
+          "iso0_m": 2000,
+          "rain_snow_m": 1700,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 55
+            },
+            {
+              "dir": "NO",
+              "kmh": 85
+            }
+          ]
+        },
+        {
+          "time": "2026-12-11T18:00:00",
           "sky": 6,
-          "iso0_m": 2700,
+          "iso0_m": 2500,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 35
+              "kmh": 55
             },
             {
-              "dir": "N",
-              "kmh": 60
+              "dir": "NO",
+              "kmh": 85
             }
           ]
         },
         {
-          "time": "2026-12-10T12:00:00",
+          "time": "2026-12-12T00:00:00",
           "sky": 6,
           "iso0_m": 2800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 30
-            },
-            {
-              "dir": "N",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-10T18:00:00",
-          "sky": 6,
-          "iso0_m": 2900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 25
-            },
-            {
               "dir": "NO",
               "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2026-12-11T00:00:00",
-          "sky": 6,
-          "iso0_m": 3000,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 35
             },
             {
-              "dir": "NO",
-              "kmh": 55
+              "dir": "Vrb",
+              "kmh": 65
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "limits_m": {
         "north": 1800,
         "south": 2600
