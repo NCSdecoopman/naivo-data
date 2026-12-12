@@ -3,16 +3,16 @@
   "massif": "Haut-Var Haut-Verdon",
   "bulletin": {
     "id": 22,
-    "issued_at": "2026-12-10T16:00:00",
-    "valid_until": "2026-12-11T18:00:00",
+    "issued_at": "2026-12-11T16:00:00",
+    "valid_until": "2026-12-12T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
       "comment": "Au-dessus de 2400m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "à haute altitude, sous l'effet du vent.",
-      "triggered": "nombreuses instabilités formées par le vent et faciles à déclencher",
+      "spontaneous": "peu probables.",
+      "triggered": "plaques ventées en place et faciles à déclencher",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "label": "Indice de risque marqué",
-        "comment": "Indice de risque restant marqué avec la persistance de structures de plaques ventées en place, faciles à déclencher.",
+        "comment": "Risque encore marqué en haute altitude avec la présence de structures de plaques encore réactives, bien qu'en cours de stabilisation. De nouvelles instabilités pourraient se former avec la reprise du vent de nord.",
         "trend": "steady"
       }
     },
@@ -94,12 +94,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-07",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-08",
           "min_cm": 0,
           "max_cm": 0,
@@ -128,6 +122,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-13",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -137,75 +137,24 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "INSTABILITÉS RÉACTIVES DANS LA NEIGE VENTÉE",
-      "text": "INSTABILITÉS RÉACTIVES DANS LA NEIGE VENTÉE\n\nDéclenchements provoqués : nombreuses instabilités dans les pentes concernées par le transport de neige par le vent. Facilement déclenchables par un seul pratiquant, elles peuvent générer une avalanche de plaque, de taille petite (taille 1), parfois moyenne (taille 2), notamment en Haut-Verdon, où les quantités de neige mobilisable sont plus importantes. Des plaques sont déjà en place depuis jeudi, d'autres se sont formées dans la nuit, ou sont encore en formation ce vendredi. Ces instabilités se situent dans les zones d'accumulation par le vent, parfois fort notamment au dessus de 2400 m, et dans les pentes d'orientations ouest, nord et est, où la neige de surface était poudreuse et facile à transporter.\n\nDéparts spontanés : une avalanche de plaque est possible dans les pentes raides d'altitude, sous l'effet du transport de neige par le vent de nord à nord-ouest. Départ linéaire, de taille petite, à parfois moyenne dans le Haut-Verdon.",
+      "title": "INSTABILITÉS RÉACTIVES EN PLACE DANS LA NEIGE VENTÉE",
+      "text": "INSTABILITÉS RÉACTIVES EN PLACE DANS LA NEIGE VENTÉE\n\nDéclenchements provoqués : instabilités en place dans la neige ventée. Des plaques se sont en effet formées entre jeudi et vendredi dans les pentes concernées par le transport de neige par le vent de nord à nord-ouest. Facilement déclenchables par un seul pratiquant, elles peuvent générer une avalanche de plaque, de taille petite (taille 1), parfois moyenne (taille 2) notamment en Haut-Verdon, où les quantités de neige mobilisable sont plus importantes. Ces instabilités se situent dans les zones d'accumulation, plus fréquentes au dessus de 2400 m, et dans les pentes d'orientations ouest, nord et est, où la neige de surface était poudreuse et facile à transporter, et peut également servir de couche fragile persistante.\n\nDéparts spontanés : peu probables en journée. Rare départ linéaire encore possible en cours de nuit de vendredi à samedi par transport de neige par le vent, à proximité des crêtes de haute altitude.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : proche des normales, voire légèrement déficitaire en haute altitude. Il n'a plus neigé depuis le 26 novembre.\nDonnées observées : vers 2000 m en fond de vallon, 42 cm en Haut Verdon, 26 cm en Haut Var.\n\nLimites de l'enneigement skiable : on peut chausser les skis vers 1600/1700 m en ubacs et 2100/2200 m en adrets, mais compter 200 à 300 m de plus pour un enneigement suffisant pour skier, les cailloux restant peu enfouis en ce début de saison \n\nÉtat de la neige de surface : vendredi matin, accumulations de neige plus ou moins durcie, notamment près des crêtes d'altitude exposées au vent de nord, encore d'aspect poudreux (vieille poudreuse sans cohésion) en secteurs peu ensoleillés de plus basse altitude, notamment en combes bien abritées ou parties supérieures de forêts. Dans les adrets, neige dure, regelée, avec humidification limitée en journée.",
+      "text": "Qualification de l'enneigement : proche des normales, voire légèrement déficitaire en haute altitude. Il n'a plus neigé depuis le 26 novembre.\nDonnées observées : vers 2000 m en fond de vallon, 42 cm en Haut Verdon, 26 cm en Haut Var.\n\nLimites de l'enneigement skiable : on peut chausser les skis vers 1600/1700 m en ubacs et 2100/2200 m en adrets, mais compter 200 à 300 m de plus pour un enneigement suffisant pour skier, les cailloux restant peu enfouis en ce début de saison \n\nÉtat de la neige de surface : accumulations de neige plus ou moins durcie, notamment près des crêtes d'altitude exposées au vent de nord, sinon neige d'aspect poudreux (vieille poudreuse sans cohésion) en secteurs peu ensoleillés de plus basse altitude, en combes bien abritées ou parties supérieures de forêts. Dans les adrets, neige plus dure voire regelée, avec humidification limitée en journée.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Retour du soleil en cours de journée. Vent de nord à nord-ouest fort dans la nuit, en baisse limitée en journée.",
+      "comment": "Temps ensoleillé et calme.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-11T06:00:00",
-          "sky": 2,
-          "iso0_m": 2500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 50
-            },
-            {
-              "dir": "NO",
-              "kmh": 70
-            }
-          ]
-        },
-        {
-          "time": "2026-12-11T12:00:00",
-          "sky": 0,
-          "iso0_m": 2400,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 30
-            },
-            {
-              "dir": "N",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-11T18:00:00",
-          "sky": 1,
-          "iso0_m": 2600,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 30
-            },
-            {
-              "dir": "N",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-12T00:00:00",
+          "time": "2026-12-12T06:00:00",
           "sky": 1,
           "iso0_m": 2700,
           "rain_snow_m": null,
@@ -217,14 +166,65 @@
             },
             {
               "dir": "N",
-              "kmh": 45
+              "kmh": 50
+            }
+          ]
+        },
+        {
+          "time": "2026-12-12T12:00:00",
+          "sky": 0,
+          "iso0_m": 2200,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-12-12T18:00:00",
+          "sky": 0,
+          "iso0_m": 2300,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-13T00:00:00",
+          "sky": 0,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 5
+            },
+            {
+              "dir": "N",
+              "kmh": 20
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "limits_m": {
         "north": 1700,
         "south": 2100

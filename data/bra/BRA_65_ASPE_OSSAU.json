@@ -3,15 +3,15 @@
   "massif": "Aspe Ossau",
   "bulletin": {
     "id": 65,
-    "issued_at": "2026-12-10T17:00:00",
-    "valid_until": "2026-12-11T18:00:00",
+    "issued_at": "2026-12-11T16:00:00",
+    "valid_until": "2026-12-12T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
       "comment": "Indice de risque limité.",
-      "spontaneous": "En neige fraîche",
+      "spontaneous": "Départs ponctuels en neige fraîche",
       "triggered": "Plaques à vent facilement déclenchable",
       "notice": null,
       "vigilance": null,
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 2,
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "label": "Indice de risque limité",
-        "comment": "Les plaques restent présentes.",
+        "comment": "Pas d'évolution du risque.",
         "trend": "steady"
       }
     },
@@ -63,7 +63,7 @@
         "W": true,
         "NW": true
       },
-      "comment": "Au-dessus de 2000 m",
+      "comment": null,
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_65_ASPE_OSSAU_rose-pentes.png",
@@ -82,12 +82,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-07",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-08",
           "min_cm": 0,
@@ -110,118 +104,124 @@
           "date": "2026-12-11",
           "min_cm": 0,
           "max_cm": 0,
-          "rain_mm": 20.0
+          "rain_mm": 15.0
         },
         {
           "date": "2026-12-12",
-          "min_cm": 5,
-          "max_cm": 10,
-          "rain_mm": 30.0
+          "min_cm": 1,
+          "max_cm": 3,
+          "rain_mm": 25.0
+        },
+        {
+          "date": "2026-12-13",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 5,
-        "last_48h_max_cm": 10
+        "last_48h_min_cm": 1,
+        "last_48h_max_cm": 3
       },
       "icon_key": "snowfall"
     },
     "stability": {
       "title": "PLAQUE A VENT EN FORMATION, SUR UNE COUCHE FRAGILE EN NORD",
-      "text": "PLAQUE A VENT EN FORMATION, SUR UNE COUCHE FRAGILE EN NORD\n\nDéclenchements provoqués : Au fil des chutes de neige assez importante de vendredi, des plaques à vent se forment en tous secteurs, mais surtout dans les pentes Sud et Est, sous le vent de nord, nord-ouest. Elles sont facilement déclenchables au-dessus de 2000 m, et leur déclenchement peut provoquer une petite avalanche, voire moyenne où les accumulations sont les plus importantes. Dans les pentes ombragées au-dessus de 2300 m, la neige fraîche repose sur une couche de neige sans cohésion (faces planes/gobelets), formant ainsi une couche fragile persistante. Les plaques à vent dans ces secteurs-là sont encore plus sensibles au déclenchement.\n\nDéparts spontanés : Au fil des chutes de neige, des départs ponctuels sont probables dans les pentes raides ou dans les zones d'accumulation (sous le vent). Ces départs sont davantage possibles dans l'après-midi, car une grande partie de l'épisode se sera produit. Les avalanches sont de taille petite à moyenne. \n\nAutres : Très localement, sur les reliefs frontaliers au-dessus de 2000 m, de la bruine verglaçante peut tomber ce vendredi après-midi, et former une fine pellicule de glace sur le manteau neigeux, ou intercalée entre des couches de neige.",
+      "text": "PLAQUE A VENT EN FORMATION, SUR UNE COUCHE FRAGILE EN NORD\n\nDéclenchements provoqués : Au-dessus de 2000 m, les chutes de neige de vendredi ont formé des plaques à vent, surtout dans les pentes Sud et Est, sous le vent de nord, nord-ouest. Elles sont facilement déclenchables et leur déclenchement peut provoquer une petite avalanche, voire moyenne où les accumulations sont les plus importantes. Dans les pentes ombragées au-dessus de 2300 m, la neige fraîche repose sur une couche de neige sans cohésion (faces planes/gobelets), formant ainsi une couche fragile persistante. Les plaques à vent dans ces secteurs-là sont encore plus sensibles au déclenchement.\n\nDéparts spontanés : Au fil de l'ensoleillement de samedi, quelques départs ponctuels sont probables dans les pentes raides, les ruptures de pentes et les zones d'accumulation (sous le vent). Les avalanches sont généralement de petites tailles, mais très localement, au-dessus de 2300 m une moyenne est possible.\n\nAutres :",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Les chutes de neige de vendredi vont approvisionner l'enneigement du manteau qui commençait à être pauvre. En toutes orientations, un enneigement continu se forme à partir de 1800 m. Un saupoudrage est possible dès 1500 m samedi au petit matin.\n\nQualité de la neige : De la neige fraîche est présente dès 1800 m. Dans les pentes nord, elle repose sur une vielle poudreuse au-dessus de 2300 m et un manteau neigeux humidifié et dense en dessous. Dans les pentes sud, cette neige fraiche tombe sur un sol nu sous 2000 m et sur un manteau printanier au-dessus.",
+      "text": "Enneigement : Au-dessus de 2000 m, les chutes de neige de vendredi ont réapprovisionné l'enneigement du manteau qui commençait à être pauvre. En toutes orientations, un enneigement continu se forme à partir de 2000 m. Un saupoudrage est possible dès 1700 m samedi au petit matin. \n\nQualité de la neige : Dans les pentes nord, la neige repose sur une vielle poudreuse au-dessus de 2300 m et un manteau neigeux humidifié et dense en dessous. Dans les pentes sud, cette neige fraiche repose sur un sol nu sous 2000 m et sur un manteau printanier au-dessus. Au petit matin, en toute orientation et sous 1800 m, la neige gorgé d'eau est possiblement regelé avec les éclaircies de la fin de nuit.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Neige avec du vent au-dessus de 1800 m, nuit prochaine et  journée de vendredi, jusqu'à 1500 m le soir. Cumules : 5-10 cm à 1800 m, 20-40 cm > 2000 m.",
+      "comment": "Après les quelques flocons au-dessus de 1600/1700 m en fin de nuit, le temps est sec, globalement bien ensoleillé malgrès quelques  nuages vers 1000 m.",
       "wind_altitudes_m": [
         1500,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-11T06:00:00",
-          "sky": 58,
-          "iso0_m": 2100,
-          "rain_snow_m": 1800,
+          "time": "2026-12-12T06:00:00",
+          "sky": 81,
+          "iso0_m": 1900,
+          "rain_snow_m": 1600,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "N",
-              "kmh": 40
-            },
-            {
-              "dir": "N",
-              "kmh": 80
-            }
-          ]
-        },
-        {
-          "time": "2026-12-11T12:00:00",
-          "sky": 58,
-          "iso0_m": 2100,
-          "rain_snow_m": 1800,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 35
-            },
-            {
-              "dir": "N",
-              "kmh": 90
-            }
-          ]
-        },
-        {
-          "time": "2026-12-11T18:00:00",
-          "sky": 61,
-          "iso0_m": 2000,
-          "rain_snow_m": 1700,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 30
-            },
-            {
-              "dir": "N",
-              "kmh": 75
-            }
-          ]
-        },
-        {
-          "time": "2026-12-12T00:00:00",
-          "sky": 63,
-          "iso0_m": 1800,
-          "rain_snow_m": 1500,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 30
+              "kmh": 15
             },
             {
               "dir": "NE",
-              "kmh": 60
+              "kmh": 55
+            }
+          ]
+        },
+        {
+          "time": "2026-12-12T12:00:00",
+          "sky": 0,
+          "iso0_m": 2100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 15
+            },
+            {
+              "dir": "NE",
+              "kmh": 45
+            }
+          ]
+        },
+        {
+          "time": "2026-12-12T18:00:00",
+          "sky": 1,
+          "iso0_m": 2100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-13T00:00:00",
+          "sky": 2,
+          "iso0_m": 2200,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 30
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "limits_m": {
-        "north": 1500,
+        "north": 1600,
         "south": 1900
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 2,
+          "N": 0,
           "S": 0
         },
         {

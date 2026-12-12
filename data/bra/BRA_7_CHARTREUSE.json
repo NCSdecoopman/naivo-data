@@ -3,16 +3,16 @@
   "massif": "Chartreuse",
   "bulletin": {
     "id": 7,
-    "issued_at": "2026-12-10T16:00:00",
-    "valid_until": "2026-12-11T18:00:00",
+    "issued_at": "2026-12-11T15:00:00",
+    "valid_until": "2026-12-12T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
       "comment": "Indice de risque limité.",
-      "spontaneous": "Risque limité lié aux chutes de neige de cette nuit.",
-      "triggered": "Formation de nouvelles plaques à vent en altitude.",
+      "spontaneous": "En pentes bien ensoleillées  d'altitude/près des rochers, quelques coulées de neige récente, parfois une avalanche",
+      "triggered": "Rares plaques encore réactives, en contrebas des hautes crêtes...",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -45,11 +45,11 @@
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2026-12-12",
-        "label": "Indice de risque limité",
-        "comment": "Le risque reste similaire.",
-        "trend": "steady"
+        "max_level": 1,
+        "date": "2026-12-13",
+        "label": "Indice de risque faible",
+        "comment": "Risque d'avalanches en légère baisse dimanche (Léger redoux, tassement)..",
+        "trend": "down"
       }
     },
     "dangerous_aspects": {
@@ -57,13 +57,13 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": false,
-        "S": false,
-        "SW": false,
+        "SE": true,
+        "S": true,
+        "SW": true,
         "W": true,
         "NW": true
       },
-      "comment": "en altitude",
+      "comment": "Sommitales",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_7_CHARTREUSE_rose-pentes.png",
@@ -71,22 +71,17 @@
       }
     },
     "sat": {
-      "primary": 2,
-      "secondary": 1,
+      "primary": 4,
+      "secondary": 2,
       "labels": {
-        "2": "Neige ventée",
-        "1": "Neige fraîche"
+        "4": "Neige humide",
+        "2": "Neige ventée"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-4"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-07",
-          "min_cm": 0,
-          "max_cm": 0
-        },
         {
           "date": "2026-12-08",
           "min_cm": 0,
@@ -109,43 +104,48 @@
         },
         {
           "date": "2026-12-12",
-          "min_cm": 3,
-          "max_cm": 5
+          "min_cm": 2,
+          "max_cm": 3
+        },
+        {
+          "date": "2026-12-13",
+          "min_cm": 0,
+          "max_cm": 0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 23,
-        "last_48h_max_cm": 35
+        "last_48h_min_cm": 2,
+        "last_48h_max_cm": 3
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "PLAQUES A VENT EN ALTITUDE",
-      "text": "PLAQUES A VENT EN ALTITUDE\n\nNouvelles chutes de neige dans la nuit de jeudi à vendredi et vendredi en journée avec des cumuls allant jusqu'à 15/30cm sur 24h, ces chutes seront très ventées.\n\nDéclenchements provoqués : \nEn altitude, au-dessus de 1600/1800m, le vent de Nord s'est intensifié au cours des dernières 24h et reste fort pour la nuit prochaine et baisse ensuite vendredi en journée. Dans les versants ombragés, la neige est restée transportable et légère sur une bonne épaisseur et de nouvelles plaques à vent se forment alors en divers versants (surtout dans un large secteur nord). Ces plaques sont généralement de petites tailles et parfois moyennes, elles sont cependant facilement déclenchables au passage d'un unique skieur.\nOn observe donc de nouvelles plaques à vent se former, elles seront présentes sur l'ensemble des versants en secteur d'altitude particulièrement dans un large secteur Nord et plutôt au-dessus de 1600/1800m. Elles seront facilement déclenchables et la plupart du temps de type plaque dure.\n\nDéparts spontanés :\nDans la nuit de jeudi à vendredi et vendredi en journée, des chutes de neige ont lieu avec des cumuls compris entre 15 et 30cm jusqu'à vendredi soir, le risque de départs spontanés est présent alors dès 1500/1600m. Des départs de petites tailles son possibles en particulier dans les endroits sensibles au vent de Nord où d'importantes accumulations se forment, rarement de taille moyenne.\n\n\nAutres : des secteurs durcis en neige ventée, relief sculpté ou croutés sous la neige fraiche.",
+      "title": "QUELQUES INSTABILITES DE SURFACE EN ALTITUDE..",
+      "text": "QUELQUES INSTABILITES DE SURFACE EN ALTITUDE..\n\nAu soleil, un peu d'activité spontanée vers les hauts de Chartreuse, avec environ 15/25 cm de neige récente humide. En faces ombragées, risque de plaques résiduelles...\n\nDéparts spontanés :\nSamedi, de belles éclaircies sont attendues dès le matin.\nLa neige récente va s'humidifier en pentes Sud, notamment près des rochers. On s'attend à des coulées de surface ponctuelles, voire à quelques avalanches en pentes sommitales récemment enneigées (de taille petite à moyenne en couloir chargé par le vent de Nord). En dessous de 1800m il y a moins de neige récente et elle repose souvent au terrain.\n\nDéclenchements provoqués : \nLe vent de Nord a bien travaillé la neige vers les hautes crêtes. Les sous couches commencent à se tasser. Néanmoins en faces froides et au dessus de 1900m environ demeurent des sous-couches à plus faible cohésion.\nUne cassure accidentelle reste possible au passage d'un skieur, parfois assez en contrebas des crêtes (les sommets sont souvent dégarnis).\nEn Sud, risque de plaque en atténuation, mais en neige humidifiée, possible coulée ponctuelle sous les skis ?\n\nAutres : Ressortent quelques surfaces glacées vers les crêtes.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  L'enneigement redevient correct dès la moyenne montagne, avec des croûpes toutefois souvent dégarnies, nombreuses accumulations et hauteur de neige variable du au vent.\nLimites skiables : Vers 1400/1600m.\n\nQualité de la neige : \nCouche de neige fraiche en tous versants dès 1200/1300m. Elle peut être plus dense voire cartonnée par endroits du au vent. Sous 1800/2000m environ, on retrouve une croute même en Nord, souvent non portante sous cette couche de neige fraiche.",
+      "text": "Qualification de l'enneigement :  L'enneigement s'améliore un peu en combes d'altitude, mais est plutôt déficitaire pour la saison.\nHautes crêtes souvent dégarnies et pas de sous couche souvent au Sud...\nLimites skiables : Vers 1500/1700m, avec précautions...\n\nQualité de la neige : \nEn large Nord d'altitude, 15 à 30 cm de fraîche, bien ventée au dessus des forêts. Alternance de congères et de secteurs dégarnis... En Sud avec le soleil, humidification en surface",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Journée perturbée avec des chutes de neige parfois fortes dans la nuit, puis plus faibles en journée de vendredi, dès 1200/1300m.",
+      "comment": "Durant la nuit de vendredi à samedi, des éclaircies, vent faiblissant, gel.  Samedi plus calme du soleil, quelques cumulus, encore frais à l'ombre",
       "wind_altitudes_m": [
         1500,
         2000
       ],
       "periods": [
         {
-          "time": "2026-12-11T06:00:00",
-          "sky": 80,
-          "iso0_m": 1900,
-          "rain_snow_m": 1600,
+          "time": "2026-12-12T06:00:00",
+          "sky": 2,
+          "iso0_m": 1400,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
-              "kmh": 35
+              "dir": "N",
+              "kmh": 30
             },
             {
               "dir": "N",
@@ -154,27 +154,10 @@
           ]
         },
         {
-          "time": "2026-12-11T12:00:00",
-          "sky": 61,
-          "iso0_m": 1500,
-          "rain_snow_m": 1200,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 30
-            },
-            {
-              "dir": "N",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-11T18:00:00",
-          "sky": 61,
-          "iso0_m": 1600,
-          "rain_snow_m": 1200,
+          "time": "2026-12-12T12:00:00",
+          "sky": 2,
+          "iso0_m": 1300,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -182,35 +165,52 @@
               "kmh": 25
             },
             {
-              "dir": "N",
-              "kmh": 35
+              "dir": "NE",
+              "kmh": 40
             }
           ]
         },
         {
-          "time": "2026-12-12T00:00:00",
-          "sky": 61,
-          "iso0_m": 1500,
-          "rain_snow_m": 1100,
+          "time": "2026-12-12T18:00:00",
+          "sky": 1,
+          "iso0_m": 1600,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "N",
-              "kmh": 30
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-12-13T00:00:00",
+          "sky": 1,
+          "iso0_m": 1900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 10
             },
             {
               "dir": "N",
-              "kmh": 40
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "limits_m": {
-        "north": 1400,
-        "south": 1600
+        "north": 1300,
+        "south": 1500
       },
       "levels_cm": [
         {
@@ -220,13 +220,13 @@
         },
         {
           "alt_m": 1500,
-          "N": 7,
-          "S": 0
+          "N": 15,
+          "S": 10
         },
         {
           "alt_m": 2000,
-          "N": 50,
-          "S": 25
+          "N": 75,
+          "S": 50
         }
       ],
       "icon_key": "snowpack",
