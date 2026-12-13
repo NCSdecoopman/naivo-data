@@ -3,16 +3,16 @@
   "massif": "Pays-Basque",
   "bulletin": {
     "id": 64,
-    "issued_at": "2026-12-11T16:00:00",
-    "valid_until": "2026-12-12T18:00:00",
+    "issued_at": "2026-12-12T16:00:00",
+    "valid_until": "2026-12-13T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 1,
       "comment": "Indice de risque faible.",
-      "spontaneous": "Peu probable.",
-      "triggered": "Peu probable.",
+      "spontaneous": "Peu probables",
+      "triggered": "Peu probables",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "label": "Indice de risque faible",
-        "comment": "Pas d'évolution du risque.",
+        "comment": "Pas d'évolution",
         "trend": "steady"
       }
     },
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-08",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-09",
           "min_cm": 0,
           "max_cm": 0,
@@ -109,65 +103,54 @@
           "date": "2026-12-12",
           "min_cm": 1,
           "max_cm": 3,
-          "rain_mm": 25.0
+          "rain_mm": 20.0
         },
         {
           "date": "2026-12-13",
           "min_cm": 0,
           "max_cm": 0,
-          "rain_mm": 1.0
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 1,
-        "last_48h_max_cm": 3
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 0
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "MANTEAU TRÈS HUMIDE",
-      "text": "MANTEAU TRÈS HUMIDE\n\nDéclenchements provoqués : La neige fraîche tombée avec du vent à 2000 m est très humide et lourde. Les éventuelles traces de neige ventée à cette altitude, révèlent de fines plaques difficilement déclenchables. \nDéparts spontanés : Au vu des faibles quantités de neige fraiche tombés à 2000 m, seules des petites coulées sont très localement possibles dans les ruptures de pente raides et ensoleillé à 2000 m.",
+      "title": "Manteau souvent dur et glissant.",
+      "text": "Manteau souvent dur et glissant.\n\nDéclenchements provoqués : La neige tombée vendredi avec du vent à 2000 m est très humide et lourde. Les éventuelles traces de neige ventée à cette altitude, révèlent de fines plaques difficilement déclenchables. \n\nDéparts spontanés : Au vu des faibles quantités de neige fraiche tombés à 2000 m, seules des petites coulées sont très localement possibles dans les pentes raides et ensoleillées au plus haut du massif.\n\nAutres : Après l'humidification marquée de vendredi et le retour de nuits claires, le manteau est dur et très glissant en toutes orientations le matin, et le reste dans toutes les expositions ombragées.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Les chutes de neige de vendredi ont seulement donné quelques cm sur les plus hauts sommets du massif. Un saupoudrage est possible dès 1700 m samedi au petit matin. \n\nQualité de la neige : Quelques cm de neige fraîche sont présents dès 1800 m samedi matin. Elle repose sur un manteau printanier. Sous 1800 m, en nord, un léger saupoudrage repose sur une vielle neige dure, voire crouté.",
+      "text": "Enneigement : Les chutes de neige de vendredi ont seulement donné quelques cm sur les plus hauts sommets du massif. L'enneigement devient déficitaire pour la saison, même s'il est encore continu en nord à partir de 1500-1600m.\n\nQualité de la neige : Neige dure, voire glace, en toutes expositions le matin, éventuellement un saupoudrage en expositions nord au-dessus de 1800m. Ce manteau ne se ramollit qu'en expositions ensoleillées et reste dur en nord dimanche jusqu'à l'arrivée du brouillard qui pourra l'assouplir en surface.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Après les quelques flocons au-dessus de 1600/1700 m en fin de nuit, le temps est sec, globalement bien ensoleillé malgrès quelques  nuages vers 1000 m.",
+      "comment": "Matinée ensoleillée, les nuages bouchent à nouveau le relief en cours d'après-midi",
       "wind_altitudes_m": [
         1000,
         2000
       ],
       "periods": [
         {
-          "time": "2026-12-12T06:00:00",
-          "sky": 81,
-          "iso0_m": 1900,
-          "rain_snow_m": 1600,
-          "cloud_sea_m": null,
+          "time": "2026-12-13T06:00:00",
+          "sky": 7,
+          "iso0_m": 2600,
+          "rain_snow_m": null,
+          "cloud_sea_m": 1500,
           "wind": [
             {
               "dir": "N",
               "kmh": 10
-            },
-            {
-              "dir": "N",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-12T12:00:00",
-          "sky": 0,
-          "iso0_m": 2100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 15
             },
             {
               "dir": "NE",
@@ -176,9 +159,26 @@
           ]
         },
         {
-          "time": "2026-12-12T18:00:00",
+          "time": "2026-12-13T12:00:00",
           "sky": 1,
-          "iso0_m": 2100,
+          "iso0_m": 2400,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-12-13T18:00:00",
+          "sky": 32,
+          "iso0_m": 2500,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -188,14 +188,14 @@
             },
             {
               "dir": "NE",
-              "kmh": 30
+              "kmh": 20
             }
           ]
         },
         {
-          "time": "2026-12-13T00:00:00",
-          "sky": 2,
-          "iso0_m": 2200,
+          "time": "2026-12-14T00:00:00",
+          "sky": 4,
+          "iso0_m": 2600,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -205,14 +205,14 @@
             },
             {
               "dir": "NE",
-              "kmh": 25
+              "kmh": 20
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "limits_m": {
         "north": 1600,
         "south": 1900
@@ -230,7 +230,7 @@
         },
         {
           "alt_m": 2000,
-          "N": 35,
+          "N": 40,
           "S": 10
         }
       ],

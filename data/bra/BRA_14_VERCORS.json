@@ -3,41 +3,53 @@
   "massif": "Vercors",
   "bulletin": {
     "id": 14,
-    "issued_at": "2026-12-11T15:00:00",
-    "valid_until": "2026-12-12T18:00:00",
+    "issued_at": "2026-12-12T15:00:00",
+    "valid_until": "2026-12-13T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
-      "comment": "Indice de risque limité.",
-      "spontaneous": "En pentes bien ensoleillées  d'altitude/près des rochers, quelques coulées de neige récente, parfois une avalanche",
-      "triggered": "Rares plaques encore réactives, en contrebas des hautes crêtes...",
+      "comment": "Au-dessus de 2000m indice de risque limité, plus bas indice faible.",
+      "spontaneous": "Possibles escargots et coulées humides de surface en pentes \"froides\"...",
+      "triggered": "Rares plaques de surface en altitude. Pus bas risque de coulée humide ponctuelle sous les skis...",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "none",
-        "threshold_m": null,
-        "split_axis": null,
-        "split_label": null,
+        "type": "altitude",
+        "threshold_m": 2000,
+        "split_axis": "horizontal",
+        "split_label": "2000m",
         "zones": [
           {
             "id": "zone1",
-            "loc": null,
+            "loc": "<2000",
+            "risk": 1,
+            "evolution_to": null,
+            "position": "bottom"
+          },
+          {
+            "id": "zone2",
+            "loc": ">2000",
             "risk": 2,
             "evolution_to": null,
-            "position": null
+            "position": "top"
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": null,
-          "label": null
+          "axis": "horizontal",
+          "label": "2000m"
         },
         "zones": {
-          "center": {
+          "bottom": {
+            "text": "1",
+            "risk": 1,
+            "evolution_to": null
+          },
+          "top": {
             "text": "2",
             "risk": 2,
             "evolution_to": null
@@ -46,9 +58,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "label": "Indice de risque faible",
-        "comment": "Risque d'avalanches en légère baisse dimanche (Léger redoux, tassement.).",
+        "comment": "Risque d'avalanche en légère baisse lundi... Vent décapant les sommets, neige se tassant plus bas...",
         "trend": "down"
       }
     },
@@ -58,12 +70,12 @@
         "NE": true,
         "E": true,
         "SE": true,
-        "S": true,
-        "SW": true,
+        "S": false,
+        "SW": false,
         "W": true,
         "NW": true
       },
-      "comment": "Altitude",
+      "comment": "Rares, altitude",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_14_VERCORS_rose-pentes.png",
@@ -71,22 +83,16 @@
       }
     },
     "sat": {
-      "primary": 4,
-      "secondary": 2,
+      "primary": 2,
+      "secondary": null,
       "labels": {
-        "4": "Neige humide",
         "2": "Neige ventée"
       },
-      "icon_key": "sat-4"
+      "icon_key": "sat-2"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-08",
-          "min_cm": 0,
-          "max_cm": 0
-        },
         {
           "date": "2026-12-09",
           "min_cm": 0,
@@ -111,36 +117,58 @@
           "date": "2026-12-13",
           "min_cm": 0,
           "max_cm": 0
+        },
+        {
+          "date": "2026-12-14",
+          "min_cm": 2,
+          "max_cm": 6
         }
       ],
       "totals": {
-        "last_48h_min_cm": 3,
-        "last_48h_max_cm": 10
+        "last_48h_min_cm": 2,
+        "last_48h_max_cm": 6
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "QUELQUES INSTABILITES DE SURFACE EN ALTITUDE..",
-      "text": "QUELQUES INSTABILITES DE SURFACE EN ALTITUDE..\n\nAu soleil, un peu d'activité spontanée vers les hauts du Vercors, avec environ 10/20 cm de neige récente humide. En faces ombragées, risque de plaques résiduelles...\n\nDéparts spontanés :\nSamedi, de belles éclaircies sont attendues dès le matin.\nLa neige récente va s'humidifier en pentes Sud, notamment près des rochers. On s'attend à des coulées de surface ponctuelles, voire à quelques avalanches en pentes sommitales récemment enneigées (couloirs chargés par le vent de Nord). En dessous de 1800/1900m il y a moins de neige récente et elle repose souvent au terrain.\n\nDéclenchements provoqués : \nLe vent de Nord a bien travaillé la neige vers les hautes crêtes. Les sous couches commencent à se tasser. Néanmoins en faces froides et au dessus de 2000m environ demeurent des sous-couches à plus faible cohésion.\nUne cassure accidentelle reste possible au passage d'un skieur, parfois assez en contrebas des crêtes (les sommets sont souvent dégarnis).\nEn Sud, risque de plaque en atténuation, mais en neige humidifiée, possible coulée ponctuelle sous les skis ?\n\nAutres : Ressortent quelques surfaces glacées vers les crêtes.",
+      "title": "RARES MINCES PLAQUES EN ALTITUDE, QUELQUES COULEES HUMIDES POSSIBLES EN PENTES NORD...",
+      "text": "RARES MINCES PLAQUES EN ALTITUDE, QUELQUES COULEES HUMIDES POSSIBLES EN PENTES NORD...\n\nEn altitude, rares plaques de surface sous le vent de Nord. En neige humide quelques coulées possibles en pentes ombragées d'altitudes...\n\nDéparts spontanés :\nDimanche en journée la neige va s'humidifier en surface, même en Nord jusque vers 2000m. Possibles escargots/ coulées ponctuelles locales, en faces \"froides\" d'altitude, où la neige était restée poudreuse.\nDéclenchements provoqués : \nDimanche avec une petite couche de fraîche soufflée vers les hauts sommets,  et des restes de poudreuse, possible formation de petites plaques, plus fragiles en pentes froides ?\nJuste en contrebas la neige récente s'humidifie, possible départ très ponctuel sous les skis, en terrain raide ?\n\nAutres :  des surfaces durcies vers les crêtes. Dimanche soir, risque de bruine verglaçante tout en haut du massif...",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  L'enneigement s'améliore un peu en combes d'altitude, mais il reste déficitaire pour la saison.\nHautes crêtes souvent dégarnies et pas de sous couche souvent au Sud...\nLimites skiables : Vers 1500/1800m, avec précautions...\n\nQualité de la neige : \nEn large Nord d'altitude, 10 à 20 cm de fraîche, bien ventée. Alternance de congères et de secteurs dégarnis... En Sud avec le soleil, humidification en surface",
+      "text": "Qualification de l'enneigement :  L'enneigement s'améliore un peu en combes d'altitude, mais il est déficitaire pour la saison.\nHautes crêtes souvent dégarnies et pas de sous couche souvent au Sud...\nLimites skiables : Vers 1500/1800m, avec précautions...\n\nQualité de la neige :  En large Nord d'altitude, 10 à 15 cm de neige récente, bien ventée au dessus des forêts. Alternance de congères et de secteurs dégarnis... En Sud avec le soleil,  petite crôute en surface. Dimanche quelques cm de fraîche possibles vers les sommets puis, légère humidification en tous versants...",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Durant la nuit de vendredi à samedi, des éclaircies, vent faiblissant, gel.  Samedi plus calme du soleil, quelques cumulus, encore frais à l'ombre",
+      "comment": "Regel durant la nuit de samedi à dimanche.. Dimanche temps couvert, faible neige (3/5 cm) ou pluie vers les sommets...",
       "wind_altitudes_m": [
         1500,
         2000
       ],
       "periods": [
         {
-          "time": "2026-12-12T06:00:00",
-          "sky": 2,
-          "iso0_m": 1400,
+          "time": "2026-12-13T06:00:00",
+          "sky": 6,
+          "iso0_m": 2000,
           "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 20
+            },
+            {
+              "dir": "N",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-13T12:00:00",
+          "sky": 61,
+          "iso0_m": 1800,
+          "rain_snow_m": 1300,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -149,65 +177,48 @@
             },
             {
               "dir": "N",
-              "kmh": 50
+              "kmh": 30
             }
           ]
         },
         {
-          "time": "2026-12-12T12:00:00",
-          "sky": 2,
-          "iso0_m": 1300,
-          "rain_snow_m": null,
+          "time": "2026-12-13T18:00:00",
+          "sky": 61,
+          "iso0_m": 1900,
+          "rain_snow_m": 1600,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "N",
-              "kmh": 25
+              "kmh": 30
             },
             {
-              "dir": "NE",
+              "dir": "NO",
               "kmh": 40
             }
           ]
         },
         {
-          "time": "2026-12-12T18:00:00",
-          "sky": 1,
-          "iso0_m": 1600,
+          "time": "2026-12-14T00:00:00",
+          "sky": 4,
+          "iso0_m": 1800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "N",
-              "kmh": 10
-            },
-            {
-              "dir": "NE",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-13T00:00:00",
-          "sky": 1,
-          "iso0_m": 1900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 10
+              "kmh": 35
             },
             {
               "dir": "N",
-              "kmh": 25
+              "kmh": 35
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "limits_m": {
         "north": 1300,
         "south": 1500

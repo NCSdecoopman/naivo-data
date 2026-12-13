@@ -3,41 +3,53 @@
   "massif": "Aspe Ossau",
   "bulletin": {
     "id": 65,
-    "issued_at": "2026-12-11T16:00:00",
-    "valid_until": "2026-12-12T18:00:00",
+    "issued_at": "2026-12-12T16:00:00",
+    "valid_until": "2026-12-13T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
-      "comment": "Indice de risque limité.",
-      "spontaneous": "Départs ponctuels en neige fraîche",
-      "triggered": "Plaques à vent facilement déclenchable",
+      "comment": "Au-dessus de 2200m indice de risque limité, plus bas indice faible.",
+      "spontaneous": "Départs ponctuels en neige humide",
+      "triggered": "Plaques à vent facilement déclenchables en altitude",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "none",
-        "threshold_m": null,
-        "split_axis": null,
-        "split_label": null,
+        "type": "altitude",
+        "threshold_m": 2200,
+        "split_axis": "horizontal",
+        "split_label": "2200m",
         "zones": [
           {
             "id": "zone1",
-            "loc": null,
+            "loc": "<2200",
+            "risk": 1,
+            "evolution_to": null,
+            "position": "bottom"
+          },
+          {
+            "id": "zone2",
+            "loc": ">2200",
             "risk": 2,
             "evolution_to": null,
-            "position": null
+            "position": "top"
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": null,
-          "label": null
+          "axis": "horizontal",
+          "label": "2200m"
         },
         "zones": {
-          "center": {
+          "bottom": {
+            "text": "1",
+            "risk": 1,
+            "evolution_to": null
+          },
+          "top": {
             "text": "2",
             "risk": 2,
             "evolution_to": null
@@ -46,9 +58,9 @@
       },
       "j2": {
         "max_level": 2,
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "label": "Indice de risque limité",
-        "comment": "Pas d'évolution du risque.",
+        "comment": "Peu d'évolution, la couche fragile persiste",
         "trend": "steady"
       }
     },
@@ -57,9 +69,9 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": true,
-        "S": true,
-        "SW": true,
+        "SE": false,
+        "S": false,
+        "SW": false,
         "W": true,
         "NW": true
       },
@@ -71,23 +83,16 @@
       }
     },
     "sat": {
-      "primary": 1,
-      "secondary": 3,
+      "primary": 3,
+      "secondary": null,
       "labels": {
-        "1": "Neige fraîche",
         "3": "Couche fragile persistante"
       },
-      "icon_key": "sat-1"
+      "icon_key": "sat-3"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-08",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-09",
           "min_cm": 0,
@@ -110,113 +115,119 @@
           "date": "2026-12-12",
           "min_cm": 1,
           "max_cm": 3,
-          "rain_mm": 25.0
+          "rain_mm": 10.0
         },
         {
           "date": "2026-12-13",
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-14",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 1,
-        "last_48h_max_cm": 3
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 0
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "PLAQUE A VENT EN FORMATION, SUR UNE COUCHE FRAGILE EN NORD",
-      "text": "PLAQUE A VENT EN FORMATION, SUR UNE COUCHE FRAGILE EN NORD\n\nDéclenchements provoqués : Au-dessus de 2000 m, les chutes de neige de vendredi ont formé des plaques à vent, surtout dans les pentes Sud et Est, sous le vent de nord, nord-ouest. Elles sont facilement déclenchables et leur déclenchement peut provoquer une petite avalanche, voire moyenne où les accumulations sont les plus importantes. Dans les pentes ombragées au-dessus de 2300 m, la neige fraîche repose sur une couche de neige sans cohésion (faces planes/gobelets), formant ainsi une couche fragile persistante. Les plaques à vent dans ces secteurs-là sont encore plus sensibles au déclenchement.\n\nDéparts spontanés : Au fil de l'ensoleillement de samedi, quelques départs ponctuels sont probables dans les pentes raides, les ruptures de pentes et les zones d'accumulation (sous le vent). Les avalanches sont généralement de petites tailles, mais très localement, au-dessus de 2300 m une moyenne est possible.\n\nAutres :",
+      "title": "Couche fragile en nord d'altitude, manteau dur et glissant ailleurs",
+      "text": "Couche fragile en nord d'altitude, manteau dur et glissant ailleurs\n\nDéclenchements provoqués : Dans un large secteur nord au-dessus de 2200 m, des structures de plaques sont en place, formées par les chutes de neige de vendredi reposant sur une couche fragile de grains anguleux plus ancienne. Malgré un travail du vent peu évident, compliquant leur identification, leur déclenchement reste facile à cause de la fragilité de la sous-couche. L'enneigement encore très déficitaire limite l'extension de ces plaques, mais leur déclenchement peut engendrer une avalanche de taille moyenne.\n\nDéparts spontanés : Au fil de l'ensoleillement, quelques départs ponctuels sont encore possibles dans les pentes raides, les ruptures de pentes et les zones d'accumulation (sous le vent). Les avalanches sont généralement de petite taille.\n\nAutres : En versants nord sous 2200m, le manteau neigeux est dur et glissant, et le reste toute la journée.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Au-dessus de 2000 m, les chutes de neige de vendredi ont réapprovisionné l'enneigement du manteau qui commençait à être pauvre. En toutes orientations, un enneigement continu se forme à partir de 2000 m. Un saupoudrage est possible dès 1700 m samedi au petit matin. \n\nQualité de la neige : Dans les pentes nord, la neige repose sur une vielle poudreuse au-dessus de 2300 m et un manteau neigeux humidifié et dense en dessous. Dans les pentes sud, cette neige fraiche repose sur un sol nu sous 2000 m et sur un manteau printanier au-dessus. Au petit matin, en toute orientation et sous 1800 m, la neige gorgé d'eau est possiblement regelé avec les éclaircies de la fin de nuit.",
+      "text": "Enneigement : Déficitaire, débutant vers 1600m en nord, 2000m en sud.\n\nQualité de la neige : Neige dure, voire glace, en toutes expositions le matin, surmontée d'une dizaine de cm de neige fraîche en nord au-dessus de 2200m. La neige regelée ne se ramollit qu'en expositions ensoleillées et reste dure en nord dimanche jusqu'à l'arrivée du brouillard en cours d'après-midi qui pourra l'assouplir en surface.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Après les quelques flocons au-dessus de 1600/1700 m en fin de nuit, le temps est sec, globalement bien ensoleillé malgrès quelques  nuages vers 1000 m.",
+      "comment": "Matinée ensoleillée, les nuages bouchent à nouveau le relief en cours d'après-midi",
       "wind_altitudes_m": [
         1500,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-12T06:00:00",
-          "sky": 81,
-          "iso0_m": 1900,
-          "rain_snow_m": 1600,
+          "time": "2026-12-13T06:00:00",
+          "sky": 6,
+          "iso0_m": 2500,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 15
+              "dir": "NE",
+              "kmh": 5
             },
             {
               "dir": "NE",
-              "kmh": 55
+              "kmh": 15
             }
           ]
         },
         {
-          "time": "2026-12-12T12:00:00",
+          "time": "2026-12-13T12:00:00",
           "sky": 0,
-          "iso0_m": 2100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 15
-            },
-            {
-              "dir": "NE",
-              "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2026-12-12T18:00:00",
-          "sky": 1,
-          "iso0_m": 2100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 10
-            },
-            {
-              "dir": "NE",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-13T00:00:00",
-          "sky": 2,
           "iso0_m": 2200,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
+              "dir": "N",
+              "kmh": 10
+            },
+            {
+              "dir": "NE",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-13T18:00:00",
+          "sky": 32,
+          "iso0_m": 2400,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-14T00:00:00",
+          "sky": 4,
+          "iso0_m": 2500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
               "dir": "NE",
               "kmh": 10
             },
             {
               "dir": "N",
-              "kmh": 30
+              "kmh": 15
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "limits_m": {
         "north": 1600,
-        "south": 1900
+        "south": 2000
       },
       "levels_cm": [
         {
@@ -226,13 +237,13 @@
         },
         {
           "alt_m": 2000,
-          "N": 30,
-          "S": 8
+          "N": 35,
+          "S": 5
         },
         {
           "alt_m": 2500,
-          "N": 40,
-          "S": 20
+          "N": 50,
+          "S": 25
         }
       ],
       "icon_key": "snowpack",
