@@ -3,8 +3,8 @@
   "massif": "Haute-Maurienne",
   "bulletin": {
     "id": 11,
-    "issued_at": "2026-12-12T16:00:00",
-    "valid_until": "2026-12-13T18:00:00",
+    "issued_at": "2026-12-13T16:00:00",
+    "valid_until": "2026-12-14T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -12,7 +12,7 @@
       "max_level": 2,
       "comment": "Indice de risque limité.",
       "spontaneous": "très rare rupture de plaque en altitude.",
-      "triggered": "encore quelques plaques dans la neige ventée.",
+      "triggered": "quelques plaques dans la neige ventée.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -45,11 +45,11 @@
         }
       },
       "j2": {
-        "max_level": 3,
-        "date": "2026-12-14",
-        "label": "Indice de risque marqué",
-        "comment": "Retour de larges éclaircies, mais au prix d'un vent de nord très soutenu qui crée de nouvelles instabilités dans le manteau neigeux...",
-        "trend": "up"
+        "max_level": 2,
+        "date": "2026-12-15",
+        "label": "Indice de risque limité",
+        "comment": "Activité avalancheuse naturelle en neige humide à craindre dans les versants sud. \nStabilisation des plaques en place.",
+        "trend": "steady"
       }
     },
     "dangerous_aspects": {
@@ -72,22 +72,15 @@
     },
     "sat": {
       "primary": 2,
-      "secondary": 3,
+      "secondary": null,
       "labels": {
-        "2": "Neige ventée",
-        "3": "Couche fragile persistante"
+        "2": "Neige ventée"
       },
       "icon_key": "sat-2"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-09",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-10",
           "min_cm": 0,
@@ -117,6 +110,12 @@
           "min_cm": 0,
           "max_cm": 1,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -126,94 +125,94 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "STABILISATION PROGRESSIVE DE LA NEIGE, RALENTIE PAR LE VENT ET LA PRÉSENCE DE GRAINS ANGULEUX EN NORD.",
-      "text": "STABILISATION PROGRESSIVE DE LA NEIGE, RALENTIE PAR LE VENT ET LA PRÉSENCE DE GRAINS ANGULEUX EN NORD.\n\nDéclenchements provoqués : quelques plaques dures en neige ventée sont encore en place, plutôt au-dessus de la limite des arbres (1800/2000 m). On trouvera ces plaques parfois loin des crêtes, en tous versants mais le déclenchement semble plus facile dans un large secteur est/nord/ouest où il y avait de la vieille poudre (= grains anguleux) en surface avant la dernière chute de neige. Avalanches de taille moyenne, très exceptionnellement une grande à haute altitude.\nSous 2000 m, le transport a été moins efficace puis la neige devient rapidement croutée ou humide en perdant de l'altitude : risque moindre.\nObservables : accumulations, fissure devant les skis, signes de transport de la neige, densité plus importante en surface.\n\nDéparts spontanés : rarement, une rupture de plaque spontanée reste possible près des crêtes, avec le transport faible mais persistant sur les plus hauts sommets. Taille 2 (moyenne). Une taille 3 (grande) semble peu vraisemblable mais reste non exclue à ce stade en haute montagne.",
+      "title": "manteau neigeux durcie par le vent. plaques dures en altitude.",
+      "text": "manteau neigeux durcie par le vent. plaques dures en altitude. \n\nDéclenchements provoqués : quelques plaques dures en neige ventée sont encore en place, suite aux récents épisodes de vent de nord. On trouvera ces plaques parfois loin des crêtes, en tous versants mais le déclenchement semble plus facile dans un large secteur est/nord/ouest où il y avait de la vieille poudre (= grains anguleux) en surface avant les épisodes de vent. Avalanches de taille moyenne, en neige dure. \nObservable : le transport de neige en cours. \nSous 2000 m, le transport a été moins efficace puis la neige devient rapidement croutée ou humide en perdant de l'altitude : risque moindre.\n\nDéparts spontanés : rarement, une rupture de plaque spontanée reste possible près des crêtes, avec le transport faible mais persistant sur les plus hauts sommets. Taille 2 (moyenne). Une taille 3 (grande) semble peu vraisemblable mais reste non exclue à ce stade en haute montagne.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : correct pour la saison à toutes altitudes.\n\nLimite skiable : 1500/1700 m en nord, 1800/1900 m en sud.\n \nQualité de la neige :sous 1600/1800 m, neige croutée en tous versants, possiblement plus haut en sud, et qui ramollit très lentement au vu de la couverture nuageuse. Au-dessus, neige froide d'aspect bien souvent très venté : neige cartonnée ou dure (plaque!) en altitude alors qu'on trouve encore un peu de poudreuse agréable à skier dans les secteurs protégés à basse altitude ainsi que sur le haut des forêts. En haute montagne, crêtes et croupes sont souvent pelées et une ancienne neige dure/glacée ressort alors régulièrement.\n==> Les quelques flocons attendus ce dimanche en fin de journée n'apportent aucun cumul supplémentaire.",
+      "text": "Enneigement : correct pour la saison à toutes altitudes.\n\nLimite skiable : 1500/1700 m en nord, 1800/1900 m en sud.\n \nQualité de la neige : sous 1600/1800 m, neige croutée en tous versants, et bien plus haut en sud, qui ramollit peu à cause du vent fort. Au-dessus, neige froide d'aspect bien souvent très venté : neige cartonnée ou dure (plaque!) en altitude alors qu'on trouve encore un peu de poudreuse agréable à skier dans les secteurs protégés à basse altitude ainsi que sur le haut des forêts. En haute montagne, crêtes et croupes sont souvent pelées et une ancienne neige dure/glacée ressort alors régulièrement.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "La perturbation de nord-ouest peine à nous atteindre : ciel de plus en plus nuageux au fil de la journée. En fin de journée, rares flocons et vent de nord-ouest qui forcit nettement.",
+      "comment": "Vent soutenu en haute montagne. Soleil.",
       "wind_altitudes_m": [
         2500,
         3500
       ],
       "periods": [
         {
-          "time": "2026-12-13T06:00:00",
-          "sky": 6,
+          "time": "2026-12-14T06:00:00",
+          "sky": 1,
           "iso0_m": 1900,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 15
+              "kmh": 65
             },
             {
-              "dir": "O",
-              "kmh": 30
+              "dir": "NO",
+              "kmh": 80
             }
           ]
         },
         {
-          "time": "2026-12-13T12:00:00",
+          "time": "2026-12-14T12:00:00",
           "sky": 6,
-          "iso0_m": 2000,
+          "iso0_m": 2200,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 25
+              "kmh": 60
             },
             {
-              "dir": "NO",
-              "kmh": 40
+              "dir": "N",
+              "kmh": 70
             }
           ]
         },
         {
-          "time": "2026-12-13T18:00:00",
-          "sky": 3,
-          "iso0_m": 1900,
+          "time": "2026-12-14T18:00:00",
+          "sky": 6,
+          "iso0_m": 2500,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "O",
-              "kmh": 40
+              "kmh": 50
             },
+            {
+              "dir": "N",
+              "kmh": 60
+            }
+          ]
+        },
+        {
+          "time": "2026-12-15T00:00:00",
+          "sky": 6,
+          "iso0_m": 3300,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
             {
               "dir": "NO",
               "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-14T00:00:00",
-          "sky": 81,
-          "iso0_m": 1800,
-          "rain_snow_m": 1300,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 55
             },
             {
-              "dir": "NO",
-              "kmh": 70
+              "dir": "N",
+              "kmh": 60
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "limits_m": {
         "north": 1300,
         "south": 1600

@@ -3,34 +3,34 @@
   "massif": "Beaufortain",
   "bulletin": {
     "id": 5,
-    "issued_at": "2026-12-12T16:00:00",
-    "valid_until": "2026-12-13T18:00:00",
+    "issued_at": "2026-12-13T16:00:00",
+    "valid_until": "2026-12-14T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Au-dessus de 2000m indice de risque marqué, plus bas indice limité.",
+      "comment": "Au-dessus de 2200m indice de risque marqué, plus bas indice limité.",
       "spontaneous": "rares avalanches de glissement / très rare rupture de plaque en altitude.",
-      "triggered": "quelques plaques encore réactives dans la neige ventée.",
+      "triggered": "quelques plaques réactives dans la neige ventée.",
       "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2000,
+        "threshold_m": 2200,
         "split_axis": "horizontal",
-        "split_label": "2000m",
+        "split_label": "2200m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2000",
+            "loc": "<2200",
             "risk": 2,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2000",
+            "loc": ">2200",
             "risk": 3,
             "evolution_to": null,
             "position": "top"
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2000m"
+          "label": "2200m"
         },
         "zones": {
           "bottom": {
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "label": "Indice de risque marqué",
-        "comment": "Retour de larges éclaircies, mais au prix d'un vent de nord très soutenu qui entretient les instabilités dans le manteau neigeux...",
+        "comment": "Activité avalancheuse naturelle en neige humide à craindre dans les versants sud. \nStabilisation des plaques en place.",
         "trend": "steady"
       }
     },
@@ -69,9 +69,9 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": false,
-        "S": false,
-        "SW": false,
+        "SE": true,
+        "S": true,
+        "SW": true,
         "W": true,
         "NW": true
       },
@@ -84,22 +84,15 @@
     },
     "sat": {
       "primary": 2,
-      "secondary": 3,
+      "secondary": null,
       "labels": {
-        "2": "Neige ventée",
-        "3": "Couche fragile persistante"
+        "2": "Neige ventée"
       },
       "icon_key": "sat-2"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-09",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-10",
           "min_cm": 3,
@@ -127,72 +120,78 @@
         {
           "date": "2026-12-14",
           "min_cm": 2,
-          "max_cm": 7,
+          "max_cm": 5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "min_cm": 0,
+          "max_cm": 0,
           "rain_mm": 0.0
         }
       ],
       "totals": {
         "last_48h_min_cm": 2,
-        "last_48h_max_cm": 7
+        "last_48h_max_cm": 5
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "STABILISATION DU MANTEAU NEIGEUX RALENTIE PAR LE VENT ET LA PRÉSENCE DE GRAINS ANGULEUX.",
-      "text": "STABILISATION DU MANTEAU NEIGEUX RALENTIE PAR LE VENT ET LA PRÉSENCE DE GRAINS ANGULEUX.\n\nDéclenchements provoqués : quelques plaques en neige ventée toujours réactives sont en place au-dessus de 1800/2000 m. On trouvera ces plaques parfois loin des crêtes, en tous versants mais le déclenchement semble plus facile dans un large secteur est/nord/ouest où il y avait de la vieille poudre (= grains anguleux) en surface avant la dernière chute de neige. Ainsi, dans ces versants froids, les plaques pourront être parfois volumineuses avec une cassure typique de 30-40 cm (avalanches moyennes, ou très rarement une grande à haute altitude).\nSous 2000 m, le transport a été moins efficace puis la neige devient rapidement croutée ou humide en perdant de l'altitude : risque moindre.\nObservables : accumulations, fissure devant les skis, signes de transport de la neige, densité plus importante en surface.\n\nDéparts spontanés :\n - Rarement, une rupture de plaque spontanée reste possible près des crêtes, avec le transport faible mais persistant sur les plus hauts sommets. Taille 2 (moyenne). Une taille 3 (grande) semble peu vraisemblable mais reste non exclue à ce stade en haute montagne.\n - Rares avalanches de glissement (plaques de fonds), généralement sous 2500 m mais parfois plus haut en sud. Elles se déclenchent sur terrain raide propice : herbe ou dalles rocheuses. Tailles 1 (petite) à 2.",
+      "title": "manteau neigeux travaillé par le vent en altitude.",
+      "text": "manteau neigeux travaillé par le vent en altitude. \n\nDéclenchements provoqués : de nouvelles plaques se sont formées suite au coup de vent de dimanche soir. On les trouve en altitude, aux abords des crêtes à l'abris du vent de Nord. Elles sont sensibles au passage d'un skieur et engendrent des avalanches petites (taille 1 ) à moyennes (taille 2).\nFacteur aggravant : dans les versants Ouest à Est (en passant par le Nord), une couche fragile persistante faiblement enfouie (= grains anguleux) reste la cause possible de déclenchement de plaque par un skieur. L'épaisseur des cassures augmente et donc la taille caractéristique des avalanches aussi (régulièrement taille 2). \nLe manteau neigeux étant régulièrement travaillé par le vent, il est difficile d'identifier les accumulations récentes (instables) de celles plus anciennes (en voie de stabilisation). \nSous 2200 m, le transport de neige par le vent a été moins efficace : risque moindre.\n\nDéparts spontanés :\n - Rarement, une rupture de plaque spontanée reste possible près des crêtes, avec le transport faible mais persistant sur les plus hauts sommets. Taille 2 (moyenne).\n - Rares avalanches de glissement (plaques de fond), généralement sous 2500 m mais parfois plus haut en sud. Elles se déclenchent sur terrain raide propice : herbe ou dalles rocheuses. Tailles 1 (petite) à 2.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : excédentaire et excellent pour la saison, sauf à basse altitude.\n\nLimite skiable : en Nord dès 1200 m au cœur du massif, plutôt 1300/1400 m en terrain herbeux du coté sud du massif (accessible depuis la Tarentaise). En sud 1400/1500 m.\nEn montant l'enneigement est vite conséquent avec plus d'1 m dès 2000 m.\n \nQualité de la neige : sous 1600/1800 m, neige croutée en tous versants, possiblement plus haut en sud, et qui ramollit très lentement au vu de la couverture nuageuse. Au-dessus, neige froide d'aspect bien souvent très venté : neige cartonnée voire dure (plaque!) en altitude alors qu'on trouve encore de la poudreuse agréable à skier dans les secteurs protégés à basse altitude ainsi que sur le haut des forêts. En haute montagne, crêtes et croupes sont souvent pelées et l'ancien manteau ressort alors régulièrement.\n==> La chute de neige attendue ce dimanche apporte tout au plus 5-7 cm.",
+      "text": "Enneigement : excédentaire et excellent pour la saison, sauf à basse altitude.\n\nLimite skiable : en Nord dès 1200 m au cœur du massif, plutôt 1300/1400 m en terrain herbeux du coté sud du massif (accessible depuis la Tarentaise). En sud 1400/1500 m.\nEn montant l'enneigement est vite conséquent avec plus d'1 m dès 2000 m.\n \nQualité de la neige : sous 1600/1800 m, neige croutée en tous versants, possiblement plus haut en sud, et qui ramollit très lentement au vu de la couverture nuageuse. Au-dessus, neige froide alternant combes poudreuses agréables à skier et zones travaillées par le vent, cartonnées voire dures près des crêtes. En haute montagne, crêtes et croupes sont souvent pelées et une ancienne neige dure/glacée ressort alors régulièrement.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Faiblement perturbé toute la journée : quelques petites averses de neige, très peu d'éclaircies, brouillard fréquent. Le vent de nord-ouest se lève à nouveau en fin de journée.",
+      "comment": "Beau temps et vent en baisse en haute montagne.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-13T06:00:00",
+          "time": "2026-12-14T06:00:00",
+          "sky": 80,
+          "iso0_m": 1800,
+          "rain_snow_m": 1300,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 25
+            },
+            {
+              "dir": "N",
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2026-12-14T12:00:00",
           "sky": 6,
-          "iso0_m": 1900,
+          "iso0_m": 1800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 5
+              "kmh": 20
             },
             {
               "dir": "N",
-              "kmh": 25
+              "kmh": 30
             }
           ]
         },
         {
-          "time": "2026-12-13T12:00:00",
-          "sky": 81,
-          "iso0_m": 1800,
-          "rain_snow_m": 800,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 10
-            },
-            {
-              "dir": "NO",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-13T18:00:00",
-          "sky": 80,
-          "iso0_m": 1800,
-          "rain_snow_m": 1500,
+          "time": "2026-12-14T18:00:00",
+          "sky": 6,
+          "iso0_m": 2000,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -200,34 +199,34 @@
               "kmh": 15
             },
             {
-              "dir": "NO",
-              "kmh": 30
+              "dir": "N",
+              "kmh": 25
             }
           ]
         },
         {
-          "time": "2026-12-14T00:00:00",
-          "sky": 81,
-          "iso0_m": 1700,
-          "rain_snow_m": 1300,
+          "time": "2026-12-15T00:00:00",
+          "sky": 6,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "O",
-              "kmh": 20
+              "dir": "NE",
+              "kmh": 15
             },
             {
-              "dir": "N",
-              "kmh": 45
+              "dir": "NE",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "limits_m": {
-        "north": 1000,
+        "north": 1100,
         "south": 1200
       },
       "levels_cm": [
@@ -238,13 +237,13 @@
         },
         {
           "alt_m": 2000,
-          "N": 130,
-          "S": 120
+          "N": 125,
+          "S": 115
         },
         {
           "alt_m": 2500,
-          "N": 180,
-          "S": 140
+          "N": 175,
+          "S": 135
         }
       ],
       "icon_key": "snowpack",

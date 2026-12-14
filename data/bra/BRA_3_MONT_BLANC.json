@@ -3,34 +3,34 @@
   "massif": "Mont-Blanc",
   "bulletin": {
     "id": 3,
-    "issued_at": "2026-12-12T16:00:00",
-    "valid_until": "2026-12-13T18:00:00",
+    "issued_at": "2026-12-13T16:00:00",
+    "valid_until": "2026-12-14T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Au-dessus de 2000m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "En neige humide et à haute altitude.",
-      "triggered": "Plaques dans la neige récente.",
+      "comment": "Au-dessus de 2100m indice de risque marqué, plus bas indice limité.",
+      "spontaneous": "Quelques départs de plaques avec le transport en cours.",
+      "triggered": "Plaques à vent en cours de formation.",
       "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2000,
+        "threshold_m": 2100,
         "split_axis": "horizontal",
-        "split_label": "2000m",
+        "split_label": "2100m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2000",
+            "loc": "<2100",
             "risk": 2,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2000",
+            "loc": ">2100",
             "risk": 3,
             "evolution_to": null,
             "position": "top"
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2000m"
+          "label": "2100m"
         },
         "zones": {
           "bottom": {
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "label": "Indice de risque marqué",
-        "comment": "Le vent se renforce en altitude, créant de nouvelles instabilités. Risque en augmentation.",
+        "comment": "Hausse importante des températures. Risque de départs spontané en augmentation.",
         "trend": "steady"
       }
     },
@@ -70,8 +70,8 @@
         "NE": true,
         "E": true,
         "SE": true,
-        "S": false,
-        "SW": false,
+        "S": true,
+        "SW": true,
         "W": true,
         "NW": true
       },
@@ -84,22 +84,15 @@
     },
     "sat": {
       "primary": 2,
-      "secondary": 3,
+      "secondary": null,
       "labels": {
-        "2": "Neige ventée",
-        "3": "Couche fragile persistante"
+        "2": "Neige ventée"
       },
       "icon_key": "sat-2"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-09",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-10",
           "min_cm": 5,
@@ -126,73 +119,45 @@
         },
         {
           "date": "2026-12-14",
-          "min_cm": 2,
-          "max_cm": 3,
+          "min_cm": 3,
+          "max_cm": 5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "min_cm": 0,
+          "max_cm": 0,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 2,
-        "last_48h_max_cm": 3
+        "last_48h_min_cm": 3,
+        "last_48h_max_cm": 5
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Instabilités dans la neige récente ventée.",
-      "text": "Instabilités dans la neige récente ventée. \n\nDéclenchements provoqués : \n* Plaques dans la neige récente ventée, dans les zones d'accumulation formées par le vent de N/NW. Elles sont plus nombreuses, épaisses et parfois loin des crêtes/sommets en montant en altitude. Ces plaques sont plus sensibles au-dessus de 2000 m, dans les pentes W/N/E, dû à la présence d'une sous-couche fragile persistante. Taille 1 à 2 (petite à moyenne).\nObservables : épaisseur de neige fraiche, zones d'accumulations, fissures sous les skis…\n* Vers 3000/3500 m : présence localisée d'une couche fragile persistante enfouie, à fortiori dans les pentes qui étaient en glace en octobre. Le déclenchement d'une plaque épaisse est peu probable à ski, mais pas impossible lors d'une avalanche en cascade. Taille 3 (grande).\n\nDéparts spontanés :\n* Quelques départs de plaques à vent, au-dessus de 2800/3000 m, sous l'effet du transport de neige par le fort vent de NW. Taille 1 à 2.\n* Départs en neige humide, en dessous de 1900 m, majoritairement dans les versants W/N/E, plus rarement en versants S. Taille 1, rarement 2. Ces départs sont plus nombreux à partir du milieu de matinée, lorsque l'humidification progresse dans le manteau neigeux.",
+      "title": "Nouvelles plaques à vent dans la neige récente.",
+      "text": "Nouvelles plaques à vent dans la neige récente.\n\nDéclenchements provoqués : \n* Plaques à vent en cours de formation dans la neige récente au-dessus de 2200 m. Plus nombreuses, plus épaisses et parfois loin des crêtes en montant en altitude, se formant avec le vent de NW puis NE. Ces plaques sont encore plus sensibles dans les pentes W/N/E dû à la présence d'une sous-couche fragile persistante. Taille 1 à 2 (petite à moyenne). Quelques plaques à vent sont également possibles entre 1900 et 2200 m, elles sont moins nombreuses et moins volumineuses.\nObservables : épaisseur de neige fraiche, zones d'accumulations, fissures sous les skis…\n* Vers 3000/3500 m : présence localisée d'une couche fragile persistante enfouie, à fortiori dans les pentes qui étaient en glace en octobre. Le déclenchement d'une plaque épaisse est peu probable à ski, mais pas impossible lors d'une avalanche en cascade. Taille 3 (grande).\n\nDéparts spontanés :\n* Quelques départs de plaques à vent, au-dessus de 2200 m, sous l'effet du transport de neige par le vent. Taille 1, parfois 2. Ces départs sont plus nombreux en montant en altitude où le transport de neige est plus important.\n* Rares départs en neige humide, en dessous de 1900 m. Taille 1, rarement 2. Ces départs sont plus nombreux au fil de la journée, lorsque l'humidification progresse dans le manteau neigeux.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : \nPour la saison, l’enneigement est correct sous 2000 m et bon au-dessus de 2000 m.  \nOn peut chausser les skis au-dessus de 1300 m. Il reste encore quelques cailloux qui ne sont pas ou à peine recouvert de neige. Quantité de neige beaucoup plus faible en forêt. En haute montagne, les glaciers ne sont pas encore totalement bouchés. \n\nQualité de la neige dimanche :\n* En dessous de 1800/1900 m : 10/20 cm de neige récente s'humidifiant de plus en plus au cours de la journée. Elle repose sur un fond de neige dure regelée jusqu'à 1500 m environ, sans sous couche en dessous de 1300/1500 m.\n* Entre 1900 m et 2600/2800 m : 25/35 cm de neige récente, légèrement croutée dans les adrets à forte pente. Elle repose sur un fond dense en adret et sur de la vieille poudreuse en ubacs. Près des crêtes, et en montant en altitude, le manteau neigeux est plus irrégulier, travaillé par le vent.\n* Au-dessus de 2800/3000 m : 25/35 cm de neige récente très ventée. De nombreuses accumulations se forment sous le fort vent de NW.",
+      "text": "Enneigement : \nPour la saison, l’enneigement est correct sous 2000 m et bon au-dessus de 2000 m.  \nOn peut chausser les skis au-dessus de 1300 m. Il reste encore quelques cailloux qui ne sont pas ou à peine recouvert de neige. Quantité de neige beaucoup plus faible en forêt. En haute montagne, les glaciers ne sont pas encore totalement bouchés. \n\nQualité de la neige lundi :\n* En dessous de 1800/1900 m : 10/15 cm de neige récente croutée en matinée puis s'humidifiant au fil des heures. Elle repose sur un fond de neige dure regelée jusqu'à 1500 m environ, sans sous couche en dessous de 1300/1500 m.\n* Au-dessus de 1900 m : 25/30 cm de neige récente, encore légère dans les combes et secteurs abrités, travaillée par le vent dans les zones exposées et en montant en altitude. Elle repose sur un fond dense en adret et sur de la vieille poudreuse en ubacs.\n* Au-dessus de 2800/3000 m : 25/30 cm de neige récente très ventée. De nombreuses accumulations se forment sous le fort vent de N/NE.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Faibles chutes de neige. Température à 2000 m : -6/0°C, à 4000 m : -15/-13°C.",
+      "comment": "Plutôt beau en matinée, passages nuageux l'après-midi. Températures à 2000 m : -4/3°C, à 4000 m : -10/-5°C.",
       "wind_altitudes_m": [
         2000,
         4000
       ],
       "periods": [
         {
-          "time": "2026-12-13T06:00:00",
-          "sky": 6,
-          "iso0_m": 1800,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 15
-            },
-            {
-              "dir": "NO",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-13T12:00:00",
-          "sky": 61,
+          "time": "2026-12-14T06:00:00",
+          "sky": 3,
           "iso0_m": 1900,
-          "rain_snow_m": 1600,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 20
-            },
-            {
-              "dir": "NO",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-13T18:00:00",
-          "sky": 61,
-          "iso0_m": 1800,
-          "rain_snow_m": 1500,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -200,32 +165,66 @@
               "kmh": 25
             },
             {
-              "dir": "NO",
+              "dir": "N",
               "kmh": 80
             }
           ]
         },
         {
-          "time": "2026-12-14T00:00:00",
-          "sky": 4,
-          "iso0_m": 1700,
+          "time": "2026-12-14T12:00:00",
+          "sky": 1,
+          "iso0_m": 2000,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
-              "kmh": 25
+              "dir": "N",
+              "kmh": 30
             },
             {
-              "dir": "NO",
-              "kmh": 90
+              "dir": "N",
+              "kmh": 80
+            }
+          ]
+        },
+        {
+          "time": "2026-12-14T18:00:00",
+          "sky": 2,
+          "iso0_m": 2200,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 30
+            },
+            {
+              "dir": "N",
+              "kmh": 80
+            }
+          ]
+        },
+        {
+          "time": "2026-12-15T00:00:00",
+          "sky": 2,
+          "iso0_m": 2900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 40
+            },
+            {
+              "dir": "NE",
+              "kmh": 60
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "limits_m": {
         "north": 1000,
         "south": 1000
@@ -243,8 +242,8 @@
         },
         {
           "alt_m": 2500,
-          "N": 165,
-          "S": 155
+          "N": 160,
+          "S": 150
         }
       ],
       "icon_key": "snowpack",

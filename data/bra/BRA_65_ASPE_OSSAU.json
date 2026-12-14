@@ -3,8 +3,8 @@
   "massif": "Aspe Ossau",
   "bulletin": {
     "id": 65,
-    "issued_at": "2026-12-12T16:00:00",
-    "valid_until": "2026-12-13T18:00:00",
+    "issued_at": "2026-12-13T17:00:00",
+    "valid_until": "2026-12-14T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 2,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "label": "Indice de risque limité",
-        "comment": "Peu d'évolution, la couche fragile persiste",
+        "comment": "Lente destruction des plaques",
         "trend": "steady"
       }
     },
@@ -72,7 +72,7 @@
         "SE": false,
         "S": false,
         "SW": false,
-        "W": true,
+        "W": false,
         "NW": true
       },
       "comment": null,
@@ -84,21 +84,16 @@
     },
     "sat": {
       "primary": 3,
-      "secondary": null,
+      "secondary": 2,
       "labels": {
-        "3": "Couche fragile persistante"
+        "3": "Couche fragile persistante",
+        "2": "Neige ventée"
       },
       "icon_key": "sat-3"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-09",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-10",
           "min_cm": 0,
@@ -128,6 +123,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -138,58 +139,24 @@
     },
     "stability": {
       "title": "Couche fragile en nord d'altitude, manteau dur et glissant ailleurs",
-      "text": "Couche fragile en nord d'altitude, manteau dur et glissant ailleurs\n\nDéclenchements provoqués : Dans un large secteur nord au-dessus de 2200 m, des structures de plaques sont en place, formées par les chutes de neige de vendredi reposant sur une couche fragile de grains anguleux plus ancienne. Malgré un travail du vent peu évident, compliquant leur identification, leur déclenchement reste facile à cause de la fragilité de la sous-couche. L'enneigement encore très déficitaire limite l'extension de ces plaques, mais leur déclenchement peut engendrer une avalanche de taille moyenne.\n\nDéparts spontanés : Au fil de l'ensoleillement, quelques départs ponctuels sont encore possibles dans les pentes raides, les ruptures de pentes et les zones d'accumulation (sous le vent). Les avalanches sont généralement de petite taille.\n\nAutres : En versants nord sous 2200m, le manteau neigeux est dur et glissant, et le reste toute la journée.",
+      "text": "Couche fragile en nord d'altitude, manteau dur et glissant ailleurs\n\nDéclenchements provoqués : Dans un large secteur nord au-dessus de 2200 m, des structures de plaques sont en place, formées par les chutes de neige de vendredi reposant sur une couche fragile de grains anguleux plus ancienne. Malgré un travail du vent masqué par une fin de chute peu ventée, compliquant leur identification, leur déclenchement reste facile à cause de la fragilité de la sous-couche. L'enneigement encore très déficitaire limite l'extension de ces plaques, mais leur déclenchement peut engendrer une avalanche de taille moyenne.\n\nDéparts spontanés : Au fil de l'ensoleillement, quelques départs ponctuels sont encore possibles dans les pentes raides, les ruptures de pentes et les zones d'accumulation (sous le vent). Les avalanches sont généralement de petite taille.\n\nAutres : En versants nord sous 2200m, le manteau neigeux est dur et glissant, et le reste toute la journée.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Déficitaire, débutant vers 1600m en nord, 2000m en sud.\n\nQualité de la neige : Neige dure, voire glace, en toutes expositions le matin, surmontée d'une dizaine de cm de neige fraîche en nord au-dessus de 2200m. La neige regelée ne se ramollit qu'en expositions ensoleillées et reste dure en nord dimanche jusqu'à l'arrivée du brouillard en cours d'après-midi qui pourra l'assouplir en surface.",
+      "text": "Enneigement : Déficitaire, débutant vers 1600m en nord, 2000m en sud.\n\nQualité de la neige : Neige dure, voire glace, en toutes expositions le matin, surmontée de 5 à 10cm de neige fraîche en nord au-dessus de 2200m. La neige regelée ne se ramollit qu'en expositions ensoleillées et reste dure en nord.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Matinée ensoleillée, les nuages bouchent à nouveau le relief en cours d'après-midi",
+      "comment": "Encore quelques nuages bas possibles en début de journée, puis bien ensoleillé. retour de nuages sous 1500m en milieu d'après-midi.",
       "wind_altitudes_m": [
         1500,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-13T06:00:00",
-          "sky": 6,
-          "iso0_m": 2500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 5
-            },
-            {
-              "dir": "NE",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-13T12:00:00",
-          "sky": 0,
-          "iso0_m": 2200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 10
-            },
-            {
-              "dir": "NE",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-13T18:00:00",
-          "sky": 32,
+          "time": "2026-12-14T06:00:00",
+          "sky": 3,
           "iso0_m": 2400,
           "rain_snow_m": null,
           "cloud_sea_m": null,
@@ -205,9 +172,9 @@
           ]
         },
         {
-          "time": "2026-12-14T00:00:00",
-          "sky": 4,
-          "iso0_m": 2500,
+          "time": "2026-12-14T12:00:00",
+          "sky": 1,
+          "iso0_m": 3000,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
@@ -216,15 +183,49 @@
               "kmh": 10
             },
             {
-              "dir": "N",
+              "dir": "NE",
               "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-14T18:00:00",
+          "sky": 7,
+          "iso0_m": 3200,
+          "rain_snow_m": null,
+          "cloud_sea_m": 1700,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 10
+            }
+          ]
+        },
+        {
+          "time": "2026-12-15T00:00:00",
+          "sky": 1,
+          "iso0_m": 3400,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 5
+            },
+            {
+              "dir": "E",
+              "kmh": 10
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "limits_m": {
         "north": 1600,
         "south": 2000
@@ -238,7 +239,7 @@
         {
           "alt_m": 2000,
           "N": 35,
-          "S": 5
+          "S": 2
         },
         {
           "alt_m": 2500,

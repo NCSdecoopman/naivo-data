@@ -3,16 +3,16 @@
   "massif": "Grandes-Rousses",
   "bulletin": {
     "id": 12,
-    "issued_at": "2026-12-12T15:00:00",
-    "valid_until": "2026-12-13T18:00:00",
+    "issued_at": "2026-12-13T16:00:00",
+    "valid_until": "2026-12-14T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
       "comment": "Au-dessus de 2200m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "En altitude sous le vent de Nord,  possibles coulées de surface poudreuses... Sous 2000m environ en neige humide possibles escargots (en Nord), coulées ponctuelles...",
-      "triggered": "Encore quelques plaques, parfois en pleine pente d'altitude, loin des sommets (faces ombragées)...",
+      "spontaneous": "Rare rupture de plaque à vent non exclue. Sinon rares coulées humides en pentes abritées du vent et réchauffées par le soleil.",
+      "triggered": "Nouvelles plaques à vent en altitude, parfois un peu plus loin des crêtes. Possible cassure un peu plus conséquente en large Nord.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "label": "Indice de risque marqué",
-        "comment": "Lundi risque d'avalanche stationnaire en altitude. Fort vent de Nord, possiblement quelques nouvelles plaques, mais aussi des pentes encore plus décapées/durcies...",
+        "comment": "Mardi, le redoux s'accentue et le vent est plus faible. Quelques instabilités persistent en versants froids, tandis que les versants ensoleillés pourraient voir un peu plus d'activité spontanée dans la neige qui s'humidifie.",
         "trend": "steady"
       }
     },
@@ -69,13 +69,13 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": false,
-        "S": false,
-        "SW": false,
+        "SE": true,
+        "S": true,
+        "SW": true,
         "W": true,
         "NW": true
       },
-      "comment": "Peu, loin des crêtes",
+      "comment": "accus vent",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_12_GRANDES_ROUSSES_rose-pentes.png",
@@ -95,11 +95,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-09",
-          "min_cm": 0,
-          "max_cm": 0
-        },
-        {
           "date": "2026-12-10",
           "min_cm": 2,
           "max_cm": 3
@@ -112,114 +107,123 @@
         {
           "date": "2026-12-12",
           "min_cm": 2,
-          "max_cm": 3
+          "max_cm": 3,
+          "rain_mm": 0.0
         },
         {
           "date": "2026-12-13",
           "min_cm": 0,
-          "max_cm": 0
+          "max_cm": 0,
+          "rain_mm": 0.0
         },
         {
           "date": "2026-12-14",
-          "min_cm": 1,
-          "max_cm": 2
+          "min_cm": 0,
+          "max_cm": 2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 1,
+        "last_48h_min_cm": 0,
         "last_48h_max_cm": 2
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "RISQUE LOCALISE DE PLAQUES EN ALTITUDE, PARFOIS LOIN DES CRETES..",
-      "text": "RISQUE LOCALISE DE PLAQUES EN ALTITUDE, PARFOIS LOIN DES CRETES..\n\nEn large Nord/Est/Ouest d'altitude, manteau changeant avec un risque résiduel de plaques parfois loin des crêtes, en bas de pentes (secteurs anciennement poudreux)... Plus bas, rares coulées humides.\nDéclenchements provoqués : \nLe vent de Nord a bien travaillé la neige en altitude et celle ci repose parfois sur des souches sans cohésion, notamment en versant ombragé/couloirs au dessus de 2100/2300m environ.\nStructure plus fragile parfois en bas de pentes/ combes raides que près des crêtes où la neige était durcie... Dimanche encore un risque de cassure accidentelle au passage d'une personne (sur 20 à 50 cm d'épais environ).\nIndices observables : Alternance neige décapée/accumulée, \"Woumf\" parfois sur un replat anciennement poudreux ?\nSous 2000/2200m environ neige parfois humide en surface, risque de coulée ponctuelle sous les skis ?\nDéparts spontanés :  Peu d'activité attendue ou superficielle\nEn altitude sous la bise,  possibles coulées de surface poudreuses... Plus bas que 2000/2200m environ en neige humide possibles escargots (en Nord), coulées ponctuelles...\n\nAutres : Neige durcie vers les crêtes. Le soir, risque de bruine localement verglaçante en faces Nord-Ouest ?",
+      "title": "PLAQUES A VENT EN FORMATION EN ALTITUDE, PARFOIS ASSEZ LOIN DES CRÊTES.",
+      "text": "PLAQUES A VENT EN FORMATION EN ALTITUDE, PARFOIS ASSEZ LOIN DES CRÊTES.\n\nDéclenchements provoqués :  Formation de nouvelles plaques entre ce dimanche et ce lundi, dans les zones d'accumulations sous le vent de Nord. Ces plaques sont plus fréquentes en altitude au-dessus de 2200/2400m environ, où le vent transporte plus facilement la neige récente, et la dépose parfois un peu plus loin des crêtes, dans des secteurs plus abrités où la neige est restée plus légère. Leur déclenchement peut être facile au passage de skieur. A noter que dans les versants d'un large Ouest, Nord à Est, on peut retrouver à faible profondeur une couche fragile persistante composée de grains anguleux, pouvant en cas de déclenchement occasionner une épaisseur de cassure un peu plus conséquente.\n\nDéparts spontanés :  En altitude sous le vent de Nord, une rare avalanche spontanée avec départ linéaire n'est pas exclue (par rupture de plaque à vent), mais sa probabilité a tendance à diminuer au fur et à mesure que le transport de neige par le vent faiblit en journée de lundi. Taille 1 à 2 (petite à moyenne).\n- En pentes raides bien ensoleillées (secteur Sud) et abritées du vent, de rares coulées humides ne sont pas exclues par humidification de la neige récente, notamment l'après-midi où la masse d'air se radoucit plus nettement. De taille 1 (petite), plus rarement de taille 2 (moyenne). Cependant, dans l'ensemble, le vent souvent sensible aura plutôt tendance à limiter l'humidification de surface.\n\nAutres : Neige durcie vers les crêtes.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  L'enneigement s'améliore en combes d'altitude, mais il est déficitaire pour la saison en moyenne montagne. Hautes crêtes et certains versants plus dégarnis ;  guère de sous couche au Sud...\nLimites skiables : Vers 1500/1800m, avec précautions...\n\nQualité de la neige : \nEn large Nord d'altitude, 10/20 cm de neige récente, bien ventée. Alternance de congères et de secteurs dégarnis... En Sud neige un peu crôutée. Dimanche en journée 1/2 cm de fraîche en altitude, humidification plus bas.\nLe soir possiblement un  peu de bruine verglaçante.",
+      "text": "Qualification de l'enneigement :  L'enneigement s'est amélioré en combes d'altitude, mais il est déficitaire pour la saison en moyenne montagne. Hautes crêtes et certains versants plus dégarnis ;  guère de sous couche au Sud...\nLimites skiables : Vers 1500/1800m, avec précautions...\n\nQualité de la neige : Neige récente soufflée ou travaillée par le vent vers les crêtes d'altitude, avec alternance de congères et de secteurs dégarnis. En Sud et aux plus basses altitudes, neige parfois un peu croûtée, avec une humidification qui reprend en journée, notamment l'après-midi sous le redoux qui se met en place (mais il est encore limité en altitude par le vent).",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Regel durant la nuit de samedi à dimanche.. Dimanche temps nuageux versant Vaujany, faible neige (1/2 cm), brouillard givrant vers les sommets...",
+      "comment": "Vent de Nord parfois fort vers les crêtes.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-13T06:00:00",
-          "sky": 6,
-          "iso0_m": 2000,
+          "time": "2026-12-14T06:00:00",
+          "sky": 2,
+          "iso0_m": 1900,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 15
-            },
-            {
-              "dir": "N",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-13T12:00:00",
-          "sky": 61,
-          "iso0_m": 1800,
-          "rain_snow_m": 1300,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 30
-            },
-            {
-              "dir": "N",
-              "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2026-12-13T18:00:00",
-          "sky": 61,
-          "iso0_m": 1900,
-          "rain_snow_m": 1600,
-          "cloud_sea_m": null,
-          "wind": [
-            {
               "dir": "NO",
+              "kmh": 45
+            },
+            {
+              "dir": "NE",
+              "kmh": 70
+            }
+          ]
+        },
+        {
+          "time": "2026-12-14T12:00:00",
+          "sky": 6,
+          "iso0_m": 2100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
               "kmh": 40
             },
             {
-              "dir": "NO",
+              "dir": "NE",
+              "kmh": 65
+            }
+          ]
+        },
+        {
+          "time": "2026-12-14T18:00:00",
+          "sky": 6,
+          "iso0_m": 2500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 35
+            },
+            {
+              "dir": "NE",
               "kmh": 55
             }
           ]
         },
         {
-          "time": "2026-12-14T00:00:00",
-          "sky": 4,
-          "iso0_m": 1800,
+          "time": "2026-12-15T00:00:00",
+          "sky": 6,
+          "iso0_m": 3400,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 35
+              "dir": "NE",
+              "kmh": 15
             },
             {
-              "dir": "N",
-              "kmh": 55
+              "dir": "NE",
+              "kmh": 35
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "limits_m": {
         "north": 1400,
         "south": 1600
@@ -237,8 +241,8 @@
         },
         {
           "alt_m": 2500,
-          "N": 180,
-          "S": 150
+          "N": 135,
+          "S": 100
         }
       ],
       "icon_key": "snowpack",
