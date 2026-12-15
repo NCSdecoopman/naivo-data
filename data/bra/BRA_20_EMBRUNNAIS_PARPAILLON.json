@@ -3,16 +3,16 @@
   "massif": "Embrunais Parpaillon",
   "bulletin": {
     "id": 20,
-    "issued_at": "2026-12-13T16:00:00",
-    "valid_until": "2026-12-14T18:00:00",
+    "issued_at": "2026-12-14T16:00:00",
+    "valid_until": "2026-12-15T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
       "comment": "Indice de risque limité.",
-      "spontaneous": "rares départs de plaques, suite au transport de neige par le vent.",
-      "triggered": "quelques accumulations de neige soufflée faciles à déclencher.",
+      "spontaneous": "rare avalanche de glissement. Rares départs ponctuels superficiels en neige humide.",
+      "triggered": "accumulations de neige soufflée, faciles à déclencher.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 2,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "label": "Indice de risque limité",
-        "comment": "Persistance de quelques accumulations instables pouvant céder au passage d'un skieur dans les ubacs.\nDes avalanches de glissements sont également attendues, avec le redoux très marqué (isotherme 0 degré à 3700 m).",
+        "comment": "Persistance de quelques accumulations instables. D'autres en formation en haute altitude avec le renforcement du vent de sud-ouest. Rares instabilités en neige humide.",
         "trend": "steady"
       }
     },
@@ -72,21 +72,16 @@
     },
     "sat": {
       "primary": 2,
-      "secondary": null,
+      "secondary": 5,
       "labels": {
-        "2": "Neige ventée"
+        "2": "Neige ventée",
+        "5": "Avalanches de glissement"
       },
       "icon_key": "sat-2"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-10",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-11",
           "min_cm": 0,
@@ -116,6 +111,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -125,86 +126,86 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "LE DANGER D'AVALANCHE SE CONCENTRE DANS LES ACCUMULATIONS DE NEIGE TRANSPORTÉE PAR LE VENT",
-      "text": "LE DANGER D'AVALANCHE SE CONCENTRE DANS LES ACCUMULATIONS DE NEIGE TRANSPORTÉE PAR LE VENT\n\nDéclenchements provoqués : les accumulations de neige transportée par le vent hébergent quelques structures de plaques qui peuvent céder au passage d'un seul skieur, surtout dans les ubacs. Dans ces orientations plutôt ombragées, la neige transportée et compactée par le vent s'est en effet déposée sur des couches de neige ancienne à faible cohésion. Avalanches petites, plus rarement moyennes (taille 1 à 2), qui peuvent parfois emporter une partie de la neige ancienne encore légère présente sur leur parcours. Les zones de danger ne sont pas très nombreuses et sont plutôt faciles à identifier : accumulations derrière les ruptures de pentes ou en contrebas des entrées de couloirs/pentes raides, variation rapide de la texture de la neige visuellement ou sous les skis, traces de ski recouvertes. \nPartout où il n'y a pas de signes de transport de neige par le vent en cours ou passé, le manteau neigeux est bien stabilisé.\n\nDéparts spontanés :  rares départs de plaques près des crêtes, là où le vent est suffisamment fort pour transporter encore un peu de neige. Avalanches petites, plus rarement moyennes (taille 1 à 2). Observable : transport de neige par le vent.",
+      "title": "QUELQUES INSTABILITÉS RÉSIDUELLES DANS LA NEIGE SÈCHE VENTÉE. D'AUTRES RARES EN LIEN AVEC LE RÉCHAUFFEMENT",
+      "text": "QUELQUES INSTABILITÉS RÉSIDUELLES DANS LA NEIGE SÈCHE VENTÉE. D'AUTRES RARES EN LIEN AVEC LE RÉCHAUFFEMENT\n\nDéclenchements provoqués : structures de plaque résiduelles dans les accumulations de neige transportées récemment par le vent, faciles à déclencher. Ces instabilités sont présentes surtout dans les ubacs, là où la neige transportée et compactée par le vent s'est déposée sur des couches de neige ancienne à faible cohésion. Avalanches petites ou moyennes, qui peuvent parfois emporter une partie de la neige ancienne encore légère présente sur leur parcours. Les zones de danger ne sont pas très nombreuses et sont plutôt faciles à identifier : accumulations derrière les ruptures de pentes ou en contrebas des entrées de couloirs/pentes raides, variation rapide de la texture de la neige visuellement ou sous les skis, traces de ski recouvertes. \nPartout où il n'y a pas de signes de transport de neige par le vent en cours ou passé, le manteau neigeux est bien stabilisé.\n\nDéparts spontanés :  une rare avalanche de glissement n’est pas exclue à n’importe quelle heure du jour ou de la nuit, en pentes raides herbeuses ou dalles rocheuses. Par ailleurs éventuels départs ponctuels superficiels mardi en pentes raides ensoleillées, près des rochers.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : tout juste proche des normales pour une mi-décembre.\nDonnées observées : 40 cm de neige totale à la Nivôse du Parpaillon à 2550 m.\n\nLimite de l'enneigement skiable : on peut chausser les skis à partir de 1600/1700 m en nord, notamment sur pistes forestières, mais au delà de 2100/2200 m en sud peu pentu. Les hauteurs de neige actuelles ne permettent pas encore de skier de façon détendue quant au risque de toucher des cailloux.\n\nÉtat de la neige de surface : le manteau neigeux a été bien travaillé par le vent. Il est ainsi hétérogène, avec de nombreuses zones en neige dure ou cartonnée, mais encore quelques combes ou grandes pentes abritées où la neige ancienne reste légère en ubacs. \nDans les adrets, la neige est plus ou moins croûtée selon l'inclinaison de la pente et s'humidifie de façon superficielle au soleil. On note également quelques accumulations de neige transportée par le vent en contrebas des crêtes.",
+      "text": "Qualification de l'enneigement : tout juste proche des normales pour une mi-décembre.\nDonnées observées : 39 cm de neige totale à la Nivôse du Parpaillon à 2550 m.\n\nLimite de l'enneigement skiable : on peut chausser les skis à partir de 1600/1700 m en nord, notamment sur pistes forestières, mais au delà de 2100/2200 m en sud peu pentu. Les hauteurs de neige actuelles ne permettent pas encore de skier de façon détendue quant au risque de toucher des cailloux.\n\nÉtat de la neige de surface : le manteau neigeux a été bien travaillé par le vent. Il est ainsi hétérogène, avec de nombreuses zones en neige dure ou cartonnée, mais encore quelques combes ou grandes pentes abritées où la neige ancienne reste légère en ubacs. \nDans les adrets, la neige est plus ou moins croûtée selon l'inclinaison de la pente et s'humidifie au soleil. \nOn note également quelques accumulations de neige transportée par le vent en contrebas des crêtes.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Belle journée avec une masse d'air qui se radoucit. Vent de nord encore bien établi sur les crêtes.",
+      "comment": "Bien ensoleillé. Températures en hausse, maximales 7 à 12 degrés vers 2000 m.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-14T06:00:00",
-          "sky": 1,
-          "iso0_m": 2100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 20
-            },
-            {
-              "dir": "N",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-14T12:00:00",
-          "sky": 1,
-          "iso0_m": 2400,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 15
-            },
-            {
-              "dir": "N",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-14T18:00:00",
+          "time": "2026-12-15T06:00:00",
           "sky": 0,
-          "iso0_m": 2800,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 15
-            },
-            {
-              "dir": "N",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-15T00:00:00",
-          "sky": 1,
           "iso0_m": 3400,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
-              "kmh": 10
+              "dir": "O",
+              "kmh": 5
             },
             {
               "dir": "NE",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-15T12:00:00",
+          "sky": 0,
+          "iso0_m": 3700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SE",
+              "kmh": 5
+            },
+            {
+              "dir": "SE",
+              "kmh": 5
+            }
+          ]
+        },
+        {
+          "time": "2026-12-15T18:00:00",
+          "sky": 0,
+          "iso0_m": 3700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 5
+            },
+            {
+              "dir": "SO",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-16T00:00:00",
+          "sky": 0,
+          "iso0_m": 3500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 10
+            },
+            {
+              "dir": "SO",
               "kmh": 30
             }
           ]
@@ -212,7 +213,7 @@
       ]
     },
     "snowpack": {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "limits_m": {
         "north": 1600,
         "south": 2100
