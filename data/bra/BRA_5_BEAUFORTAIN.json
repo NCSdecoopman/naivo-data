@@ -3,16 +3,16 @@
   "massif": "Beaufortain",
   "bulletin": {
     "id": 5,
-    "issued_at": "2026-12-14T17:00:00",
-    "valid_until": "2026-12-15T18:00:00",
+    "issued_at": "2026-12-15T16:00:00",
+    "valid_until": "2026-12-16T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
       "comment": "Indice de risque limité.",
-      "spontaneous": "en neige humide dans les adrets / rares avalanches de glissement.",
-      "triggered": "quelques plaques dans la neige ventée.",
+      "spontaneous": "en neige humide dans les versants chauds",
+      "triggered": "quelques plaques dans la neige ventée en versant froid",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 2,
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "label": "Indice de risque limité",
-        "comment": "Le vent de Sud se met en place mais les conséquences nivologiques devraient rester très limités. L'activité naturelle en neige humide ralentie sérieusement grâce au vent qui limite le réchauffement dans les pentes.",
+        "comment": "Risque en légère hausse avec le foehn attendu qui va pouvoir former quelques nouvelles plaques dans les versants Nord et Est principalement.",
         "trend": "steady"
       }
     },
@@ -57,9 +57,9 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": true,
-        "S": true,
-        "SW": true,
+        "SE": false,
+        "S": false,
+        "SW": false,
         "W": true,
         "NW": true
       },
@@ -82,12 +82,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-11",
-          "min_cm": 20,
-          "max_cm": 30,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-12",
           "min_cm": 1,
@@ -117,6 +111,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-17",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -126,103 +126,103 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "manteau neigeux travaillé par le vent.",
-      "text": "manteau neigeux travaillé par le vent.\n\nDéclenchements provoqués : des plaques se sont formées suite aux différents épisodes de transport de neige par le vent. Elles sont en neige dure et deviennent difficiles à déclencher. On les trouve en altitude, aux abords des crêtes à l'abris du vent de Nord. Elles engendrent des avalanches petites (taille 1 ) voire moyennes (taille 2). A noter que dans les versants Ouest à Est (en passant par le Nord), une couche fragile persistante faiblement enfouie (= grains anguleux) reste la cause possible de déclenchement de plaque par un skieur. L'épaisseur des cassures augmente et donc la taille caractéristique des avalanches avec. \nLe manteau neigeux étant fraîchement recouvert d'une fine couche de neige, il est difficile d'identifier les accumulations récentes (en voie de stabilisation) de celles plus anciennes (déjà stabilisées). \n\nDéparts spontanés :\n - Dans un contexte de redoux, des départs ponctuels (avalanche en poire) s'observent dans les adrets raides et rocheux. Activité limité avec des avalanches souvent petites, des fois moyennes quand la topographie le permet.\n - Rares avalanches de glissement (plaques de fond), généralement sous 2500 m mais parfois plus haut en sud. Elles se déclenchent sur terrain raide propice : herbe ou dalles rocheuses. Tailles 1 (petite) à 2.",
+      "title": "Poursuite de l'humidification en sud et persistance de quelques plaques à vent en Nord. Bien noté que ce bulletin est dorénavant valable pour Beaufortain et Lauzière",
+      "text": "Poursuite de l'humidification en sud et persistance de quelques plaques à vent en Nord. Bien noté que ce bulletin est dorénavant valable pour Beaufortain et Lauzière\n\nDéclenchements provoqués : Plaques à vent présentes dans certaines pentes ou combes d'un large secteur Nord, parfois loin des crêtes. Elles semblent maintenant assez difficiles à déclencher par des skieurs mais si elles partent elles peuvent partir assez large et donner des taille 2 rarement 3 en terrain défavorable. Elles  sont assez faciles à déceler. Observables: indice de transport par le vent, aspect mat et neige dense/assez dure avec sous la couche de surface une couche bien plus molle décelable au bâton . Elles sont parfois suffisamment dures pour être portante à skis, par ailleurs on s'enfonce encore dans une poudre dense.   \n\nDéparts spontanés :\nEn versants sud et sud-ouest  Départs de quelques avalanches de neige humide (en poire ou plaque de fond) le plus souvent sous les rochers surchauffés dès la fin de matinée et toute l'après midi à la faveur de l'humidification qui va encore gagner en profondeur par rapport à ce mardi.  Taille 1 le plus souvent, taille 2 dans les quelques grandes pentes sud du massif.  En sud raide humidification possible jusqu'aux plus hauts sommets de Lauzière et du Beaufortain.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : excédentaire et excellent pour la saison, sauf à basse altitude.\n\nLimite skiable : en Nord dès 1200 m au cœur du massif, plutôt 1300/1400 m en terrain herbeux du coté sud du massif (accessible depuis la Tarentaise). En sud 1400/1500 m.\nEn montant l'enneigement est vite conséquent avec plus d'1 m dès 2000 m.\n \nQualité de la neige : en très large secteur Nord, neige froide alternant zones en neige meuble agréables à skier et zones travaillées par le vent, cartonnées voire dures près des crêtes. En haute montagne, crêtes et croupes sont souvent pelées et une ancienne neige dure/glacée ressort alors régulièrement. \nEn versant Sud, la neige chauffe avec le redoux en cours. Elle devient collante et botte sur les peaux de randonnée.",
+      "text": "Enneigement : excédentaire et excellent pour la saison, sauf à basse altitude.\n\nLimite skiable : en Nord dès 1200 m au cœur du massif, plutôt 1300/1400 m en terrain herbeux du coté sud du massif (accessible depuis la Tarentaise). En sud 1500 m.\nEn montant l'enneigement est vite conséquent avec plus d'1 m dès 2000 m.\n \nQualité de la neige : En très large secteur Nord, neige croutée ou zone travaillées par le vent, cartonnées voire dures parfois même loin des  des crêtes. En haute montagne, on peut encore trouver de la poudre au dessus de 2300/2600m crêtes et croupes sont souvent pelées et une ancienne neige dure/glacée ressort alors régulièrement. \nEn versant Sud, le matin  neige croutée parfois déjà portante dans le raide de basse altitude.  La neige chauffe ensuite vite en mantinée. Elle devient souvent lourde/collante et de type printemps que dans de rares pentes sud raides de basse altitude.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Grand Soleil, pas de vent, par contre gros redoux dans les pentes ensoleillées.",
+      "comment": "Beau et encore bien chaud pour la saison.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-15T06:00:00",
-          "sky": 0,
-          "iso0_m": 3200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 5
-            },
-            {
-              "dir": "N",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-15T12:00:00",
-          "sky": 1,
-          "iso0_m": 3700,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "E",
-              "kmh": 5
-            },
-            {
-              "dir": "NE",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-15T18:00:00",
-          "sky": 1,
-          "iso0_m": 3700,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
-              "kmh": 5
-            },
-            {
-              "dir": "S",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-16T00:00:00",
+          "time": "2026-12-16T06:00:00",
           "sky": 1,
           "iso0_m": 3500,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SE",
+              "dir": "N",
+              "kmh": 0
+            },
+            {
+              "dir": "SO",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-12-16T12:00:00",
+          "sky": 6,
+          "iso0_m": 3300,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 5
+            },
+            {
+              "dir": "SO",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-16T18:00:00",
+          "sky": 6,
+          "iso0_m": 3200,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
               "kmh": 10
             },
             {
               "dir": "SO",
-              "kmh": 20
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2026-12-17T00:00:00",
+          "sky": 6,
+          "iso0_m": 3100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 5
+            },
+            {
+              "dir": "SO",
+              "kmh": 35
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "limits_m": {
-        "north": 1100,
-        "south": 1200
+        "north": 1200,
+        "south": 1400
       },
       "levels_cm": [
         {
           "alt_m": 1500,
           "N": 70,
-          "S": 25
+          "S": 20
         },
         {
           "alt_m": 2000,
@@ -232,7 +232,7 @@
         {
           "alt_m": 2500,
           "N": 185,
-          "S": 145
+          "S": 140
         }
       ],
       "icon_key": "snowpack",

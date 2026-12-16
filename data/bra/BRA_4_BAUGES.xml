@@ -1,82 +1,74 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <?xml-stylesheet type="text/xsl" href="../web/bra.xslt"?>
-<BULLETINS_NEIGE_AVALANCHE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" TYPEBULLETIN="BRA" ID="4" MASSIF="Bauges" DATEBULLETIN="2026-12-14T16:00:00" DATEECHEANCE="2026-12-15T18:00:00" DATEVALIDITE="2026-12-15T18:00:00" DATEDIFFUSION="2026-12-14T15:56:00" AMENDEMENT="false">
-  <DateValidite>2026-12-15T18:00:00</DateValidite>
+<BULLETINS_NEIGE_AVALANCHE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" TYPEBULLETIN="BRA" ID="4" MASSIF="Bauges" DATEBULLETIN="2026-12-15T15:00:00" DATEECHEANCE="2026-12-16T18:00:00" DATEVALIDITE="2026-12-16T18:00:00" DATEDIFFUSION="2026-12-15T15:21:00" AMENDEMENT="false">
+  <DateValidite>2026-12-16T18:00:00</DateValidite>
   <CARTOUCHERISQUE>
-    <RISQUE RISQUE1="1" EVOLURISQUE1="" LOC1="&lt;1800" ALTITUDE="1800" RISQUE2="2" EVOLURISQUE2="" LOC2="&gt;1800" RISQUEMAXI="2" COMMENTAIRE="Au-dessus de 1800m indice de risque limité, plus bas indice faible." RISQUEMAXIJ2="2" DATE_RISQUE_J2="2026-12-16T00:00:00"/>
-    <PENTE NE="true" E="true" SE="true" S="true" SW="true" W="true" NW="true" N="true" COMMENTAIRE=""/>
-    <ACCIDENTEL><![CDATA[Plaque à vent dans la neige froide vers les plus hauts sommets. ]]></ACCIDENTEL>
-    <NATUREL><![CDATA[Avalanche partant au sol. ]]></NATUREL>
-    <RESUME><![CDATA[Départs spontanés : Avalanche partant au sol. 
-Déclenchements skieurs : Plaque à vent dans la neige froide vers les plus hauts sommets. ]]></RESUME>
+    <RISQUE RISQUE1="1" EVOLURISQUE1="" LOC1="&lt;1800" ALTITUDE="1800" RISQUE2="2" EVOLURISQUE2="" LOC2="&gt;1800" RISQUEMAXI="2" COMMENTAIRE="Au-dessus de 1800m indice de risque limité, plus bas indice faible." RISQUEMAXIJ2="2" DATE_RISQUE_J2="2026-12-17T00:00:00"/>
+    <PENTE NE="true" E="true" SE="false" S="false" SW="false" W="true" NW="true" N="true" COMMENTAIRE=""/>
+    <ACCIDENTEL><![CDATA[Dans les versants froids, nouvelles plaques à vent.]]></ACCIDENTEL>
+    <NATUREL><![CDATA[Nombreux départs possibles en neige humide dans les versants ensoleillés.]]></NATUREL>
+    <RESUME><![CDATA[Départs spontanés : Nombreux départs possibles en neige humide dans les versants ensoleillés.
+Déclenchements skieurs : Dans les versants froids, nouvelles plaques à vent.]]></RESUME>
     <RisqueJ2><![CDATA[Indice de risque limité]]></RisqueJ2>
-    <CommentaireRisqueJ2><![CDATA[Mercredi, la journée est belle, ensoleillée et douce. Le vent de Sud-Ouest se renforce. 
-Les plaques à vent sont toujours réactives vers les plus hauts sommets. Plus bas, la neige continue de s'alourdir sous la douceur et le soleil. ]]></CommentaireRisqueJ2>
+    <CommentaireRisqueJ2><![CDATA[L'isotherme-0°C baisse. Le vent souffle toujours et des plaques à vent sont présentes dans les ubacs.]]></CommentaireRisqueJ2>
     <AVIS/>
     <VIGILANCE/>
     <ImageRisque>montagne_risques_4.png</ImageRisque>
     <ImagePente>rose_pentes_4.png</ImagePente>
   </CARTOUCHERISQUE>
   <STABILITE>
-    <SitAvalTyp SAT1="5" SAT2="2"/>
-    <TITRE><![CDATA[La douceur alourdit le manteau neigeux dans les pentes au soleil. ]]></TITRE>
-    <TEXTESANSTITRE><![CDATA[Départs spontanés :
-* Avalanche de glissement (= plaque de fond) : rare départ en tous versants. Possible à toute heure du jour et de la nuit, dans les pentes raides et lisses (dalles rocheuses, pentes herbeuses). Taille 1 à 2 (petite à moyenne). 
-* Départs en neige humide :  principalement à proximité des rochers et dans les pentes raides. Peu nombreux. Taille 1 (petite).
-
-Déclenchements provoqués :
-* Plaques à vent : possible à proximité des plus hauts sommets Elles se sont formées les jours précédents sous le vent de NW puis NE, parfois loin des crêtes. Taille 1 à 2 (petite à moyenne). 
-Observables : irrégularités d'épaisseur du manteau neigeux (zones d'accumulations), fissures sous les skis …
-* En versants ensoleillés : de la neige humide peut couler sous les skis. Plus nombreux au fil de l'ensoleillement. Taille 1 (petite). ]]></TEXTESANSTITRE>
-    <TEXTE><![CDATA[La douceur alourdit le manteau neigeux dans les pentes au soleil. 
+    <SitAvalTyp SAT1="2" SAT2="4"/>
+    <TITRE><![CDATA[Manteau neigeux humide (froid dans les ubacs d'altitude).]]></TITRE>
+    <TEXTESANSTITRE><![CDATA[Déclenchements provoqués :
+* Des plaques à vent se forment sous le vent de SW. Ces instabilités ventées se retrouvent principalement dans les ubacs d'altitude. On les retrouve loin des crêtes. Taille 1 à 2 (petite à moyenne). Observables : Zones d'accumulations, fissures sous les skis, etc...
+* Dans les adrets, un skieur peut déclencher une petite avalanche sous ses skis. Le risque suit l'ensoleillement.
 
 Départs spontanés :
-* Avalanche de glissement (= plaque de fond) : rare départ en tous versants. Possible à toute heure du jour et de la nuit, dans les pentes raides et lisses (dalles rocheuses, pentes herbeuses). Taille 1 à 2 (petite à moyenne). 
-* Départs en neige humide :  principalement à proximité des rochers et dans les pentes raides. Peu nombreux. Taille 1 (petite).
+* Dans les adrets, des avalanches de neige humide sont attendues. Ces avalanches sont surprenantes au vu de la saison, mais l'humidification du manteau neigeux se fait même en altitude. Ces départs sont attendus près des rochers, mais également au milieu des pentes. Taille 1 et 2 (petite et moyenne).
+* Des fissures de reptations peuvent encore s'ouvrir, et ainsi des avalanches de glissement (= plaques de fond) sont possibles en toutes orientations, et à toute heure du jour et de la nuit. Taille 2 principalement.]]></TEXTESANSTITRE>
+    <TEXTE><![CDATA[Manteau neigeux humide (froid dans les ubacs d'altitude).
 
 Déclenchements provoqués :
-* Plaques à vent : possible à proximité des plus hauts sommets Elles se sont formées les jours précédents sous le vent de NW puis NE, parfois loin des crêtes. Taille 1 à 2 (petite à moyenne). 
-Observables : irrégularités d'épaisseur du manteau neigeux (zones d'accumulations), fissures sous les skis …
-* En versants ensoleillés : de la neige humide peut couler sous les skis. Plus nombreux au fil de l'ensoleillement. Taille 1 (petite). ]]></TEXTE>
+* Des plaques à vent se forment sous le vent de SW. Ces instabilités ventées se retrouvent principalement dans les ubacs d'altitude. On les retrouve loin des crêtes. Taille 1 à 2 (petite à moyenne). Observables : Zones d'accumulations, fissures sous les skis, etc...
+* Dans les adrets, un skieur peut déclencher une petite avalanche sous ses skis. Le risque suit l'ensoleillement.
+
+Départs spontanés :
+* Dans les adrets, des avalanches de neige humide sont attendues. Ces avalanches sont surprenantes au vu de la saison, mais l'humidification du manteau neigeux se fait même en altitude. Ces départs sont attendus près des rochers, mais également au milieu des pentes. Taille 1 et 2 (petite et moyenne).
+* Des fissures de reptations peuvent encore s'ouvrir, et ainsi des avalanches de glissement (= plaques de fond) sont possibles en toutes orientations, et à toute heure du jour et de la nuit. Taille 2 principalement.]]></TEXTE>
   </STABILITE>
   <QUALITE>
-    <TEXTE><![CDATA[Enneigement : 
-Pour la saison, l’enneigement est déficitaire vers 1500 m. Les hauteurs de neige augmentent ensuite rapidement. L'enneigement est bon proche des sommets.  
-On peut chausser les skis au-dessus de 1400/1500 m. Il reste encore quelques cailloux qui ne sont pas ou à peine recouvert de neige. Quantité de neige beaucoup plus faible en forêt. 
+    <TEXTE><![CDATA[Enneigement :
+Pour la saison, l'enneigement est déficitaire sous 1500m, et normal au-delà. On peut chausser les skis à partir de 1300/1400m selon le secteur. À partir de 1800m, on retrouve les sous-couches.
 
-Qualité de la neige mardi :
-* En adret et sous 1700 m en ubac : le matin, la neige est regelée en surface (croûte non portante). Puis, la neige se réchauffe et s'humidifie dans les faces au soleil.
-* Au-dessus de 1700 m en ubac : 20/25 cm de neige récente froide, assez variable. Elle reste encore légère dans les combes abritées du vent mais elle est cartonnée vers les crêtes et dans les pentes ventées.]]></TEXTE>
+Qualité de la neige :
+* En dessous de 1800m en ubacs (et dans tous les adrets), la neige est humide et regelé en toutes orientations. Cette neige s'humidifie très rapidement au soleil.
+* Dans les ubacs au-delà de 1800m, la neige est restée froide, malgré un peu de travail par le vent près des crêtes et dans les zones d'accumulations.]]></TEXTE>
   </QUALITE>
-  <ENNEIGEMENT DATE="2026-12-14T00:00:00" LimiteSud="1300" LimiteNord="1300">
+  <ENNEIGEMENT DATE="2026-12-15T00:00:00" LimiteSud="1400" LimiteNord="1300">
     <NIVEAU ALTI="1000" N="0" S="0"/>
     <NIVEAU ALTI="1500" N="35" S="20"/>
     <NIVEAU ALTI="2000" N="70" S="60"/>
     <ImageEnneigement>montagne_enneigement_4.png</ImageEnneigement>
   </ENNEIGEMENT>
   <NEIGEFRAICHE ALTITUDESS="1800">
-    <NEIGE24H DATE="2026-12-11T00:00:00" SS24Min="15" SS24Max="25" RR24="0"/>
     <NEIGE24H DATE="2026-12-12T00:00:00" SS24Min="1" SS24Max="3" RR24="0"/>
     <NEIGE24H DATE="2026-12-13T00:00:00" SS24Min="0" SS24Max="0" RR24="0"/>
     <NEIGE24H DATE="2026-12-14T00:00:00" SS24Min="5" SS24Max="10" RR24="0"/>
     <NEIGE24H DATE="2026-12-15T00:00:00" SS24Min="0" SS24Max="0" RR24="0"/>
     <NEIGE24H DATE="2026-12-16T00:00:00" SS24Min="0" SS24Max="0" RR24="0"/>
+    <NEIGE24H DATE="2026-12-17T00:00:00" SS24Min="0" SS24Max="0" RR24="0"/>
     <ImageNeigeFraiche>graphe_neige_fraiche_4.png</ImageNeigeFraiche>
   </NEIGEFRAICHE>
   <METEO ALTITUDEVENT1="1500" ALTITUDEVENT2="2000">
-    <COMMENTAIRE>Anticyclonique, belle journée ensoleillée. Grande douceur pour la saison : 7°C à 2000 m, 1°C à 3000 m. </COMMENTAIRE>
-    <ECHEANCE DATE="2026-12-15T06:00:00" FF1="25" DD1="NE" FF2="30" DD2="NE" ISO0="3500" PLUIENEIGE="-1" TEMPSSENSIBLE="1" MERNUAGES="-1"/>
-    <ECHEANCE DATE="2026-12-15T12:00:00" FF1="10" DD1="NE" FF2="15" DD2="NE" ISO0="3700" PLUIENEIGE="-1" TEMPSSENSIBLE="0" MERNUAGES="-1"/>
-    <ECHEANCE DATE="2026-12-15T18:00:00" FF1="10" DD1="SO" FF2="15" DD2="SO" ISO0="3600" PLUIENEIGE="-1" TEMPSSENSIBLE="0" MERNUAGES="-1"/>
-    <ECHEANCE DATE="2026-12-16T00:00:00" FF1="20" DD1="SO" FF2="25" DD2="SO" ISO0="3500" PLUIENEIGE="-1" TEMPSSENSIBLE="0" MERNUAGES="-1"/>
+    <COMMENTAIRE>Grand soleil en montagne, avec une ambiance douce, voire même chaude dans les adrets.</COMMENTAIRE>
+    <ECHEANCE DATE="2026-12-16T06:00:00" FF1="20" DD1="S" FF2="30" DD2="SO" ISO0="3200" PLUIENEIGE="-1" TEMPSSENSIBLE="1" MERNUAGES="-1"/>
+    <ECHEANCE DATE="2026-12-16T12:00:00" FF1="30" DD1="S" FF2="35" DD2="SO" ISO0="3100" PLUIENEIGE="-1" TEMPSSENSIBLE="0" MERNUAGES="-1"/>
+    <ECHEANCE DATE="2026-12-16T18:00:00" FF1="25" DD1="S" FF2="45" DD2="SO" ISO0="3100" PLUIENEIGE="-1" TEMPSSENSIBLE="6" MERNUAGES="-1"/>
+    <ECHEANCE DATE="2026-12-17T00:00:00" FF1="25" DD1="S" FF2="45" DD2="SO" ISO0="2900" PLUIENEIGE="-1" TEMPSSENSIBLE="6" MERNUAGES="-1"/>
     <ImageMeteo>apercu_meteo_4.png</ImageMeteo>
   </METEO>
   <BSH>
     <METEO>
-      <ECHEANCE DATE="2026-12-08T06:00:00" FF1="10" DD1="N" FF2="15" DD2="N" ISO0="2700" PLUIENEIGE="-1" TEMPSSENSIBLE="0"/>
-      <ECHEANCE DATE="2026-12-08T12:00:00" FF1="15" DD1="N" FF2="20" DD2="N" ISO0="2700" PLUIENEIGE="-1" TEMPSSENSIBLE="6"/>
-      <ECHEANCE DATE="2026-12-08T18:00:00" FF1="20" DD1="N" FF2="25" DD2="N" ISO0="2600" PLUIENEIGE="-1" TEMPSSENSIBLE="6"/>
-      <ECHEANCE DATE="2026-12-09T00:00:00" FF1="15" DD1="N" FF2="20" DD2="N" ISO0="2300" PLUIENEIGE="-1" TEMPSSENSIBLE="1"/>
       <ECHEANCE DATE="2026-12-09T06:00:00" FF1="10" DD1="N" FF2="15" DD2="N" ISO0="2000" PLUIENEIGE="-1" TEMPSSENSIBLE="1"/>
       <ECHEANCE DATE="2026-12-09T12:00:00" FF1="5" DD1="Vrb" FF2="15" DD2="N" ISO0="1500" PLUIENEIGE="-1" TEMPSSENSIBLE="3"/>
       <ECHEANCE DATE="2026-12-09T18:00:00" FF1="20" DD1="NO" FF2="35" DD2="NO" ISO0="1500" PLUIENEIGE="1100" TEMPSSENSIBLE="61"/>
@@ -101,13 +93,12 @@ Qualité de la neige mardi :
       <ECHEANCE DATE="2026-12-14T12:00:00" FF1="25" DD1="N" FF2="30" DD2="N" ISO0="1700" PLUIENEIGE="-1" TEMPSSENSIBLE="1"/>
       <ECHEANCE DATE="2026-12-14T18:00:00" FF1="20" DD1="N" FF2="25" DD2="N" ISO0="2000" PLUIENEIGE="-1" TEMPSSENSIBLE="2"/>
       <ECHEANCE DATE="2026-12-15T00:00:00" FF1="35" DD1="NE" FF2="40" DD2="NE" ISO0="3000" PLUIENEIGE="-1" TEMPSSENSIBLE="2"/>
+      <ECHEANCE DATE="2026-12-15T06:00:00" FF1="15" DD1="N" FF2="20" DD2="NE" ISO0="3600" PLUIENEIGE="-1" TEMPSSENSIBLE="1"/>
+      <ECHEANCE DATE="2026-12-15T12:00:00" FF1="5" DD1="SE" FF2="10" DD2="E" ISO0="3700" PLUIENEIGE="-1" TEMPSSENSIBLE="0"/>
+      <ECHEANCE DATE="2026-12-15T18:00:00" FF1="10" DD1="S" FF2="15" DD2="SO" ISO0="3500" PLUIENEIGE="-1" TEMPSSENSIBLE="0"/>
+      <ECHEANCE DATE="2026-12-16T00:00:00" FF1="15" DD1="S" FF2="30" DD2="SO" ISO0="3400" PLUIENEIGE="-1" TEMPSSENSIBLE="0"/>
     </METEO>
     <ENNEIGEMENTS>
-      <ENNEIGEMENT DATE="2026-12-08T00:00:00" LimiteSud="1500" LimiteNord="1400">
-        <NIVEAU ALTI="1000" N="0" S="0"/>
-        <NIVEAU ALTI="1500" N="25" S="5"/>
-        <NIVEAU ALTI="2000" N="50" S="40"/>
-      </ENNEIGEMENT>
       <ENNEIGEMENT DATE="2026-12-09T00:00:00" LimiteSud="1500" LimiteNord="1400">
         <NIVEAU ALTI="1000" N="0" S="0"/>
         <NIVEAU ALTI="1500" N="20" S="5"/>
@@ -138,23 +129,28 @@ Qualité de la neige mardi :
         <NIVEAU ALTI="1500" N="35" S="20"/>
         <NIVEAU ALTI="2000" N="70" S="60"/>
       </ENNEIGEMENT>
+      <ENNEIGEMENT DATE="2026-12-15T00:00:00" LimiteSud="1400" LimiteNord="1300">
+        <NIVEAU ALTI="1000" N="0" S="0"/>
+        <NIVEAU ALTI="1500" N="35" S="20"/>
+        <NIVEAU ALTI="2000" N="70" S="60"/>
+      </ENNEIGEMENT>
     </ENNEIGEMENTS>
     <NEIGEFRAICHE ALTITUDESS="1800">
-      <NEIGE24H DATE="2026-12-09T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-10T00:00:00" SS24Min="3" SS24Max="7"/>
       <NEIGE24H DATE="2026-12-11T00:00:00" SS24Min="15" SS24Max="25"/>
       <NEIGE24H DATE="2026-12-12T00:00:00" SS24Min="1" SS24Max="3"/>
       <NEIGE24H DATE="2026-12-13T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-14T00:00:00" SS24Min="5" SS24Max="10"/>
+      <NEIGE24H DATE="2026-12-15T00:00:00" SS24Min="0" SS24Max="0"/>
     </NEIGEFRAICHE>
     <RISQUES>
-      <RISQUE DATE="2026-12-08T00:00:00" RISQUEMAXI="1"/>
       <RISQUE DATE="2026-12-09T00:00:00" RISQUEMAXI="2"/>
       <RISQUE DATE="2026-12-10T00:00:00" RISQUEMAXI="2"/>
       <RISQUE DATE="2026-12-11T00:00:00" RISQUEMAXI="3"/>
       <RISQUE DATE="2026-12-12T00:00:00" RISQUEMAXI="3"/>
       <RISQUE DATE="2026-12-13T00:00:00" RISQUEMAXI="2"/>
       <RISQUE DATE="2026-12-14T00:00:00" RISQUEMAXI="2"/>
+      <RISQUE DATE="2026-12-15T00:00:00" RISQUEMAXI="2"/>
     </RISQUES>
     <Image7derniersjours>sept_derniers_jours_4.png</Image7derniersjours>
     <Image7derniersjours_portrait>sept_derniers_jours_portrait_4.png</Image7derniersjours_portrait>
