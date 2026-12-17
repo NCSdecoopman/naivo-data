@@ -3,35 +3,35 @@
   "massif": "Ubaye",
   "bulletin": {
     "id": 21,
-    "issued_at": "2026-12-16T16:00:00",
-    "valid_until": "2026-12-17T18:00:00",
+    "issued_at": "2026-12-17T16:00:00",
+    "valid_until": "2026-12-18T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Au-dessus de 2200m indice de risque limité, plus bas indice faible.",
-      "spontaneous": "rares petits départs en neige venté.",
-      "triggered": "petites plaques à vent en altitude.",
+      "max_level": 3,
+      "comment": "Au-dessus de 2000m indice de risque marqué, plus bas indice limité.",
+      "spontaneous": "en plaques, suite aux chutes de neige ventées.",
+      "triggered": "plaques très faciles à déclencher dans les ubacs, souvent de taille moyenne (taille 2) en bordure des Alpes-Maritimes, mais moins volumineuses (taille 1, voire 2) sur la plus grande partie du massif.",
       "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2200,
+        "threshold_m": 2000,
         "split_axis": "horizontal",
-        "split_label": "2200m",
+        "split_label": "2000m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2200",
-            "risk": 1,
+            "loc": "<2000",
+            "risk": 2,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2200",
-            "risk": 2,
+            "loc": ">2000",
+            "risk": 3,
             "evolution_to": null,
             "position": "top"
           }
@@ -41,27 +41,27 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2200m"
+          "label": "2000m"
         },
         "zones": {
           "bottom": {
-            "text": "1",
-            "risk": 1,
+            "text": "2",
+            "risk": 2,
             "evolution_to": null
           },
           "top": {
-            "text": "2",
-            "risk": 2,
+            "text": "3",
+            "risk": 3,
             "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "label": "Indice de risque marqué",
-        "comment": "Risque devenant marqué avec le retour des chutes de neige dans la nuit de jeudi à vendredi et vendredi matin, donnant 5/10 cm, localement plus vers la Bonnette.",
-        "trend": "up"
+        "comment": "Maintien d'un risque marqué une grande partie de la journée, avec des plaques encore très faciles à déclencher dans les ubacs. \nRisque en hausse à partir de samedi fin d'après-midi et surtout nuit suivante, avec de fortes chutes de neige ventées attendues.",
+        "trend": "steady"
       }
     },
     "dangerous_aspects": {
@@ -83,22 +83,17 @@
       }
     },
     "sat": {
-      "primary": 2,
-      "secondary": null,
+      "primary": 1,
+      "secondary": 2,
       "labels": {
+        "1": "Neige fraîche",
         "2": "Neige ventée"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-13",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-14",
           "min_cm": 0,
@@ -125,90 +120,45 @@
         },
         {
           "date": "2026-12-18",
-          "min_cm": 5,
+          "min_cm": 7,
+          "max_cm": 10,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "min_cm": 7,
           "max_cm": 10,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 5,
-        "last_48h_max_cm": 10
+        "last_48h_min_cm": 14,
+        "last_48h_max_cm": 20
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "RARES INSTABILITÉS SUPERFICIELLES DANS LA NEIGE VENTÉE",
-      "text": "RARES INSTABILITÉS SUPERFICIELLES DANS LA NEIGE VENTÉE\n\nDéclenchements provoqués : petites plaques à vent en place et en formation avec le renforcement du vent de sud-ouest, principalement localisées dans les ubacs (versants ouest, nord et est) à proximité des crêtes. Localement déclenchables au passage d'un skieur, ces instabilités sont généralement en neige durcie par le vent faciles à identifier, et génèrent des avalanches de petite taille (taille 1), rarement moyenne (taille 2) à haute altitude.\n Là où il n'y a pas eu de transport, le manteau neigeux est bien stabilisé. \n\nDéparts spontanés : rares petits départs en lien avec le transport de neige par le vent de sud-ouest vers les crêtes. Avalanches restant de petites taille.",
+      "title": "INSTABILITÉ MARQUÉE DANS LA NEIGE FRAICHE OU VENTÉE",
+      "text": "INSTABILITÉ MARQUÉE DANS LA NEIGE FRAICHE OU VENTÉE\n\nDéclenchements provoqués : - En bordure des Alpes-Maritimes (secteur Bayasse, Bonette, Lauzanier), dans les ubacs dès 2000 m, de nombreuses plaques se forment à partir de la nuit de jeudi à vendredi, suite aux chutes de neige ventées. Ces plaques souvent d'aspect poudreux sont très faciles à déclencher, car la neige fraîche se dépose sur une couche de neige ancienne sans cohésion proche de la surface. Danger présent aussi en forêts peu denses. Avalanches atteignant fréquemment la taille moyenne (taille 2), avec des cassures ponctuellement assez larges dans les grandes pentes d'altitude à la topographie homogène. Déclenchements à distance possibles.\n- Sur le reste du massif, dans les ubacs dès 2000 m, des plaques faciles à déclencher se forment également, dans les accumulations de neige par le vent, mais elles sont en général de petite taille (taille 1), plus rarement de taille moyenne (taille 2). Les chutes de neige sont en effet nettement moins importantes.\n- Dans les adrets ou à basse altitude, quelques plaques se forment aussi de façon plus localisée. Instabilités plus petites et moins faciles à déclencher. La neige fraîche se dépose sur des surfaces plus favorables (vieux manteau croûté), ou bien à même le sol. \n\nDéparts spontanés : dans les ubacs, quelques départs de plaques sous les crêtes, suite au transport de neige par le vent de sud. Avalanches petites sur la plus grande partie du massif (taille 1), parfois moyennes près des Alpes-Maritimes (taille 2).",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : proche des normales, même s'il n'a plus neigé depuis le 26 novembre.\nDonnées observées : 53 cm à la nivôse de Restefond à 2550 m, 27 cm au-dessus de Maljasset vers 2000 m et 20 cm au dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : on peut chausser les skis avec précaution à partir de 1600/1700 m en ubacs et 2100/2300 m en adrets. Les cailloux restent généralement peu enfouis, à l'exception des Ubacs d'altitude.\n\nÉtat de la neige de surface : manteau neigeux hétérogène souvent en neige plus ou moins durcie par le vent, notamment près des crêtes. Neige plus légère et encore d'aspect poudreux en secteurs peu ensoleillés abrités du vent. En versant ensoleillé, neige dure ou croutée, s'humidifiant très légèrement en journée.",
+      "text": "Qualification de l'enneigement : plutôt déficitaire, en particulier dans les adrets ainsi qu'à basse altitude.\nDonnées observées : 55 cm à la Nivôse de Restefond à 2550 m, 25 cm au-dessus de Maljasset vers 2000 m et 20 cm au dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : les petites chutes de neige attendues dans la nuit de jeudi à vendredi ne vont pas modifier sensiblement les limites d'enneigement skiables, sauf peut être en bordure des Alpes-Maritimes. Vendredi matin, on peut chausser les skis vers 1600/1700 m en ubacs sur chemins forestiers, mais il faut monter au-delà de 2200/2300 m en adrets peu pentus. \nLes hauteurs de neige actuelles ne permettent pas de skier de façon détendue quant au risque de toucher des cailloux.\n\nÉtat de la neige de surface : vendredi matin dès 1400 m, une petite couche de neige fraîche est présente en surface du manteau neigeux ou bien à même le sol sous 1600 m en ubacs, sous 2000/2200 m en adrets. Elle est souvent travaillée par le vent près des crêtes, et repose sur un vieux manteau neigeux fréquemment durci par le vent ou croûté, ou bien en neige ancienne encore assez légère dans les ubacs abrités.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Ciel de plus en plus nuageux, s'accompagant de quelques flocons l'après-midi.",
+      "comment": "Passage neigeux en seconde partie de nuit de jeudi à vendredi (5 à 10 cm). Faibles chutes de neige en journée de vendredi (2 à 20 cm) , puis un nouveau passage un peu plus actif en fin de journée/soirée (5 à 15 cm).",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-17T06:00:00",
-          "sky": 6,
-          "iso0_m": 3100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
-              "kmh": 15
-            },
-            {
-              "dir": "O",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-17T12:00:00",
-          "sky": 4,
-          "iso0_m": 2400,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
-              "kmh": 20
-            },
-            {
-              "dir": "S",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-17T18:00:00",
-          "sky": 4,
-          "iso0_m": 2400,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 30
-            },
-            {
-              "dir": "SE",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-18T00:00:00",
+          "time": "2026-12-18T06:00:00",
           "sky": 61,
-          "iso0_m": 2100,
-          "rain_snow_m": 1600,
+          "iso0_m": 1800,
+          "rain_snow_m": 1400,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -217,14 +167,65 @@
             },
             {
               "dir": "SE",
-              "kmh": 45
+              "kmh": 50
+            }
+          ]
+        },
+        {
+          "time": "2026-12-18T12:00:00",
+          "sky": 61,
+          "iso0_m": 1800,
+          "rain_snow_m": 1400,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SE",
+              "kmh": 30
+            },
+            {
+              "dir": "S",
+              "kmh": 40
+            }
+          ]
+        },
+        {
+          "time": "2026-12-18T18:00:00",
+          "sky": 81,
+          "iso0_m": 1800,
+          "rain_snow_m": 1500,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SE",
+              "kmh": 30
+            },
+            {
+              "dir": "S",
+              "kmh": 40
+            }
+          ]
+        },
+        {
+          "time": "2026-12-19T00:00:00",
+          "sky": 61,
+          "iso0_m": 1700,
+          "rain_snow_m": 1300,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 20
+            },
+            {
+              "dir": "O",
+              "kmh": 35
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "limits_m": {
         "north": 1600,
         "south": 2100
@@ -243,7 +244,7 @@
         {
           "alt_m": 2500,
           "N": 60,
-          "S": 35
+          "S": 30
         }
       ],
       "icon_key": "snowpack",

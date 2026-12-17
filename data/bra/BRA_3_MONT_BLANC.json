@@ -3,34 +3,34 @@
   "massif": "Mont-Blanc",
   "bulletin": {
     "id": 3,
-    "issued_at": "2026-12-16T16:00:00",
-    "valid_until": "2026-12-17T18:00:00",
+    "issued_at": "2026-12-17T16:00:00",
+    "valid_until": "2026-12-18T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Au-dessus de 3000m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "Avalanche de glissement en toute orientation",
-      "triggered": "Formation de petites plaques à vent",
+      "comment": "Au-dessus de 2800m indice de risque marqué, plus bas indice limité.",
+      "spontaneous": "Peu probable à basse altitude",
+      "triggered": "Formation de plaques à vent sous le vent de sud-ouest",
       "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 3000,
+        "threshold_m": 2800,
         "split_axis": "horizontal",
-        "split_label": "3000m",
+        "split_label": "2800m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<3000",
+            "loc": "<2800",
             "risk": 2,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">3000",
+            "loc": ">2800",
             "risk": 3,
             "evolution_to": null,
             "position": "top"
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "3000m"
+          "label": "2800m"
         },
         "zones": {
           "bottom": {
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "label": "Indice de risque marqué",
-        "comment": "Le vent se poursuit et continue de former de nouvelles plaques en altitude.",
+        "comment": "Le vent se poursuit, les instabilités sont encore présentes.",
         "trend": "steady"
       }
     },
@@ -69,9 +69,9 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": true,
-        "S": true,
-        "SW": true,
+        "SE": false,
+        "S": false,
+        "SW": false,
         "W": true,
         "NW": true
       },
@@ -94,12 +94,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-13",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-14",
           "min_cm": 3,
@@ -129,95 +123,101 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "min_cm": 0,
+          "max_cm": 2,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
         "last_48h_min_cm": 0,
-        "last_48h_max_cm": 0
+        "last_48h_max_cm": 2
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Manteau neigeux humide en adret en altitude.",
-      "text": "Manteau neigeux humide en adret en altitude.\n\nDéclenchements provoqués :\n* Des plaques à vent se forment sous le vent de sud-ouest. Ces instabilités ventées se retrouvent principalement au-dessus de 2000m dans les ubacs. Plus on monte en altitude, plus ces instabilités sont nombreuses, et au-delà de 2700m, on peut les retrouver en toutes orientations, et parfois loin des crêtes. Taille 1 à 2 (petite à moyenne). Observables : Zones d'accumulations, fissures sous les skis, etc...\n* ATTENTION : Dans les ubacs d'altitude (au-delà de 2500m), une couche fragile persistante est enfouie. Cette dernière est difficilement sollicitable par un skieur, mais pourrait, dans le cas d'une avalanche en cascade, engendré une grande avalanche (taille 3).\n* Dans les adrets sous 2700m, un skieur peut déclencher une petite avalanche sous ses skis. Le risque suit l'ensoleillement, même le vent limite le réchauffement. \n\nDéparts spontanés :\n* Des avalanches de glissement sont encore possibles en toute orientation (sur les pentes lisses et herbeuses) et elles sont plus épaisses en nord. Ces plaques peuvent partir à toute heure du jour et de la nuit. Taille moyenne (taille 2) et rare grande (taille 3).",
+      "title": "Fort Foehn dans les massifs avec des températures en baisses, formation de nouvelles instabilités en altitude",
+      "text": "Fort Foehn dans les massifs avec des températures en baisses, formation de nouvelles instabilités en altitude\n\nDéclenchements provoqués :\n* Des plaques à vent se forment sous le vent de sud-ouest (large secteur sud, le vent varie de sud-ouest à sud-est dans la nuit). Plus on monte en altitude, plus ces instabilités sont nombreuses, et au-delà de 2800m, on peut les retrouver en toutes orientations, et parfois loin des crêtes. Taille 1 à 2 (petite à moyenne). Observables : Zones d'accumulations, fissures sous les skis, etc...\n* ATTENTION : Dans les ubacs d'altitude (au-delà de 2500m), une couche fragile persistante est enfouie. Cette dernière est difficilement sollicitable par un skieur, mais pourrait, dans le cas d'une avalanche en cascade, engendré une grande avalanche (taille 3).\n\nDéparts spontanés :\n* Rares départs de petites plaques à vent, très peu probable. Taille 1.\n* Des avalanches de glissement sont encore possibles en toute orientation (sur les pentes lisses/herbeuses), le risque est néanmoins en baisse avec la chute des températures. Ces plaques peuvent partir à toute heure du jour et de la nuit. Taille petite, rarement moyenne dans les versants nord où le manteau est plus épais. Taille 1 à 2.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement :\nL'enneigement est normal pour la saison, voire excédentaire au-delà de 2100m. On peut chausser les skis à partir de 1300/1400m selon le secteur. À partir de 1800m, on retrouve les sous-couches. Attention, en haute-montagne, les glaciers ne sont pas encore entièrement bouchés.\n\nQualité de la neige ce jeudi  :\n* En dessous de 1800 m, la neige est humide et regelé en toutes orientations. Cette neige s'humidifie très rapidement au soleil.\n* En adrets sous 2700 m, la neige s'humidifie malgré la saison bien hivernale.\n* Dans les ubacs au-delà de 1800 m, la neige est restée froide, malgré un peu de travail par le vent près des crêtes et dans les zones d'accumulations.\n* En haute-montagne, la neige est cartonnée par le vent.",
+      "text": "Enneigement :\nL'enneigement est normal pour la saison, voire excédentaire au-delà de 2100m. On peut chausser les skis à partir de 1300/1400m selon le secteur. À partir de 1800m, on retrouve les sous-couches. Attention, en haute-montagne, les glaciers ne sont pas encore entièrement bouchés.\n\nQualité de la neige ce vendredi :\n- Neige croutée non portante en Ouest et Est jusqu'à haute altitude. Il n'y qu'en Sud que la croute de regel peut être portante. Ces versants ramollissent peu voire pas du tout à cause du vent.\n- En secteur Nord, le peu de neige \"poudreuse\" qu'il reste se trouve généralement en sortie de forêt (plus bas elle est croutée). Plus haut, le vent a fait son effet. Alternance de neige cartonnée, de neige dure et de zones en poudreuse dense \nLes crêtes sont souvent pelées et une ancienne neige dure/glacée ressort alors régulièrement.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Journée lumineuse avec un voile en altitude. Nuage plus épais en soirée et nuit suivante. 4°C à 2000 m",
+      "comment": "Ciel très nuageux, le vent de sud-ouest est sensible. Les températures sont en baisse.",
       "wind_altitudes_m": [
         2000,
         4000
       ],
       "periods": [
         {
-          "time": "2026-12-17T06:00:00",
-          "sky": 6,
-          "iso0_m": 3000,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
-              "kmh": 15
-            },
-            {
-              "dir": "S",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-17T12:00:00",
-          "sky": 6,
-          "iso0_m": 2800,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 15
-            },
-            {
-              "dir": "SE",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-17T18:00:00",
-          "sky": 6,
-          "iso0_m": 2500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 25
-            },
-            {
-              "dir": "SE",
-              "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2026-12-18T00:00:00",
+          "time": "2026-12-18T06:00:00",
           "sky": 4,
-          "iso0_m": 2500,
+          "iso0_m": 2400,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "E",
+              "dir": "S",
+              "kmh": 50
+            },
+            {
+              "dir": "S",
+              "kmh": 100
+            }
+          ]
+        },
+        {
+          "time": "2026-12-18T12:00:00",
+          "sky": 4,
+          "iso0_m": 2200,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
+              "kmh": 50
+            },
+            {
+              "dir": "S",
+              "kmh": 100
+            }
+          ]
+        },
+        {
+          "time": "2026-12-18T18:00:00",
+          "sky": 4,
+          "iso0_m": 2000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
               "kmh": 35
             },
             {
-              "dir": "SE",
+              "dir": "SO",
+              "kmh": 70
+            }
+          ]
+        },
+        {
+          "time": "2026-12-19T00:00:00",
+          "sky": 61,
+          "iso0_m": 1800,
+          "rain_snow_m": 1400,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 35
+            },
+            {
+              "dir": "O",
               "kmh": 60
             }
           ]
@@ -225,7 +225,7 @@
       ]
     },
     "snowpack": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "limits_m": {
         "north": 1200,
         "south": 1200
