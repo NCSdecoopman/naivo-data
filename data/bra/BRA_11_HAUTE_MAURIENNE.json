@@ -3,53 +3,65 @@
   "massif": "Haute-Maurienne",
   "bulletin": {
     "id": 11,
-    "issued_at": "2026-12-17T17:00:00",
-    "valid_until": "2026-12-18T18:00:00",
+    "issued_at": "2026-12-18T16:00:00",
+    "valid_until": "2026-12-19T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Indice de risque limité.",
-      "spontaneous": "rares avalanches de glissement.",
-      "triggered": "quelques plaques réactives dans la neige ventée.",
+      "max_level": 3,
+      "comment": "Au-dessus de 2000m indice de risque limité évoluant en marqué, plus bas indice limité.",
+      "spontaneous": "petits départs linéaires sous le vent / rares avalanches de glissement.",
+      "triggered": "quelques plaques à vent réactives en formation, surtout en fin de journée.",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "none",
-        "threshold_m": null,
-        "split_axis": null,
-        "split_label": null,
+        "type": "altitude",
+        "threshold_m": 2000,
+        "split_axis": "horizontal",
+        "split_label": "2000m",
         "zones": [
           {
             "id": "zone1",
-            "loc": null,
+            "loc": "<2000",
             "risk": 2,
             "evolution_to": null,
-            "position": null
+            "position": "bottom"
+          },
+          {
+            "id": "zone2",
+            "loc": ">2000",
+            "risk": 2,
+            "evolution_to": 3,
+            "position": "top"
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": null,
-          "label": null
+          "axis": "horizontal",
+          "label": "2000m"
         },
         "zones": {
-          "center": {
+          "bottom": {
             "text": "2",
             "risk": 2,
             "evolution_to": null
+          },
+          "top": {
+            "text": "2→3",
+            "risk": 2,
+            "evolution_to": 3
           }
         }
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "label": "Indice de risque marqué",
-        "comment": "Les chutes de neige reprennent un peu plus activement à partir de samedi après-midi. Les cumuls restent modestes, mais, associés à un vent de Sud qui reprend du service, de nombreuses petites plaques se forment : le risque d'avalanche devient marqué.",
-        "trend": "up"
+        "comment": "Temps un peu plus calme ce dimanche avec quelques éclaircies et un vent en baisse. Toutefois les instabilités sont récentes et le risque reste marqué (3) avec de nombreuses petites plaques en place.",
+        "trend": "steady"
       }
     },
     "dangerous_aspects": {
@@ -83,12 +95,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-14",
-          "min_cm": 0,
-          "max_cm": 1,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-15",
           "min_cm": 0,
           "max_cm": 0,
@@ -117,87 +123,59 @@
           "min_cm": 1,
           "max_cm": 3,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "min_cm": 8,
+          "max_cm": 15,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 2,
-        "last_48h_max_cm": 8
+        "last_48h_min_cm": 9,
+        "last_48h_max_cm": 18
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "LA LOMBARDE SOUFFLE SUR UNE NEIGE SOUVENT DÉJÀ DURCIE EN SURFACE. UN PEU DE NEIGE SUR LA FRONTIÈRE.",
-      "text": "LA LOMBARDE SOUFFLE SUR UNE NEIGE SOUVENT DÉJÀ DURCIE EN SURFACE. UN PEU DE NEIGE SUR LA FRONTIÈRE.\n\nDéclenchements provoqués : quelques nouvelles plaques se forment avec l'épisode de lombarde en cours accompagné de faibles chutes de neige. Elles sont faciles à déclencher car toujours en cours de formation. Les quantités de neige fraîche (et de manière générale les volumes de neige transportables) sont faibles, ce qui limite bien souvent les cassures à 20-30 cm avec avalanches de tailles petites à  moyennes. On pourra trouver ces plaques aussi bien près des crêtes qu'en bas de pente, derrière les ruptures de pentes, partout où le vent dépose la neige.\nObservables : transport de neige en cours, neige soudainement dure dans un secteur plutôt poudreux, neige dense/dure qui surmonte une couche bien plus molle (décelable au bâton).\n\nDéparts spontanés : rares avalanches de glissement (plaque de fond) dans les pentes herbeuse sous 2500 m. Taille 1 (petite) à 2 (moyenne), à toutes heures.",
+      "title": "DEVENANT DE PLUS EN PLUS VENTÉ PUIS NEIGEUX EN FIN DE JOURNÉE, NOUVELLES INSTABILITÉS EN FORMATION.",
+      "text": "DEVENANT DE PLUS EN PLUS VENTÉ PUIS NEIGEUX EN FIN DE JOURNÉE, NOUVELLES INSTABILITÉS EN FORMATION.\n\nDéclenchements provoqués : quelques plaques à vent, récemment formées et donc assez réactives, sont déjà en place à l'aube. D'autres vont se former en journée avec le nouveau renforcement du vent (secteur sud). On pourra trouver ces instabilités aussi bien près des crêtes (où le vent transporte le plus efficacement, formant plutôt des plaques dures), qu'en milieu et bas de pente (notamment en nord où le manteau était le plus défavorable avec localement des grains anguleux en surface, dans ce cas les plaques sont parfois friables). Le manteau étant ainsi très hétérogène avec des instabilités possibles dans toutes les orientations, les indices observables seront de bons alliés : transport de neige en cours, neige soudainement ferme dans un secteur plutôt poudreux, neige dense qui surmonte une couche bien plus molle (décelable au bâton). Cassures parfois épaisses lorsque le terrain favorise les accumulations, mais plaques peu larges : avalanches petites à (rarement) moyennes.\nLa chute de neige attendue samedi soir augmente considérablement le nombre d'instabilités avec la formation de nombreuses petites plaques réactives dans tous les versants au-dessus de 2000/2200 m.\n\nDéparts spontanés :\n- des petits départs linéaires (ruptures de plaques spontanées) pourront se produire dans les pentes qui chargent sous le vent. Très localement, au pied des falaises ou dans un couloir qui se charge en continu, une avalanche moyenne (taille 2) est possible.\n- rares avalanches de glissement (plaque de fond) dans les pentes herbeuse sous 2500 m. Taille 1 (petite) à 2 (moyenne), à toutes heures.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : globalement correct pour la saison à toutes altitudes.\n\nLimite skiable : dès 1500/1600m pour trouver un enneigement faible mais continu. 1800 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : médiocre, en légère amélioration vers la frontière.\nDans les secteurs frontaliers, l'ancien manteau est recouvert au matin par 5/10 cm de neige fraîche tombée dans la nuit, qui subit de plein fouet le vent et se répartit de manière très hétérogène, on ne retrouve généralement pas au sol les cumuls annoncés...\nEn s'éloignant de la frontière, il n'est souvent tombé qu'un saupoudrage qui ne permet pas de recouvrir l'ancienne neige, généralement durcie soit par le regel en versants ensoleillés (croute), sinon par le vent (donnant une neige cartonnée plus ou moins portante), le peu de \"poudreuse\" qu'il reste se trouvant généralement en versant nord en sortie de forêt ou dans les combes très bien abritées du vent.",
+      "text": "Enneigement : globalement correct pour la saison à toutes altitudes.\n\nLimite skiable : dès 1500/1600m pour trouver un enneigement faible mais continu. 1800 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : médiocre, peut-être correct vers la frontière.\nAu plus près de la frontière italienne, peut-être localement 5/10 cm de neige récente qui adoucissent le manteau. Ailleurs, la neige est généralement dure, soit à cause du regel dans les versants ensoleillés (croute, souvent non portante à part en plein sud), soit à cause du vent (donnant une neige cartonnée plus ou moins portante). Avec le fort épisode de lombarde subi hier, les zones encore \"poudreuses\" sont probablement très rares. Les crêtes sont régulièrement pelées avec une ancienne neige dure/glacée. La neige s'humidifie en tous versants sous 1800/2000 m avec le léger redoux humide à la mi-journée.\n==> Samedi soir, les 10/15 cm attendus vont nettement améliorer la qualité de la neige.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Le relief est généralement bouché avec encore quelques flocons près de la frontière italienne (où il peut tomber 5 cm supplémentaires en journée).",
+      "comment": "Plutôt calme le matin avec peu de vent et des éclaircies. Dans l'après-midi, les précipitations ainsi que le vent reprennent progressivement. Neige forte temporairement possible en fin de soirée.",
       "wind_altitudes_m": [
         2500,
         3500
       ],
       "periods": [
         {
-          "time": "2026-12-18T06:00:00",
-          "sky": 61,
+          "time": "2026-12-19T06:00:00",
+          "sky": 3,
           "iso0_m": 1800,
-          "rain_snow_m": 1400,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "E",
-              "kmh": 45
-            },
-            {
-              "dir": "S",
-              "kmh": 55
-            }
-          ]
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "sky": 81,
-          "iso0_m": 1800,
-          "rain_snow_m": 1500,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 50
-            },
-            {
-              "dir": "S",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-18T18:00:00",
-          "sky": 81,
-          "iso0_m": 1800,
-          "rain_snow_m": 1500,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 25
+              "dir": "SO",
+              "kmh": 10
             },
             {
               "dir": "SO",
-              "kmh": 40
+              "kmh": 20
             }
           ]
         },
         {
-          "time": "2026-12-19T00:00:00",
-          "sky": 61,
-          "iso0_m": 1800,
-          "rain_snow_m": 1400,
+          "time": "2026-12-19T12:00:00",
+          "sky": 3,
+          "iso0_m": 2200,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -205,15 +183,49 @@
               "kmh": 20
             },
             {
-              "dir": "SO",
+              "dir": "O",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "sky": 61,
+          "iso0_m": 2300,
+          "rain_snow_m": 1700,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SE",
+              "kmh": 30
+            },
+            {
+              "dir": "S",
               "kmh": 40
+            }
+          ]
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "sky": 63,
+          "iso0_m": 1900,
+          "rain_snow_m": 1400,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SE",
+              "kmh": 40
+            },
+            {
+              "dir": "SO",
+              "kmh": 50
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "limits_m": {
         "north": 1300,
         "south": 1600

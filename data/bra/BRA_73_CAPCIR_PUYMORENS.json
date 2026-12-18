@@ -3,8 +3,8 @@
   "massif": "Capcir Puymorens",
   "bulletin": {
     "id": 73,
-    "issued_at": "2026-12-17T16:00:00",
-    "valid_until": "2026-12-18T18:00:00",
+    "issued_at": "2026-12-18T15:00:00",
+    "valid_until": "2026-12-19T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -57,11 +57,11 @@
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2026-12-19",
-        "label": "Indice de risque limité",
-        "comment": "Pas d'évolution du risque prévue au vu du faible cumul neigeux attendu.",
-        "trend": "steady"
+        "max_level": 3,
+        "date": "2026-12-20",
+        "label": "Indice de risque marqué",
+        "comment": "Des chutes de neige plus marquées à partir de dimanche entraînent une majoration du risque avalancheux.",
+        "trend": "up"
       }
     },
     "dangerous_aspects": {
@@ -95,11 +95,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-14",
-          "min_cm": 0,
-          "max_cm": 0
-        },
-        {
           "date": "2026-12-15",
           "min_cm": 0,
           "max_cm": 0
@@ -118,26 +113,32 @@
         },
         {
           "date": "2026-12-18",
-          "min_cm": 2,
-          "max_cm": 5,
+          "min_cm": 1,
+          "max_cm": 3,
           "rain_mm": 0.0
         },
         {
           "date": "2026-12-19",
           "min_cm": 0,
-          "max_cm": 2,
+          "max_cm": 1,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "min_cm": 3,
+          "max_cm": 7,
+          "rain_mm": 3.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 2,
-        "last_48h_max_cm": 7
+        "last_48h_min_cm": 3,
+        "last_48h_max_cm": 8
       },
       "icon_key": "snowfall"
     },
     "stability": {
       "title": "Structures de plaques en versants ombragés en altitude.",
-      "text": "Structures de plaques en versants ombragés en altitude.\n\nDéclenchements provoqués :\nAu-dessus de 2300m, plus fréquemment sur le Capcir mieux enneigé que le secteur de Puymorens, dans les contrepentes des versants nord à l'ombre, des plaques à vent ont pu se former après les chutes de neige de la semaine dernière. Cette neige récente repose sur une couche de neige sans cohésion de grains anguleux (faces planes/gobelets) faisant office de couche fragile persistante. Ces structures de plaques peuvent être facilement déclenchées au passage d'un pratiquante. L'épaisseur encore généralement modeste du manteau neigeux fait qu'on s'attend à des coulées susceptibles de bousculer une pratiquante. Dans de rares configurations de terrain, un ensevelissement n'est pas exclu.\nPlus bas, dans les secteurs à l'ombre, des plaques se sont formées, mais sont déjà en cours de stabilisation. Les aspérités du terrain souvent encore visibles sont autant de points d'ancrage qui rendent des déclenchements d'avalanches de volume significatif assez improbables.\n\nObservables : neige changeante en surface, travaillée par le vent (qualité/quantité), woumfs (bruit sourd), fissures devant les skis. Seule une coupe rapide du manteau neigeux peut mettre à jour la présence de grains anguleux enfouis.\n\nDéparts spontanés :\nPas de départs envisagés. Dans les versants ensoleillés, le manteau neigeux est souvent inexistant ou ayant subi des cycles gel/dégel l'ayant bien stabilisé..",
+      "text": "Structures de plaques en versants ombragés en altitude.\n\nDéclenchements provoqués :\nAu-dessus de 2300m, plus fréquemment sur le Capcir mieux enneigé que le secteur de Puymorens, dans les versants à l'ombre, des plaques à vent ont pu se former après les récentes chutes de neige. Cette pellicule repose sur une couche de neige sans cohésion de grains anguleux (faces planes/gobelets) faisant office de couche fragile persistante. Ces structures de plaques peuvent être facilement déclenchées au passage d'un.e pratiquant.e. L'épaisseur encore généralement modeste du manteau neigeux fait qu'on s'attend à des coulées susceptibles de bousculer un.e pratiquant.e. Dans de rares configurations de terrain, un ensevelissement n'est pas exclu.\nPlus bas, dans les secteurs à l'ombre, de rares et minces plaques se sont formées, mais sont déjà en cours de stabilisation. Les aspérités du terrain souvent encore visibles sont autant de points d'ancrage qui rendent des déclenchements d'avalanches de volume significatif assez improbables.\n\nObservables : neige changeante en surface, travaillée par le vent (qualité/quantité), woumfs (bruit sourd), fissures devant les skis. Seule une coupe rapide du manteau neigeux peut mettre à jour la présence de grains anguleux enfouis.\n\nDéparts spontanés :\nPas de départs envisagés. Dans les versants ensoleillés, le manteau neigeux est souvent inexistant ou ayant subi des cycles gel/dégel l'ayant bien stabilisé..",
       "sections": null,
       "icon_key": "stability"
     },
@@ -146,87 +147,87 @@
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Faibles chutes de neige.",
+      "comment": "Episode neigeux à partir de dimanche après-midi.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-18T06:00:00",
-          "sky": 61,
-          "iso0_m": 2000,
-          "rain_snow_m": 1400,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 20
-            },
-            {
-              "dir": "SO",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "sky": 61,
-          "iso0_m": 2000,
-          "rain_snow_m": 1400,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 20
-            },
-            {
-              "dir": "O",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-18T18:00:00",
-          "sky": 81,
-          "iso0_m": 2000,
-          "rain_snow_m": 1500,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 15
-            },
-            {
-              "dir": "O",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-19T00:00:00",
-          "sky": 3,
+          "time": "2026-12-19T06:00:00",
+          "sky": 1,
           "iso0_m": 2000,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
-              "kmh": 20
+              "dir": "O",
+              "kmh": 25
             },
             {
               "dir": "SO",
-              "kmh": 20
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-19T12:00:00",
+          "sky": 2,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 40
+            },
+            {
+              "dir": "SO",
+              "kmh": 65
+            }
+          ]
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "sky": 58,
+          "iso0_m": 2300,
+          "rain_snow_m": 1800,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 50
+            },
+            {
+              "dir": "SO",
+              "kmh": 75
+            }
+          ]
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "sky": 81,
+          "iso0_m": 2000,
+          "rain_snow_m": 1600,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 30
+            },
+            {
+              "dir": "O",
+              "kmh": 40
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "limits_m": {
-        "north": 1800,
-        "south": 2200
+        "north": 1600,
+        "south": 1600
       },
       "levels_cm": [
         {
@@ -236,13 +237,13 @@
         },
         {
           "alt_m": 2000,
-          "N": 13,
-          "S": 0
+          "N": 15,
+          "S": 3
         },
         {
           "alt_m": 2500,
-          "N": 20,
-          "S": 5
+          "N": 25,
+          "S": 10
         }
       ],
       "icon_key": "snowpack",

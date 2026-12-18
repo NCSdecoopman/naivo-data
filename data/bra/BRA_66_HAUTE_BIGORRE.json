@@ -3,8 +3,8 @@
   "massif": "Haute-Bigorre",
   "bulletin": {
     "id": 66,
-    "issued_at": "2026-12-17T16:00:00",
-    "valid_until": "2026-12-18T18:00:00",
+    "issued_at": "2026-12-18T16:00:00",
+    "valid_until": "2026-12-19T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -57,11 +57,11 @@
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2026-12-19",
-        "label": "Indice de risque limité",
-        "comment": "Quelques nouvelles plaques en secteurs frontaliers d'altitude",
-        "trend": "steady"
+        "max_level": 3,
+        "date": "2026-12-20",
+        "label": "Indice de risque marqué",
+        "comment": "hausse du risque avec des cumuls de neige fraiche importants sur la journée de dimanche",
+        "trend": "up"
       }
     },
     "dangerous_aspects": {
@@ -69,7 +69,7 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": false,
+        "SE": true,
         "S": false,
         "SW": false,
         "W": false,
@@ -94,12 +94,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-14",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-15",
           "min_cm": 0,
@@ -126,90 +120,96 @@
         },
         {
           "date": "2026-12-19",
-          "min_cm": 0,
+          "min_cm": 2,
           "max_cm": 2,
+          "rain_mm": 4.0
+        },
+        {
+          "date": "2026-12-20",
+          "min_cm": 3,
+          "max_cm": 18,
           "rain_mm": 5.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 0,
-        "last_48h_max_cm": 9
+        "last_48h_min_cm": 5,
+        "last_48h_max_cm": 20
       },
       "icon_key": "snowfall"
     },
     "stability": {
       "title": "Couche fragile en nord d'altitude",
-      "text": "Couche fragile en nord d'altitude\n\nDéclenchements provoqués : Dans un large secteur nord, au-dessus de 2200 m, des structures de plaques sont en place, reposant sur une couche fragile de grains anguleux plus ancienne. Bien qu'en voie de destruction, leur déclenchement reste possible localement même par faible surcharge, plutôt dans les accumulations les plus épaisses où les transformations sont plus lentes.\n L'enneigement encore très déficitaire limite l'extension de ces plaques, pouvant occasionner des avalanches de taille 1 à 2 (petite à moyenne). Sur le secteur frontalier, les plaques anciennes sont assez rares avec de faibles quantités déjà tombées mais de nouvelles plaques à vent sont en cours de formation sous le vent de sud-ouest. Elles sont principalement présentes en Nord et Est, près des crêtes et sommets et au niveau des ruptures de pentes. Leur présence accentuant la sensibilité du manteau neigeux à toutes sollicitations et leur déclenchement peut occasionner une avalanche de taille 2. \n\nDéparts spontanés : De petits départs ponctuels sont possibles dans les pentes raides des secteurs frontaliers pendant les chutes de neige.",
+      "text": "Couche fragile en nord d'altitude\n\nDéclenchements provoqués : Dans un large secteur nord près de la crête frontalière, au-dessus de 2200m, de nouvelles plaques se forment avec les chutes de neige et grossissent au fil de la journée  avec le transport par le vent (cette neige se dépose en effet sur des grains anguleux). Elles sont facilement déclenchables et conduisent à des avalanches de taille généralement petite, mais pouvant être moyennes dans des configurations particulières de terrain, ou quand elles se superposent et sollicitent en cascade des structures de plaques plus anciennes présentes dans les mêmes secteurs et pas encore totalement stabilisées.  Plus au nord du massif, ces plaques sont plus fines et donnent plutôt des avalanches de taille 1.\n\n\nDéparts spontanés : De petits départs ponctuels sont possibles dans les pentes raides des secteurs frontaliers au-dessus de 2400m pendant les chutes de neige. \nPetits départs en neige humide possibles avec la pluie sous 2000m (taille 1 vu les faibles quantités de neige présente à ces altitudes).",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Déficitaire, débutant vers 1700m en nord, 2100m en sud, plutôt 1600m en toutes expositions à proximité de la frontière avec les dernières chutes de neige.\n\nQualité de la neige : Manteau dur en expositions sud à toutes altitudes, et dans un large secteur nord sous 2000m, surmonté en secteurs frontaliers de quelques centimètres de neige fraîche, inégalement répartie par le vent. En secteurs nord d'altitude, on trouve un trouve un manteau neigeux peu épais mais assez hivernal avec des neiges sèches souvent denses.",
+      "text": "Enneigement :  Déficitaire, débutant vers 1700m en nord, 2100m en sud, potentiellement un peu plus bas à proximité de la frontière avec les dernières chutes de neige.\n\nQualité de la neige : Sous les nuages en secteur frontalier, la neige s'est humidifiée en surface jusque vers 2400m environ. Elle continuera de s'humidifier avec la pluie en journée sous 2000m. Plus en altitude, ou en s'éloignant vers le nord du massif, on pourra trouver un peu de neige restée froide, reposant sur une sous-couche gelée et dure. La couche de neige récente est inhomogène en épaisseur à cause du travail du vent.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Faibles chutes de neige sur les secteurs frontaliers le matin. Quelques éclaircies vers la mi-journée, averses plus généralisées l'après-midi.",
+      "comment": "vent et petites chutes de neige proche de la crête frontière",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-18T06:00:00",
-          "sky": 2,
-          "iso0_m": 1900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 25
-            },
-            {
-              "dir": "SO",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-18T12:00:00",
+          "time": "2026-12-19T06:00:00",
           "sky": 80,
-          "iso0_m": 1900,
-          "rain_snow_m": 1600,
+          "iso0_m": 2700,
+          "rain_snow_m": 2400,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "SO",
-              "kmh": 25
+              "kmh": 45
             },
             {
               "dir": "SO",
-              "kmh": 35
+              "kmh": 65
             }
           ]
         },
         {
-          "time": "2026-12-18T18:00:00",
+          "time": "2026-12-19T12:00:00",
+          "sky": 51,
+          "iso0_m": 2400,
+          "rain_snow_m": 2100,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 65
+            },
+            {
+              "dir": "S",
+              "kmh": 90
+            }
+          ]
+        },
+        {
+          "time": "2026-12-19T18:00:00",
           "sky": 80,
-          "iso0_m": 1900,
-          "rain_snow_m": 1600,
+          "iso0_m": 2100,
+          "rain_snow_m": 1700,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "O",
-              "kmh": 30
+              "dir": "SO",
+              "kmh": 65
             },
             {
               "dir": "SO",
-              "kmh": 40
+              "kmh": 95
             }
           ]
         },
         {
-          "time": "2026-12-19T00:00:00",
-          "sky": 3,
-          "iso0_m": 2300,
-          "rain_snow_m": null,
+          "time": "2026-12-20T00:00:00",
+          "sky": 80,
+          "iso0_m": 1600,
+          "rain_snow_m": 1200,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -225,7 +225,7 @@
       ]
     },
     "snowpack": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "limits_m": {
         "north": 1700,
         "south": 1800
@@ -239,7 +239,7 @@
         {
           "alt_m": 2000,
           "N": 20,
-          "S": 3
+          "S": 5
         },
         {
           "alt_m": 2500,

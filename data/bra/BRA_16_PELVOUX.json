@@ -3,36 +3,36 @@
   "massif": "Pelvoux",
   "bulletin": {
     "id": 16,
-    "issued_at": "2026-12-17T16:00:00",
-    "valid_until": "2026-12-18T18:00:00",
+    "issued_at": "2026-12-18T16:00:00",
+    "valid_until": "2026-12-19T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 3,
-      "comment": "Au-dessus de 2200m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "en neige fraîche ventée pendant les chutes. Taille 1 à 2.",
-      "triggered": "plaques en formation avec les faibles chutes ventées, parfois épaisses en altitude",
-      "notice": null,
+      "max_level": 4,
+      "comment": "Au-dessus de 2000m indice de risque marqué évoluant en fort, plus bas indice limité.",
+      "spontaneous": "en neige fraîche ventée pendant les chutes. Taille 2 à 3.",
+      "triggered": "plaques en formation avec les fortes chutes ventées, souvent épaisses en altitude",
+      "notice": "FORT RISQUE D'AVALANCHE",
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2200,
+        "threshold_m": 2000,
         "split_axis": "horizontal",
-        "split_label": "2200m",
+        "split_label": "2000m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2200",
+            "loc": "<2000",
             "risk": 2,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2200",
+            "loc": ">2000",
             "risk": 3,
-            "evolution_to": null,
+            "evolution_to": 4,
             "position": "top"
           }
         ]
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2200m"
+          "label": "2000m"
         },
         "zones": {
           "bottom": {
@@ -50,18 +50,18 @@
             "evolution_to": null
           },
           "top": {
-            "text": "3",
+            "text": "3→4",
             "risk": 3,
-            "evolution_to": null
+            "evolution_to": 4
           }
         }
       },
       "j2": {
         "max_level": 4,
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "label": "Indice de risque fort",
-        "comment": "Risque devenant fort avec de fortes chutes de neige l'après-midi et fin de journée. 30/50 cm possibles en altitude.",
-        "trend": "up"
+        "comment": "Maintien d'un risque fort avec des structures de plaques encore très facile à déclencher et souvent volumineuses. Côté météo, temps plus froid avec des averses de neige.",
+        "trend": "steady"
       }
     },
     "dangerous_aspects": {
@@ -83,23 +83,17 @@
       }
     },
     "sat": {
-      "primary": 2,
+      "primary": 1,
       "secondary": 3,
       "labels": {
-        "2": "Neige ventée",
+        "1": "Neige fraîche",
         "3": "Couche fragile persistante"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-14",
-          "min_cm": 0,
-          "max_cm": 1,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-15",
           "min_cm": 0,
@@ -120,131 +114,137 @@
         },
         {
           "date": "2026-12-18",
-          "min_cm": 10,
+          "min_cm": 5,
           "max_cm": 10,
           "rain_mm": 0.0
         },
         {
           "date": "2026-12-19",
           "min_cm": 10,
-          "max_cm": 20,
+          "max_cm": 10,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-20",
+          "min_cm": 20,
+          "max_cm": 40,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 20,
-        "last_48h_max_cm": 30
+        "last_48h_min_cm": 30,
+        "last_48h_max_cm": 50
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "NOUVELLES INSTABILITÉS DANS LES VERSANTS FROIDS D'ALTITUDE",
-      "text": "NOUVELLES INSTABILITÉS DANS LES VERSANTS FROIDS D'ALTITUDE\n\nDéparts spontanés :  des avalanches de fraîche petites ou moyennes sont possibles en pentes raides au fil des chute de neige. Taille 1 à 2.\n\nDéclenchements provoqués : plaques à vent en formation au dessus de 2000/2200 m sous les chutes modérément ventées. Plaques parfois épaisses et facilement déclenchables, principalement dans un large secteur nord, où la neige fraîche ventée se dépose sur de la vieille poudreuse à faible cohésion. Avalanches de taille moyenne (taille 2). Plus bas, risque accidentel plus limité avec un manteau neigeux peu épais et moins de vent à priori.",
+      "title": "MANTEAU NEIGEUX DEVENANT TRÈS INSTABLE EN ALTITUDE",
+      "text": "MANTEAU NEIGEUX DEVENANT TRÈS INSTABLE EN ALTITUDE\n\nDéparts spontanés : peu probables le matin puis avalanches de fraîche moyennes de plus en plus nombreuses au fil des fortes chutes de neige de l'après-midi. En fin de journée avec des quantités de neige conséquentes, de grandes avalanches (taille 3) deviennent possibles en pentes raides ou couloirs chargés. \n\nDéclenchements provoqués : plaques à vent en place formées vendredi, d'autres se multipliant ce samedi après-midi au dessus de 2000/2200 m dans toutes les orientations. Plaques souvent épaisses et facilement déclenchables, pouvant engendrer des avalanches moyennes, voire grandes en cas de sollicitation de la couche fragile, présentes principalement dans un large secteur nord et constituées de vieille poudreuse à faible cohésion. Plus bas, risque accidentel plus limité avec un manteau neigeux plus humide et moins de vent à priori.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : déficitaire sous 2200/2400 m, plus proche des normales à excédentaire pour une mi-décembre au-dessus, en lien avec le mois de novembre très neigeux à haute altitude.  \nDonnées observées : 190 cm à la Nivôse des Écrins à 2970 m, 74 cm de neige totale au Pré de Mme Carle à 1900 m, secteur pas forcément représentatif en cœur de massif, en général à 2000 m on observe 30/50 cm.\n\nLimite de l'enneigement skiable :  on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface : on retrouve 10/20 cm de fraîche dès 1800 m reposant sur un fond dur, soit cartonné ou durci par le vent, alternant avec des zones en vieille poudreuse, plus fréquente dans les combes abritées par le vent ou en forêts, soit croûté en adrets.",
+      "text": "Qualification de l'enneigement : déficitaire sous 2200/2400 m, plus proche des normales à excédentaire pour une mi-décembre au-dessus, en lien avec le mois de novembre très neigeux à haute altitude.  \nDonnées observées : 190 cm à la Nivôse des Écrins à 2970 m, 74 cm de neige totale au Pré de Mme Carle à 1900 m, secteur pas forcément représentatif en cœur de massif, en général à 2000 m on observe 30/50 cm.\n\nLimite de l'enneigement skiable :  on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface : neige fraîche abondante dès 1800 m reposant sur un fond dur, soit sur la neige cartonnée ou durcie par le vent, alternant avec des zones en vieille poudreuse, plus fréquente dans les combes abritées par le vent ou en forêts, soit une neige croûtée en adrets.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Temps perturbé avec des chutes de neige apportant 10/20 cm de fraîche d'ici le soir.",
+      "comment": "Arrivée d'une perturbation active l'après-midi. Quantités de neige attendue 30/50 cm au dessus de 2000 m.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-18T06:00:00",
-          "sky": 61,
-          "iso0_m": 1900,
-          "rain_snow_m": 1400,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 40
-            },
-            {
-              "dir": "S",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "sky": 4,
-          "iso0_m": 1800,
+          "time": "2026-12-19T06:00:00",
+          "sky": 3,
+          "iso0_m": 1500,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "S",
-              "kmh": 35
+              "dir": "SO",
+              "kmh": 25
             },
             {
-              "dir": "S",
-              "kmh": 60
+              "dir": "O",
+              "kmh": 40
             }
           ]
         },
         {
-          "time": "2026-12-18T18:00:00",
-          "sky": 61,
-          "iso0_m": 1900,
-          "rain_snow_m": 1600,
+          "time": "2026-12-19T12:00:00",
+          "sky": 4,
+          "iso0_m": 1500,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "SO",
-              "kmh": 30
+              "kmh": 25
             },
             {
-              "dir": "S",
+              "dir": "O",
               "kmh": 50
             }
           ]
         },
         {
-          "time": "2026-12-19T00:00:00",
-          "sky": 61,
-          "iso0_m": 1600,
-          "rain_snow_m": 1200,
+          "time": "2026-12-19T18:00:00",
+          "sky": 63,
+          "iso0_m": 1700,
+          "rain_snow_m": 1300,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "S",
-              "kmh": 20
+              "kmh": 40
             },
             {
               "dir": "SO",
-              "kmh": 40
+              "kmh": 65
+            }
+          ]
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "sky": 63,
+          "iso0_m": 1800,
+          "rain_snow_m": 1500,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
+              "kmh": 50
+            },
+            {
+              "dir": "S",
+              "kmh": 70
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "limits_m": {
-        "north": 1300,
-        "south": 2000
+        "north": 1400,
+        "south": 1400
       },
       "levels_cm": [
         {
           "alt_m": 1500,
           "N": 20,
-          "S": 0
+          "S": 5
         },
         {
           "alt_m": 2000,
-          "N": 45,
-          "S": 10
+          "N": 55,
+          "S": 20
         },
         {
           "alt_m": 2500,
-          "N": 95,
-          "S": 60
+          "N": 100,
+          "S": 65
         }
       ],
       "icon_key": "snowpack",
