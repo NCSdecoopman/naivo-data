@@ -3,35 +3,35 @@
   "massif": "Oisans",
   "bulletin": {
     "id": 15,
-    "issued_at": "2026-12-18T16:00:00",
-    "valid_until": "2026-12-19T18:00:00",
+    "issued_at": "2026-12-19T16:00:00",
+    "valid_until": "2026-12-20T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 3,
-      "comment": "Au-dessus de 2200m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "Des avalanches devenant plus nombreuses et volumineuses au fil des chutes de neige (marquées vers le Ecrins, La Meije)...",
-      "triggered": "Surtout présent en altitude, le matin en Sud-Oisans, puis le soir sur l'ensemble du massif (parfois loin des crêtes).",
-      "notice": null,
+      "max_level": 4,
+      "comment": "Au-dessus de 2000m indice de risque fort, plus bas indice marqué.",
+      "spontaneous": "Cumuls importants de neige fraiche sur la partie sud du massif. Des avalanches devenant nombreuses et volumineuses.",
+      "triggered": "Surtout en altitude avec le vent fort qui accompagne les chutes de neige.",
+      "notice": "FORT RISQUE D'AVALANCHE",
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2200,
+        "threshold_m": 2000,
         "split_axis": "horizontal",
-        "split_label": "2200m",
+        "split_label": "2000m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2200",
-            "risk": 2,
+            "loc": "<2000",
+            "risk": 3,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2200",
-            "risk": 3,
+            "loc": ">2000",
+            "risk": 4,
             "evolution_to": null,
             "position": "top"
           }
@@ -41,27 +41,27 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2200m"
+          "label": "2000m"
         },
         "zones": {
           "bottom": {
-            "text": "2",
-            "risk": 2,
+            "text": "3",
+            "risk": 3,
             "evolution_to": null
           },
           "top": {
-            "text": "3",
-            "risk": 3,
+            "text": "4",
+            "risk": 4,
             "evolution_to": null
           }
         }
       },
       "j2": {
-        "max_level": 4,
-        "date": "2026-12-20",
-        "label": "Indice de risque fort",
-        "comment": "Risque d'avalanche en hausse durant la nuit de samedi à dimanche avec de nouvelles chutes de neige  vers le Sud-Oisans, voire la Meije. 50/70 cm de neige cumulés, risque de grandes avalanches. Dimanche en journée moins d'avalanches spontanées, mais un risque accidentel encore en altitude...",
-        "trend": "up"
+        "max_level": 3,
+        "date": "2026-12-21",
+        "label": "Indice de risque marqué",
+        "comment": "Après le passage de la perturbation active de cette nuit, le risque est en baisse pour les prochaines échéances.",
+        "trend": "down"
       }
     },
     "dangerous_aspects": {
@@ -75,7 +75,7 @@
         "W": true,
         "NW": true
       },
-      "comment": "Altitude/ Ecrins",
+      "comment": "neige fraiche",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_15_OISANS_rose-pentes.png",
@@ -83,23 +83,17 @@
       }
     },
     "sat": {
-      "primary": 2,
-      "secondary": 1,
+      "primary": 1,
+      "secondary": 2,
       "labels": {
-        "2": "Neige ventée",
-        "1": "Neige fraîche"
+        "1": "Neige fraîche",
+        "2": "Neige ventée"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-15",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-16",
           "min_cm": 0,
@@ -124,108 +118,113 @@
         },
         {
           "date": "2026-12-20",
-          "min_cm": 15,
-          "max_cm": 25
+          "min_cm": 50,
+          "max_cm": 70
+        },
+        {
+          "date": "2026-12-21",
+          "min_cm": 10,
+          "max_cm": 20
         }
       ],
       "totals": {
-        "last_48h_min_cm": 20,
-        "last_48h_max_cm": 40
+        "last_48h_min_cm": 60,
+        "last_48h_max_cm": 90
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "VERS DAVANTAGE DE FRAICHE VENTEE VERS LES ECRINS, LA MEIJE.  RISQUE D'AVLANCHES DEVENANT MARQUE EN ALTITUDE...",
-      "text": "VERS DAVANTAGE DE FRAICHE VENTEE VERS LES ECRINS, LA MEIJE.  RISQUE D'AVLANCHES DEVENANT MARQUE EN ALTITUDE...\n\nSamedi 15 cm bien soufflés attendus en Sud-Oisans. Samedi soir, 40 cm possible vers les Ecrins (voire La Meije), 20 cm ailleurs... Risque accidentel marqué parfois loin des crêtes.\n\nDéclenchements provoqués : En altitude, risque de plaques s'accroissant au fil des chutes de neige ventées.\nSamedi matin, risque de plaques surtout au Sud du massif et près de La Meije/Rateau, là où il devrait davantage neiger.\nL'après-midi et surtout le soir on attend jusque 30/40 cm ventés, avec de plus épaisses accumulations. Au dessus de 2100/2300m cette neige \"adhère\" moins aux sous-couches et sera sensible au passage de skieurs, même isolés.\nAttention vu la force du vent ce risque accidentel serait présent parfois assez loin en contrebas des crêtes.\nIndices observables : Intensité des chutes de neige/ congères de fraîche, parfois des fissures sous les skis...\n\nDéparts spontanés : Samedi matin, risque de petites avalanches poudreuses où il neige, notamment sous le vent.\nL'après-midi et surtout le soir avec des chutes de neige plus soutenues, ces avalanches seraient plus fréquentes, parfois de taille moyenne. En Nord d'altitude, cassure spontanée de plaque possible, notamment en bas de pentes...\n\nAutres : Samedi (le matin notamment), neige durcie par regel en surface, d'anciennes zones plus verglacées. Ski parfois délicat, risque de glissade.",
+      "title": "IMPORTANTS CUMULS DE NEIGE FRAICHE SUR LE SUD DU MASSIF, RISQUE FORT",
+      "text": "IMPORTANTS CUMULS DE NEIGE FRAICHE SUR LE SUD DU MASSIF, RISQUE FORT\n\nJusqu'à 50/70cm de neige fraiche qui tombent dans la nuit de samedi à dimanche, souvent bien soufflés attendus sur le SUD du massif vers la frontière avec les Hautes-alpes. Plutôt 40/50cm sur le reste du massif. Le risque devient alors fort en altitude.\n\nDéclenchements provoqués : Au dessus de 2000/2200m, le risque devient fort après les chutes de neige conséquentes de cette nuit de samedi à dimanche.\nDimanche matin, le risque est présent surtout au Sud du massif et près de La Meije/Rateau, là où les cumuls sont les plus importants. Avec le vent de Sud à Sud-ouest qui est resté fort pendant les chutes de neige, de nombreuses plaques à vent se sont formées et sont facilement déclenchables au passage d'un unique skieur. Ces plaques sont présentes en divers versants étant donné la force du vent et l'intensité des précipitations, également à distance des cols et des crêtes sommitales et présentes des cassures qui peuvent être de grande taille.\nPossiblement, ces plaques peuvent reposer sur une ancienne couche fragile qui accroitrait l'épaisseur de neige mobilisable, surtout dans les versants Nords d'altitude.\nIndices observables : Fortes accumulations de neige fraiche, congères importantes, plaques à vent nombreuses identifiables\n\nDéparts spontanés : Dimanche matin, après des chutes de neige  soutenues, les avalanches spontanées sont plus fréquentes, souvent de taille moyenne et rarement un départ de grande taille possible sur le Sud du massif. En versants Nord d'altitude, des cassures spontanées de plaque possible, avec des épaisseurs de neige mobilisables plus importantes. \nCes départs sont généralisés à tous les versants au-dessus de 1800/2000m.  Ce risque s'abaisse legèrement en courant de journée et soirée de dimanche.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  Enneigement médiocre pour la saison, déficitaire en moyenne montagne, correct seulement en combes \"froides\" d'altitude... Plus de fraîche prévue vers le Sud du massif\nLimites skiables : Vers 1600/2000m, avec des rochers apparents en bas d'itinéraires...\n\nQualité de la neige :  Neige dense souvent durcie par regel samedi matin (sous 2100m). De la fraîche ventée en Sud-Oisans. En journée précipitations passagères, neigeuses en altitude/ souvent arrachées par le vent. Crêtes de coq, manteau très travaillé, difficile à skier. En fin d'après-midi davantage de chutes de neige ventée, rafraichissement.",
+      "text": "Qualification de l'enneigement :  Enneigement médiocre qui s'améliore nettement dans les prochains jours, d'abord au-dessus de 1400/1500m puis à plus basses altitudes en début de semaine prochaine.\nLimites skiables : Vers 1400/1600m, après le passage de la perturbation de la nuit de samedi à dimanche.\n\nQualité de la neige :  Couche de neige fraiche conséquente dimanche matin, souvent ventée rendant le manteau variable, parfois durci par les fortes rafales et parfois une épaisse couche de neige fraiche, potentiellement 60/70cm de neige fraiche sur la partie sud du massif, plutôt 40/50cm plus au Nord.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Temps venté, nuageux, davantage de précipitations vers le Sud-Oisans, La Meije... 20 puis 40 cm possibles en altitude, très ventés..",
+      "comment": "Après une nuit très agitée, la journée s'annonce nuageuse avec des éclaircies possibles et des nouvelles chutes de neige la nuit suivante.",
       "wind_altitudes_m": [
         2500,
         3500
       ],
       "periods": [
         {
-          "time": "2026-12-19T06:00:00",
-          "sky": 71,
-          "iso0_m": 2000,
-          "rain_snow_m": 1700,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
-              "kmh": 35
-            },
-            {
-              "dir": "S",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-19T12:00:00",
-          "sky": 71,
-          "iso0_m": 2400,
-          "rain_snow_m": 2100,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 55
-            },
-            {
-              "dir": "S",
-              "kmh": 85
-            }
-          ]
-        },
-        {
-          "time": "2026-12-19T18:00:00",
-          "sky": 70,
+          "time": "2026-12-20T06:00:00",
+          "sky": 80,
           "iso0_m": 2200,
-          "rain_snow_m": 1900,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
-              "kmh": 60
-            },
-            {
-              "dir": "S",
-              "kmh": 80
-            }
-          ]
-        },
-        {
-          "time": "2026-12-20T00:00:00",
-          "sky": 63,
-          "iso0_m": 1800,
-          "rain_snow_m": 1400,
+          "rain_snow_m": 1200,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "SO",
+              "kmh": 40
+            },
+            {
+              "dir": "SO",
+              "kmh": 55
+            }
+          ]
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "sky": 80,
+          "iso0_m": 1900,
+          "rain_snow_m": 1200,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
               "kmh": 45
             },
             {
-              "dir": "S",
-              "kmh": 60
+              "dir": "SO",
+              "kmh": 55
+            }
+          ]
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "sky": 61,
+          "iso0_m": 1700,
+          "rain_snow_m": 1300,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 25
+            },
+            {
+              "dir": "SO",
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2026-12-21T00:00:00",
+          "sky": 61,
+          "iso0_m": 1500,
+          "rain_snow_m": 1100,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 15
+            },
+            {
+              "dir": "O",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "limits_m": {
         "north": 1600,
-        "south": 1800
+        "south": 1600
       },
       "levels_cm": [
         {
@@ -235,13 +234,13 @@
         },
         {
           "alt_m": 2000,
-          "N": 55,
-          "S": 20
+          "N": 65,
+          "S": 30
         },
         {
           "alt_m": 2500,
-          "N": 115,
-          "S": 50
+          "N": 125,
+          "S": 60
         }
       ],
       "icon_key": "snowpack",

@@ -3,36 +3,36 @@
   "massif": "Belledonne",
   "bulletin": {
     "id": 8,
-    "issued_at": "2026-12-18T16:00:00",
-    "valid_until": "2026-12-19T18:00:00",
+    "issued_at": "2026-12-19T16:00:00",
+    "valid_until": "2026-12-20T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Au-dessus de 2300m indice de risque limité évoluant en marqué, plus bas indice limité.",
-      "spontaneous": "Rare avalanche de glissement, au terrain. Samedi soir possibles avalanches de neige fraîche sous le vent",
-      "triggered": "En altitude, risque de plaques devenant marqué en fin d'après-midi (sous le vent de Sud à Sud-Ouest, parfois loin des crêtes)...",
+      "comment": "Au-dessus de 1800m indice de risque marqué, plus bas indice limité.",
+      "spontaneous": "Cumuls parfois importants de neige fraiche. Des avalanches devenant nombreuses et parfois de grande taille.",
+      "triggered": "Surtout en altitude avec le vent fort qui accompagne les chutes de neige.",
       "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2300,
+        "threshold_m": 1800,
         "split_axis": "horizontal",
-        "split_label": "2300m",
+        "split_label": "1800m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2300",
+            "loc": "<1800",
             "risk": 2,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2300",
-            "risk": 2,
-            "evolution_to": 3,
+            "loc": ">1800",
+            "risk": 3,
+            "evolution_to": null,
             "position": "top"
           }
         ]
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2300m"
+          "label": "1800m"
         },
         "zones": {
           "bottom": {
@@ -50,17 +50,17 @@
             "evolution_to": null
           },
           "top": {
-            "text": "2→3",
-            "risk": 2,
-            "evolution_to": 3
+            "text": "3",
+            "risk": 3,
+            "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "label": "Indice de risque marqué",
-        "comment": "Risque d'avalanche en légère hausse dimanche avec de nouvelles chutes de neige (modérées). Risque de plaques en haut du massif...",
+        "comment": "Avec de nouvelles chutes de neige à venir, le risque reste similaire pour les prochaines échéances.",
         "trend": "steady"
       }
     },
@@ -69,13 +69,13 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": false,
-        "S": false,
-        "SW": false,
+        "SE": true,
+        "S": true,
+        "SW": true,
         "W": true,
         "NW": true
       },
-      "comment": "Altitude/ accus",
+      "comment": "neige fraiche",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_8_BELLEDONNE_rose-pentes.png",
@@ -83,23 +83,17 @@
       }
     },
     "sat": {
-      "primary": 2,
-      "secondary": 1,
+      "primary": 1,
+      "secondary": 2,
       "labels": {
-        "2": "Neige ventée",
-        "1": "Neige fraîche"
+        "1": "Neige fraîche",
+        "2": "Neige ventée"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-15",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-16",
           "min_cm": 0,
@@ -124,108 +118,113 @@
         },
         {
           "date": "2026-12-20",
+          "min_cm": 20,
+          "max_cm": 30
+        },
+        {
+          "date": "2026-12-21",
           "min_cm": 10,
-          "max_cm": 15
+          "max_cm": 20
         }
       ],
       "totals": {
-        "last_48h_min_cm": 11,
-        "last_48h_max_cm": 19
+        "last_48h_min_cm": 30,
+        "last_48h_max_cm": 50
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "LE MATIN, DES SURFACES DURES/GLISSANTES.  SAMEDI SOIR, VERS DAVANTAGE DE FRAICHE VENTEE VERS LES SOMMETS/ RISQUE DE PLAQUES...",
-      "text": "LE MATIN, DES SURFACES DURES/GLISSANTES.  SAMEDI SOIR, VERS DAVANTAGE DE FRAICHE VENTEE VERS LES SOMMETS/ RISQUE DE PLAQUES...\n\nLe matin, minces plaques sommitales/ des zones durcies. Puis samedi en fin de journée, 20/25 cm de neige fraîche possibles en haut de Belledonne. Formations de plaques parfois assez loin des crêtes.\n\nDéclenchements provoqués : En altitude, risque de plaques s'accroissant au fil des chutes de neige ventées.\nSamedi matin, encore très peu de neige fraîche prévue en Belledonne, avec juste de petites plaques localisées sous le vent de Sud.\nPuis l'après-midi et surtout le soir on attend 15 puis 25 cm ventés. Au dessus de 2200/2400m (en large Nord) cette neige \"adhère\" moins aux sous-couches et sera sensible au passage de skieurs, même isolés.\nAttention vu la force du vent ce risque accidentel serait présent parfois assez loin en contrebas des crêtes.\nIndices observables : Intensité des chutes de neige/ congères de fraîche, parfois des fissures sous les skis...\n\nDéparts spontanés : En journée de samedi, rare coulée humide ponctuelle sous 2000/2200m, voire une avalanche de glissement en pentes herbeuses.\nSamedi en fin d'après-midi on attend (rapidement) une couche soufflée en altitude. Possibles avalanches de fraîche (petites à moyennes), notamment en pentes raides chargées par le vent...\n\n\nAutres : Samedi (le matin notamment), neige durcie par regel en surface, d'anciennes zones plus verglacées. Ski parfois délicat, risque de glissade.",
+      "title": "FORTS CUMULS DE NEIGE FRAICHE AVEC DU VENT",
+      "text": "FORTS CUMULS DE NEIGE FRAICHE AVEC DU VENT\n\nJusqu'à 20/30cm localement 40cm de neige fraiche qui tombent dans la nuit de samedi à dimanche, souvent bien soufflés. \n\nDéclenchements provoqués : Au dessus de 1800/2000m, le risque est marqué après les chutes de neige conséquentes de cette nuit de samedi à dimanche.\nAvec le vent de Sud à Sud-ouest qui est resté fort pendant les chutes de neige, de nombreuses plaques à vent se sont formées et sont facilement déclenchables au passage d'un unique skieur. Ces plaques sont présentes en divers versants étant donné la force du vent et l'intensité des précipitations, également à distance des cols et des crêtes sommitales. \nIndices observables : Fortes accumulations de neige fraiche, congères importantes, plaques à vent nombreuses identifiables\n\nDéparts spontanés : Dimanche matin, après des chutes de neige  soutenues, les avalanches spontanées sont plus fréquentes, souvent de taille moyenne et rarement un départ de grande taille sur les secteurs d'altitude où les cumuls sont les plus importants. \nCes départs sont généralisés à tous les versants au-dessus de 1800/2000m.  Ce risque s'abaisse légèrement en courant de journée et soirée de dimanche.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  Enneigement médiocre pour la saison, déficitaire en moyenne montagne, correct seulement en combes \"froides\" d'altitude...\nLimites skiables : Vers 1600/1800m, avec des rochers apparents en bas d'itinéraires...\n\nQualité de la neige :  Neige dense souvent durcie par regel samedi matin, des secteurs verglacés/cassab=nts, ski parfois bien délicat.... En journée pluie (faible )jusque 2100m.  En fin d'après-midi chutes de neige ventée, rafraichissement.\nLe soir formations de congères/plaques en altitude...",
+      "text": "Qualification de l'enneigement :  Enneigement médiocre qui s'améliore nettement dans les prochains jours, d'abord au-dessus de 1400/1500m puis à plus basses altitudes en début de semaine prochaine.\nLimites skiables : Vers 1400/1600m, après le passage de la perturbation de la nuit de samedi à dimanche.\n\nQualité de la neige :  Couche de neige fraiche conséquente dimanche matin, souvent ventée rendant le manteau variable, parfois durci par les fortes rafales et parfois une épaisse couche de neige fraiche, potentiellement 20/40cm dimanche matin.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Temps venté, nuageux, pluies passagères jusque 2000m, samedi soir neige s'abaissant vers 1700 puis 1400m (20/25 cm possibles en altitude)",
+      "comment": "Après une nuit très agitée, la journée s'annonce nuageuse avec des éclaircies possibles et des nouvelles chutes de neige la nuit suivante.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-19T06:00:00",
-          "sky": 71,
-          "iso0_m": 2000,
-          "rain_snow_m": 1700,
+          "time": "2026-12-20T06:00:00",
+          "sky": 80,
+          "iso0_m": 1800,
+          "rain_snow_m": 1200,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "SO",
-              "kmh": 70
+              "kmh": 35
             },
             {
               "dir": "SO",
-              "kmh": 85
+              "kmh": 55
             }
           ]
         },
         {
-          "time": "2026-12-19T12:00:00",
-          "sky": 71,
-          "iso0_m": 2400,
-          "rain_snow_m": 2100,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 60
-            },
-            {
-              "dir": "SO",
-              "kmh": 80
-            }
-          ]
-        },
-        {
-          "time": "2026-12-19T18:00:00",
-          "sky": 70,
-          "iso0_m": 2200,
-          "rain_snow_m": 1900,
+          "time": "2026-12-20T12:00:00",
+          "sky": 80,
+          "iso0_m": 1900,
+          "rain_snow_m": 1200,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "S",
-              "kmh": 75
+              "kmh": 40
             },
             {
               "dir": "SO",
-              "kmh": 85
+              "kmh": 45
             }
           ]
         },
         {
-          "time": "2026-12-20T00:00:00",
-          "sky": 63,
-          "iso0_m": 1800,
-          "rain_snow_m": 1400,
+          "time": "2026-12-20T18:00:00",
+          "sky": 80,
+          "iso0_m": 1700,
+          "rain_snow_m": 1300,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 20
+            },
+            {
+              "dir": "SO",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-21T00:00:00",
+          "sky": 61,
+          "iso0_m": 1400,
+          "rain_snow_m": 1100,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "O",
-              "kmh": 50
+              "kmh": 15
             },
             {
-              "dir": "SO",
-              "kmh": 70
+              "dir": "O",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "limits_m": {
         "north": 1500,
-        "south": 1700
+        "south": 1600
       },
       "levels_cm": [
         {
@@ -235,13 +234,13 @@
         },
         {
           "alt_m": 2000,
-          "N": 80,
-          "S": 30
+          "N": 85,
+          "S": 35
         },
         {
           "alt_m": 2500,
-          "N": 145,
-          "S": 100
+          "N": 150,
+          "S": 105
         }
       ],
       "icon_key": "snowpack",

@@ -3,16 +3,16 @@
   "massif": "Ubaye",
   "bulletin": {
     "id": 21,
-    "issued_at": "2026-12-18T16:00:00",
-    "valid_until": "2026-12-19T18:00:00",
+    "issued_at": "2026-12-19T16:00:00",
+    "valid_until": "2026-12-20T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
       "comment": "Au-dessus de 2000m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "en plaques sous l'effet du vent, ou en neige fraîche pendant les nouvelles chutes de neige l'après-midi.",
-      "triggered": "nombreuses plaques faciles à déclencher au dessus de 2000 m, plus volumineuses dans les ubacs.",
+      "spontaneous": "en neige fraîche pendant les chutes de neige de la nuit, en plaques sous l'effet du vent jusqu'à dimanche matin",
+      "triggered": "nombreuses plaques faciles à déclencher au dessus de 2000 m, parfois volumineuses dans les ubacs.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "label": "Indice de risque marqué",
-        "comment": "Indice de risque marqué après les chutes de neige ventées prévues dans la nuit de samedi à dimanche, qui favorisent la formation de nouvelles instabilités, parfois d'épaisseur conséquente.",
+        "comment": "Maintien d'un risque marqué. Malgré le retour d'un temps plus calme et ensoleillé, de nombreuses plaques sont présentes, encore faciles à déclencher.",
         "trend": "steady"
       }
     },
@@ -95,12 +95,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-15",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-16",
           "min_cm": 0,
           "max_cm": 0,
@@ -126,77 +120,49 @@
         },
         {
           "date": "2026-12-20",
-          "min_cm": 0,
+          "min_cm": 3,
           "max_cm": 5,
           "rain_mm": 20.0
+        },
+        {
+          "date": "2026-12-21",
+          "min_cm": 1,
+          "max_cm": 5,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 5,
-        "last_48h_max_cm": 15
+        "last_48h_min_cm": 4,
+        "last_48h_max_cm": 10
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "INSTABILITÉ MARQUÉE DANS LA NEIGE FRAICHE",
-      "text": "INSTABILITÉ MARQUÉE DANS LA NEIGE FRAICHE\n\nDéclenchements provoqués : Nombreuses instabilités en place, ou en formation. Des plaques se sont en effet formées lors les chutes de neige de vendredi, et  de nouvelles se forment sous l'effet du vent de secteur sud-ouest qui souffle ce samedi, puis lors nouvelles chutes de neige prévues samedi après-midi et nuit suivante. Elles sont d'aspect poudreux, ou plus dures dans les secteurs exposés au vent. On les trouve en tous secteurs et orientations, principalement au dessus de 2000 m. \n- Dans les ubacs, la neige fraîche s'est déposée sur de la vielle poudre sans cohésion pouvant faire office de couche fragile, et les plaques peuvent alors être très faciles à déclencher, parfois à distance. Avalanches atteignant la taille petite (taille 1), à moyenne (taille 2) en particulier dans les secteurs proches du Haut-Verdon où les quantités sont plus importantes, avec des cassures ponctuellement assez larges dans les grandes pentes d'altitude à la topographie homogène.\n- En adrets, les plaques présentes sont généralement plus localisées. Les instabilités sont plutôt temporaires dans la neige fraîche, qui s'est déposée sur des surfaces plus favorables (vieux manteau croûté), ou directement au sol. Les avalanches sont de petite taille, plus rarement moyenne dans les zones d'accumulation.\nEn dessous de 2000 m, quelques plaques peu épaisses en neige fraîche sont présentes le matin et peuvent provoquer des avalanches de petite taille, puis la pluie de l'après-midi humidifie progressivement le manteau neigeux en surface.\n\nDéparts spontanés : au dessus de 2000 m, quelques départs linéaires sont possibles près des crêtes par accumulation de neige fraîche sous l'effet du transport par le vent de secteur sud-ouest. L'après-midi, avec la reprise des chutes de neige, quelques départs de neige fraîche en pentes raides, ponctuels ou en plaques au fil des accumulations. Avalanches de taille 1 à 2. En dessous de 2000 m, la pluie de l'après-midi peut provoquer quelques départs en neige humidifiée en pentes raides, généralement superficiels.",
+      "title": "FORTES INSTABILITÉS DANS LA NEIGE FRAICHE, PARFOIS VOLUMINEUSES",
+      "text": "FORTES INSTABILITÉS DANS LA NEIGE FRAICHE, PARFOIS VOLUMINEUSES\n\nDéclenchements provoqués : Nombreuses instabilités en place, ou en formation. Des plaques se sont en effet formées lors les chutes de neige de vendredi, et de nouvelles pendant les chutes de neige samedi après-midi et nuit suivante, accompagnées d'un vent de sud à sud-ouest parfois fort. Elles sont souvent d'aspect poudreux en secteurs abrités, ou plus dures dans les secteurs exposés au vent, proches des crêtes et ruptures de pentes. On les trouve en tous secteurs et orientations, principalement au dessus de 2000/2200 m. \nAvalanches souvent de taille moyenne (taille 2). Quelques avalanches de grande taille (taille 3) sont possibles dans de larges orientations ouest à est en passant par le nord. Dans ces secteurs, la neige fraîche s'est en effet déposée sur de la vielle poudre sans cohésion pouvant faire office de couche fragile. Les plaques peuvent alors être très faciles à déclencher, parfois à distance, avec des cassures ponctuellement assez larges dans les grandes pentes d'altitude à la topographie homogène.\nEn dessous de 2000 m, quelques plaques en neige fraîche sont possibles, mais le manteau neigeux est généralement peu épais et plus humide, et les avalanches restent de petite taille et sont plus difficiles à déclencher.\n\nDéparts spontanés : Au dessus de 2000/2200 m, départs de neige fraîche pendant les chutes de neige de la nuit de samedi à dimanche. Départs en pentes raides, ponctuels ou en plaques au fil des accumulations. Quelques départs linéaires sont également possibles près des crêtes par accumulation de neige fraîche sous l'effet du transport par le vent de secteur sud-ouest, devenant moins probables dimanche après-midi. Avalanches de taille 1 à 2, une rare taille 3 est possible en altitude en un large secteur nord. \nEn dessous de 2000 m, quelques départs en neige humidifiée en pentes raides peuvent se produire pendant les pluies de la nuit, généralement superficiels.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : plutôt déficitaire, en particulier dans les adrets ainsi qu'à basse altitude, même s'il s'est amélioré  à proximité du Haut Verdon notamment.\nDonnées observées : 59 cm à la Nivôse de Restefond à 2550 m, 27 cm au dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : les chutes de neige de vendredi n'ont pas sensiblement changé les limites d'enneigement skiables. On peut chausser les skis vers 1600/1700 m en ubacs sur chemins forestiers, mais il faut monter au-delà de 2100/2200 m en adrets peu pentus. \n\nÉtat de la neige de surface : samedi matin dès 1400 m, une petite couche de neige fraîche est présente. En altitude, la neige fraîche est poudreuse, ou souvent travaillée par le vent près des crêtes. Elle repose sur un ancien manteau neigeux durci par le vent ou croûté, ou bien en vieille neige encore poudreuse dans les ubacs abrités.",
+      "text": "Qualification de l'enneigement : l'enneigement s'est amélioré ce samedi, et devrait retrouver des valeurs proches des normales après les chutes de la nuit de samedi à dimanche.\nDonnées observées : 65 cm à la Nivôse de Restefond à 2550 m, 32 cm au dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : avec la pluie prévue jusqu'à 2000 m ce samedi, les limite skiables ne devraient pas sensiblement évoluer. On peut chausser les skis vers 1600/1700 m en ubacs sur chemins forestiers, mais il faut monter au-delà de 2100/2200 m en adrets peu pentus. \n\nÉtat de la neige de surface : dimanche matin, la neige fraîche est poudreuse en altitude au dessus de 2000/2200 m, ou souvent travaillée par le vent près des crêtes. On peut trouver des accumulation de 30 à 40 cm de neige fraîche tombée depuis jeudi soir. Elle repose sur un ancien manteau neigeux durci par le vent ou croûté, ou bien en vieille neige encore poudreuse dans les ubacs abrités. En dessous de 2000 m, la neige fraîche est plus humide, même si un léger saupoudrage de neige sèche à pu se déposer en fin de nuit.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Reprise des précipitations l'après-midi, s'intensifiant en soirée. Au dessus de 2000 m, 5 à 10 cm dans l'après-midi, 15 à 30 cm d'ici dimanche matin.",
+      "comment": "Précipitations faiblissant en milieu de nuit de samedi à dimanche. Quelques éclaircies le matin, puis couvert avec de nouvelles averses l'après-midi.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-19T06:00:00",
-          "sky": 3,
-          "iso0_m": 1700,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 20
-            },
-            {
-              "dir": "O",
-              "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2026-12-19T12:00:00",
+          "time": "2026-12-20T06:00:00",
           "sky": 81,
-          "iso0_m": 2000,
-          "rain_snow_m": 1400,
+          "iso0_m": 2200,
+          "rain_snow_m": 1700,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "S",
-              "kmh": 25
-            },
-            {
-              "dir": "SO",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-19T18:00:00",
-          "sky": 51,
-          "iso0_m": 2300,
-          "rain_snow_m": 1900,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
               "kmh": 40
             },
             {
@@ -206,45 +172,79 @@
           ]
         },
         {
-          "time": "2026-12-20T00:00:00",
-          "sky": 53,
-          "iso0_m": 2200,
-          "rain_snow_m": 2000,
+          "time": "2026-12-20T12:00:00",
+          "sky": 2,
+          "iso0_m": 1900,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "S",
-              "kmh": 50
+              "kmh": 25
             },
             {
-              "dir": "S",
-              "kmh": 70
+              "dir": "O",
+              "kmh": 45
+            }
+          ]
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "sky": 81,
+          "iso0_m": 1800,
+          "rain_snow_m": 1600,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 20
+            },
+            {
+              "dir": "O",
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2026-12-21T00:00:00",
+          "sky": 3,
+          "iso0_m": 1500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 10
+            },
+            {
+              "dir": "O",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "limits_m": {
-        "north": 1400,
-        "south": 1400
+        "north": 1200,
+        "south": 1200
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 5,
-          "S": 5
-        },
-        {
-          "alt_m": 2000,
-          "N": 35,
+          "N": 10,
           "S": 10
         },
         {
+          "alt_m": 2000,
+          "N": 40,
+          "S": 20
+        },
+        {
           "alt_m": 2500,
-          "N": 70,
-          "S": 40
+          "N": 60,
+          "S": 50
         }
       ],
       "icon_key": "snowpack",
