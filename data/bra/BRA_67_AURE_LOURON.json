@@ -3,15 +3,15 @@
   "massif": "Aure Louron",
   "bulletin": {
     "id": 67,
-    "issued_at": "2026-12-19T16:00:00",
-    "valid_until": "2026-12-20T18:00:00",
+    "issued_at": "2026-12-20T16:00:00",
+    "valid_until": "2026-12-21T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Indice de risque limité évoluant en marqué.",
-      "spontaneous": "en neige récente pendant les chutes.",
+      "comment": "Indice de risque marqué.",
+      "spontaneous": "en neige récente pendant les chutes en pentes raides.",
       "triggered": "plaques dures et friables.",
       "notice": null,
       "vigilance": null,
@@ -24,8 +24,8 @@
           {
             "id": "zone1",
             "loc": null,
-            "risk": 2,
-            "evolution_to": 3,
+            "risk": 3,
+            "evolution_to": null,
             "position": null
           }
         ]
@@ -38,17 +38,17 @@
         },
         "zones": {
           "center": {
-            "text": "2→3",
+            "text": "3",
             "risk": 3,
-            "evolution_to": 3
+            "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "label": "Indice de risque marqué",
-        "comment": "Poursuite des chutes de neige ventées, maintien d'un risque marqué.",
+        "comment": "Chutes de neige faibles à modérées et vent de nord-ouest à nord soutenu favorables au maintien d'un risque \"marqué\" mardi pour les déclenchements provoqués ET les départs spontanés.",
         "trend": "steady"
       }
     },
@@ -71,23 +71,17 @@
       }
     },
     "sat": {
-      "primary": 3,
-      "secondary": 1,
+      "primary": 1,
+      "secondary": 3,
       "labels": {
-        "3": "Couche fragile persistante",
-        "1": "Neige fraîche"
+        "1": "Neige fraîche",
+        "3": "Couche fragile persistante"
       },
-      "icon_key": "sat-3"
+      "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-16",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-17",
           "min_cm": 0,
@@ -108,8 +102,8 @@
         },
         {
           "date": "2026-12-20",
-          "min_cm": 1,
-          "max_cm": 3,
+          "min_cm": 3,
+          "max_cm": 7,
           "rain_mm": 2.0
         },
         {
@@ -117,122 +111,128 @@
           "min_cm": 15,
           "max_cm": 30,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "min_cm": 10,
+          "max_cm": 20,
+          "rain_mm": 2.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 16,
-        "last_48h_max_cm": 33
+        "last_48h_min_cm": 25,
+        "last_48h_max_cm": 50
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "CHUTES DE NEIGE ET VENT SOUTENU.",
-      "text": "CHUTES DE NEIGE ET VENT SOUTENU.\n\nDéclenchements provoqués : en début de journée de dimanche, déclenchements faciles en secteurs nord au-dessus de 2200/2300m, notamment vers les secteurs frontaliers, des plaques peu épaisses formées ces derniers jours, la neige de vendredi et de ce samedi s'étant déposée sur une couche fragile de grains anguleux.\nAu cours de la journée de dimanche, formation de nouvelles plaques sous les chutes de neige ventées attendues, s'épaississant au fil des heures ; plaques friables peu identifiables et épaisses faciles à déclencher dans les secteurs abrités du vent d'ouest à nord-ouest, plaques dures un peu moins épaisses et moins sensibles aux sollicitations d'un skieur ou randonneur dans les secteurs exposés au vent. Avalanches de petite taille en début de journée, prenant de l'ampleur jusqu'à la taille moyenne en fin de journée. Observables : manteau neigeux s'épaississant lentement en matinée, plus rapidement l'après-midi.\n\nDéparts spontanés : départs ponctuels de coulées ou petites avalanches attendues en pentes raides avec les chutes de neige qui se mettent en place ce samedi soir. Se poursuivant ensuite en s'abaissant en altitude, les avalanches, au vu des cumuls attendus, prendront progressivement de l'ampleur, atteignant une taille moyenne en fin de journée de dimanche, localement en départ linéaire (en secteurs déventés principalement). Pas de grande taille attendue car le vent d'ouest à nord-ouest aura compacté et donné de la cohésion à cette neige récente. Observables : travail du vent visible en versants ouest à nord, peu marqué dans les autres secteurs.\n\nAutres : refroidissement accentué par le vent soutenu.",
+      "title": "Chutes de neige un peu plus faibles, toujours ventées.",
+      "text": "Chutes de neige un peu plus faibles, toujours ventées.\n\nDéclenchements provoqués : déclenchements faciles d'avalanches de plaques de taille moyenne qui continuent à se former et s'épaissir ce lundi ; plaques friables peu identifiables et assez épaisses faciles à déclencher dans les secteurs abrités du vent d'ouest à nord-ouest, plaques dures un peu moins épaisses et un peu moins sensibles aux sollicitations d'un skieur ou randonneur dans les secteurs ouest à nord. De plus, dans les secteurs nord frontaliers au-dessus de 2200/2300m, ces nouvelles plaques reposent sur une couche fragile persistante et maintenant enfouie; on peut y déclencher une avalanche de plaque plutôt dure de taille moyenne à très rarement grande. Observables : travail du vent visible en versants ouest à nord, peu marqué dans les autres secteurs.\n\nDéparts spontanés : nombreux départs ponctuels d'avalanches de taille petite à moyenne de neige récente attendues en pentes raides avec les chutes de neige qui se poursuivent. Localement départs linéaires de taille moyenne possibles, surtout en versants à l'abri du vent, en partant d'une accumulation importante constituée au fur et à mesure des chutes en cours depuis samedi. Léger redoux temporaire en fin de journée et soirée de lundi avec un peu de pluie ou de pluie et neige mêlées jusque 1800m, favorisant quelques départs ponctuels de neige humidifiée. Observables : manteau neigeux gagnant en épaisseur, accumulations plus importantes en versants est à sud qu'en versants ouest à nord.\n\nAutres : sensation de froid accentuée par le vent soutenu de nord-ouest.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : toujours déficitaire même si la montagne retrouve un aspect plus hivernal ce dimanche sous les chutes de neige qui s'abaissent en altitude.\n\nLimites d'enneigement : sans grand changement au petit matin, saupoudrage léger sous els limites actuelles. Ces limites s'abaissent au cours de la journée de dimanche pour se situer vers 1100m, sans sous-couche cependant en dessous de 1800m en nord, 2000m en sud.\n\nQualité de la neige : quelques centimètres de neige fraîche au petit matin, sur un sol nu sous 1800m en nord, 2000m en sud, sur de la vieille poudreuse au-dessus. Neige fraîche s'accumulant au cours de la journée, compactée par le vent en versants ouest à nord, un peu plus meuble dans les autres versants.",
+      "text": "Enneigement : encore un peu déficitaire malgré la poursuite des chutes de neige  jusqu'à basse altitude et une montagne ayant retrouvé un aspect hivernal.\n\nLimites d'enneigement skiables : premières traces de neige dès 1100m, épaisseur confortable à partir de 1300/1400m où l'on peut chausser skis et raquettes, mais sous-couche portante encore absente en dessous de 1500m en nord, 1700m en sud.\n\nQualité de la neige : bonne épaisseur de neige récente, travaillée par le vent  en versants ouest à nord, plus meuble dans les autres versants, qui s'épaissit encore au cours de cette journée de lundi. Humidification temporaire en fin d'après-midi et soirée de lundi jusque 1800m avec la remontée de la limite pluie neige, avant nouvelles chutes de neige plus ou moins ventées à basse altitude pour la nuit suivante et la journée de mardi.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Temps hivernal, vent soutenu et désagréble.",
+      "comment": "Relief souvent bouché, chutes de neige plutôt faibles en journée, se renforçant lundi soir. Vent de nord-ouest avec moins de rafales que dimanche.",
       "wind_altitudes_m": [
         1500,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-20T06:00:00",
-          "sky": 80,
-          "iso0_m": 1800,
-          "rain_snow_m": 1400,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 55
-            },
-            {
-              "dir": "O",
-              "kmh": 95
-            }
-          ]
-        },
-        {
-          "time": "2026-12-20T12:00:00",
-          "sky": 61,
-          "iso0_m": 1700,
-          "rain_snow_m": 1400,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 40
-            },
-            {
-              "dir": "NO",
-              "kmh": 80
-            }
-          ]
-        },
-        {
-          "time": "2026-12-20T18:00:00",
-          "sky": 63,
-          "iso0_m": 1500,
-          "rain_snow_m": 1100,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 65
-            },
-            {
-              "dir": "N",
-              "kmh": 95
-            }
-          ]
-        },
-        {
-          "time": "2026-12-21T00:00:00",
-          "sky": 63,
+          "time": "2026-12-21T06:00:00",
+          "sky": 81,
           "iso0_m": 1400,
           "rain_snow_m": 1100,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "N",
-              "kmh": 55
+              "kmh": 35
+            },
+            {
+              "dir": "N",
+              "kmh": 75
+            }
+          ]
+        },
+        {
+          "time": "2026-12-21T12:00:00",
+          "sky": 61,
+          "iso0_m": 1500,
+          "rain_snow_m": 1200,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 25
+            },
+            {
+              "dir": "NO",
+              "kmh": 75
+            }
+          ]
+        },
+        {
+          "time": "2026-12-21T18:00:00",
+          "sky": 61,
+          "iso0_m": 1900,
+          "rain_snow_m": 1600,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 25
             },
             {
               "dir": "NO",
               "kmh": 70
             }
           ]
+        },
+        {
+          "time": "2026-12-22T00:00:00",
+          "sky": 61,
+          "iso0_m": 2000,
+          "rain_snow_m": 1800,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 40
+            },
+            {
+              "dir": "NO",
+              "kmh": 95
+            }
+          ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "limits_m": {
-        "north": 1800,
-        "south": 2000
+        "north": 1300,
+        "south": 1400
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 0,
-          "S": 0
-        },
-        {
-          "alt_m": 2000,
-          "N": 20,
+          "N": 7,
           "S": 5
         },
         {
+          "alt_m": 2000,
+          "N": 30,
+          "S": 15
+        },
+        {
           "alt_m": 2500,
-          "N": 35,
-          "S": 20
+          "N": 45,
+          "S": 30
         }
       ],
       "icon_key": "snowpack",

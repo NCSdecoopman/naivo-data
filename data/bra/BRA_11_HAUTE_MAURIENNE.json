@@ -3,64 +3,59 @@
   "massif": "Haute-Maurienne",
   "bulletin": {
     "id": 11,
-    "issued_at": "2026-12-19T16:00:00",
-    "valid_until": "2026-12-20T18:00:00",
+    "issued_at": "2026-12-20T16:00:00",
+    "valid_until": "2026-12-21T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Indice de risque limité au nord du massif, marqué au sud.",
+      "comment": "Indice de risque marqué à l'ouest du massif, limité à l'est.",
       "spontaneous": "rares pendant l'épisode de vent et les chutes de neige",
-      "triggered": "Nombreuse nouvelles plaques surtout secteur sud du massif",
+      "triggered": "Nombreuses nouvelles plaques plus volumineuses partie ouest du massif",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "north_south",
+        "type": "none",
         "threshold_m": null,
-        "split_axis": "horizontal",
+        "split_axis": null,
         "split_label": null,
         "zones": [
           {
             "id": "zone1",
-            "loc": "S",
-            "risk": 3,
+            "loc": "E",
+            "risk": 2,
             "evolution_to": null,
-            "position": "bottom"
+            "position": null
           },
           {
             "id": "zone2",
-            "loc": "N",
-            "risk": 2,
+            "loc": "W",
+            "risk": 3,
             "evolution_to": null,
-            "position": "top"
+            "position": null
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": "horizontal",
+          "axis": null,
           "label": null
         },
         "zones": {
-          "bottom": {
+          "center": {
             "text": "3",
             "risk": 3,
-            "evolution_to": null
-          },
-          "top": {
-            "text": "2",
-            "risk": 2,
             "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "label": "Indice de risque marqué",
-        "comment": "Temps faiblement neigeux ce lundi avec quelques éclaircies et un vent en baisse. Toutefois les instabilités sont récentes et le risque reste localement marqué (3) avec de nombreuses petites plaques encore en place",
+        "comment": "A l'écart de nouvelles chutes de neige restant plus à l'ouest, poursuite de la stabilisation des plaques en place avec un risque en baisse.",
         "trend": "steady"
       }
     },
@@ -69,9 +64,9 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": true,
-        "S": true,
-        "SW": true,
+        "SE": false,
+        "S": false,
+        "SW": false,
         "W": true,
         "NW": true
       },
@@ -94,12 +89,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-16",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-17",
           "min_cm": 0,
@@ -127,124 +116,130 @@
         {
           "date": "2026-12-21",
           "min_cm": 2,
-          "max_cm": 5,
+          "max_cm": 3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "min_cm": 0,
+          "max_cm": 1,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 7,
-        "last_48h_max_cm": 15
+        "last_48h_min_cm": 2,
+        "last_48h_max_cm": 4
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Vent et chute de neige augmentent les risques",
-      "text": "Vent et chute de neige augmentent les risques\n\nDéclenchements provoqués : secteur Nord (de Montcenis à Bonneval) Au dessus de 1900m plaques à vent,  en formation ce samedi avec le transport en cours. Ces plaques dures se trouvent prés des crêtes mais seront recouverte dimanche par la neige fraiche de la nuit de samedi à dimanche et seront donc moins faciles à déceler. Taille 2 \nSecteur Sud (la Norma / Valfréjus)  Plaques à vent comme précédemment mais avec aussi de nombreuse plaques friables dans la neige fraiche attendue en plus forte quantité sur ce secteur (30 localement 40 cm) Ces nouvelles plaques seront localement bien réactives et souvent piégeuses car d'aspect poudreux. Le manteau va rester très hétérogène avec quelques instabilités possibles un peu dans toutes les orientations, les indices observables seront de bons alliés : transport de neige en cours, neige soudainement ferme dans un secteur plutôt poudreux, neige dense qui surmonte une couche bien plus molle (décelable au bâton). Cassures parfois assez épaisses lorsque le terrain favorise les accumulations, mais plaques peu larges : avalanches petites à rarement moyennes  (Taille 1 à 2) \nAu dessus de 2500m en Nord et Est ces plaques peuvent réactiver une couche fragile persistante enfouie dans le manteau en donnant alors en cascade de rares plaques plus larges et plus volumineuses qui pourraient atteindre la taille 3 \n\nDéparts spontanés :\n- de rares ruptures de plaques spontanées vont se produire dans les pentes qui chargent sous le vent et pendant la chute de neige de la nuit. Taille 1 à 2",
+      "title": "Vent et chute de neige maintiennent les risques",
+      "text": "Vent et chute de neige maintiennent les risques\n\nDéclenchements provoqués : \nsecteur Est (de Montcenis à Bonneval) plaques à vent proches des crêtes et plaques friables d'aspect poudreux plus bas dans les pentes. Encore assez faciles à déclencher ce lundi, elles n'entrainent que la neige fraiche et restent peu profonde et souvent peu larges donc de taille 1 à rarement 2.    formées ce samedi . Ces plaques dures se trouvent prés des crêtes mais sont maintenant recouverte dimanche par la neige fraiche de la nuit de samedi à dimanche et seront donc moins faciles à déceler..  Taille 2 \nSecteur Ouest  (la Norma / Valfréjus)  Plaques à vent comme précédemment mais avec aussi de nombreuse plaques friables dans la neige fraiche tombé en plus grosse quantité  avec 30/40cm observé à Valfréjus. Dans ce secteur du massifs  les plaques sont bien plus volumineuses (taille 2 à 3) avec en plus des départs en cascade qui peuvent aller chercher des couches fragiles enfouies en Est, Nord et Ouest (cassure déclenchée par skieur jusqu'à 1m50 signalé par nos pisteurs ce dimanche ) Ces  plaques seront localement encore assez  réactives ce lundi et souvent piégeuses car d'aspect poudreux. Les indices observables seront de bons alliés : transport de neige en cours, neige soudainement ferme dans un secteur plutôt poudreux, neige dense qui surmonte une couche bien plus molle (décelable au bâton).\n\n\nDéparts spontanés :\n- de rares ruptures de plaques spontanées vont se produire dans les pentes qui chargent sous le vent qui se lève de nouveau en cours de journée surtout sur la crête frontière Italienne.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : globalement correct pour la saison à toutes altitudes.\n\nLimite skiable : dès 1500/1600m pour trouver un enneigement faible mais continu. 1800 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : Neige souvent très soufflée secteur Bonneval-Montcenis avec une fine couche de poudre par dessus par endroit  et plus poudreux/profond  ce dimanche sur le sud du massif  avec de la fraiche plus ou moins cartonnée par le vent suivant altitude et versant reposant sur un fond dur.",
+      "text": "Enneigement : globalement correct pour la saison à toutes altitudes.\n\nLimite skiable : dès 1400m pour trouver un enneigement faible mais continu. 1700 m pour trouver une épaisseur conséquente . \n \nQualité de la neige : Neige poudreuse  plus ou moins cartonnée par le vent suivant altitude et versant",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Coup de vent puis chute de neige intense mais courte dans la nuit. Eclaircies dimanche matin puis couvert pour le reste de la journée.",
+      "comment": "Bouché avec faibles chute nuit et matinée, éclaircies de retour en cours d'après midi avec de nouveau du vent fort sur crête frontière",
       "wind_altitudes_m": [
         2500,
         3500
       ],
       "periods": [
         {
-          "time": "2026-12-20T06:00:00",
-          "sky": 61,
-          "iso0_m": 2100,
-          "rain_snow_m": 1700,
+          "time": "2026-12-21T06:00:00",
+          "sky": 80,
+          "iso0_m": 1500,
+          "rain_snow_m": 1200,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "S",
-              "kmh": 35
-            },
-            {
-              "dir": "S",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-20T12:00:00",
-          "sky": 1,
-          "iso0_m": 1900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
+              "dir": "NO",
               "kmh": 20
             },
             {
-              "dir": "SO",
-              "kmh": 35
-            }
-          ]
-        },
-        {
-          "time": "2026-12-20T18:00:00",
-          "sky": 2,
-          "iso0_m": 1900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
-              "kmh": 20
-            },
-            {
-              "dir": "SO",
+              "dir": "NO",
               "kmh": 30
             }
           ]
         },
         {
-          "time": "2026-12-21T00:00:00",
-          "sky": 3,
-          "iso0_m": 1600,
+          "time": "2026-12-21T12:00:00",
+          "sky": 61,
+          "iso0_m": 1400,
+          "rain_snow_m": 1000,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 30
+            },
+            {
+              "dir": "NO",
+              "kmh": 45
+            }
+          ]
+        },
+        {
+          "time": "2026-12-21T18:00:00",
+          "sky": 2,
+          "iso0_m": 1500,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "NO",
-              "kmh": 15
+              "kmh": 25
+            },
+            {
+              "dir": "N",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-22T00:00:00",
+          "sky": 2,
+          "iso0_m": 1700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 10
             },
             {
               "dir": "O",
-              "kmh": 20
+              "kmh": 15
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "limits_m": {
         "north": 1300,
-        "south": 1600
+        "south": 1500
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 15,
-          "S": 0
+          "N": 20,
+          "S": 5
         },
         {
           "alt_m": 2000,
-          "N": 50,
-          "S": 30
+          "N": 60,
+          "S": 40
         },
         {
           "alt_m": 2500,
-          "N": 90,
-          "S": 60
+          "N": 100,
+          "S": 70
         }
       ],
       "icon_key": "snowpack",
