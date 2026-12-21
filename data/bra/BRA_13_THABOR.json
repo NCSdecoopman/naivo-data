@@ -3,16 +3,16 @@
   "massif": "Thabor",
   "bulletin": {
     "id": 13,
-    "issued_at": "2026-12-20T16:00:00",
-    "valid_until": "2026-12-21T18:00:00",
+    "issued_at": "2026-12-21T16:00:00",
+    "valid_until": "2026-12-22T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
       "comment": "Indice de risque marqué.",
-      "spontaneous": "quelques départs ponctuels ou en plaque en neige sèche",
-      "triggered": "nombreuses structures de plaque, faciles à déclencher",
+      "spontaneous": "peu probables.",
+      "triggered": "nombreuses structures de plaque faciles à déclencher.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "label": "Indice de risque marqué",
-        "comment": "Maintien d'un risque marqué avec des plaques encore faciles à déclencher.",
+        "comment": "Des instabilités sont encore en place et faciles à déclencher. Maintien d'un indice de risque marqué.",
         "trend": "steady"
       }
     },
@@ -83,12 +83,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-17",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-18",
           "min_cm": 5,
           "max_cm": 10,
@@ -115,105 +109,111 @@
         {
           "date": "2026-12-22",
           "min_cm": 0,
-          "max_cm": 3,
+          "max_cm": 1,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "min_cm": 1,
+          "max_cm": 5,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 5,
-        "last_48h_max_cm": 18
+        "last_48h_min_cm": 1,
+        "last_48h_max_cm": 6
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "INSTABILITÉ MARQUÉE DANS LA NEIGE FRAICHE",
-      "text": "INSTABILITÉ MARQUÉE DANS LA NEIGE FRAICHE\n\nDéclenchements provoqués : nombreuses structures de plaque dans la neige fraîche en toute orientation, même loin des crêtes et ruptures de pente. Instabilités faciles à déclencher, parfois à distance. Elles peuvent être d’aspect poudreux ou durcies par le vent. Taille petite à moyenne, voire grande dans une pente bien chargée. Observables : activité avalancheuse récente, hauteur de neige fraîche, accumulations de neige, fissures devant les skis, woumfs. Facteur aggravant : dans les versants ombragés d’altitude (ouest / nord / est) correspondant aux pentes possiblement les plus chargées, une couche de neige sans cohésion (couche fragile persistante) peut être enfouie et facilite d’autant plus le déclenchement.\n\nDéparts spontanés : quelques possibles départs en neige fraiche en pentes raides. Départs ponctuels ou linéaires, possibles en toute orientation. Taille petite à moyenne, plus rarement en altitude grande dans une pente chargée. En effet, ces départs spontanés peuvent être occasionnés par les nouvelles chutes qui perdurent dimanche soir et nuit de dimanche à lundi, le transport par le vent en altitude ou les éclaircies lundi.",
+      "title": "INSTABILITÉ MARQUÉE DANS LA NEIGE RÉCENTE",
+      "text": "INSTABILITÉ MARQUÉE DANS LA NEIGE RÉCENTE\n\nDéclenchements provoqués : de nombreuses instabilités sont en place dans la neige récente, formées par les récentes chutes de neige et le vent. Elles sont potentiellement présentes en toute orientation, mais plus nombreuses et faciles à déclencher (même à distance) dans les orientations ouest, nord et est. En effet, dans ces orientations, la neige récente repose souvent sur une couche de neige sans cohésion (couche fragile persistante) qui facilite d'autant plus le déclenchement. Elles peuvent être d'aspect poudreux ou durcies par le vent. Elles engendrent des avalanches de taille petite à moyenne (taille 1 à 2) la plupart du temps, mais une avalanche de grande taille (taille 3) n'est pas exclue dans une pente chargée. \nObservables : activité avalancheuse récente, hauteur de neige fraîche, accumulations de neige, fissures devant les skis, woumfs.\n\nDéparts spontanés : peu probables ou très rares départs en pentes raides lors d'une averse de neige en journée. Avalanches de taille petite (taille 1).",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : correct. \nDonnées observées : vers 2500 m, 92 cm de neige totale dans le vallon du Chardonnet, et 82 cm à la Nivôse du Galibier.\n\nLimite de l'enneigement skiable :  on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface : neige fraiche en quantité, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
+      "text": "Qualification de l'enneigement : correct. \nDonnées observées : vers 2500 m, 92 cm de neige totale dans le vallon du Chardonnet, et 77 cm à la Nivôse du Galibier.\n\nLimite de l'enneigement skiable :  on peut chausser vers 1300/1400 m, mais il faut monter vers 1600/1700 m pour pouvoir skier en ubacs, et vers 2100 m en adrets. \n\nÉtat de la neige de surface : neige fraiche en quantité, en ubacs reposant sur un fond dur ou des zones en vieille poudreuse enfouie, en adrets sur de la neige croûtée.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Dégradé nord/sud. Plus nuageux vers le Thabor avec un peu de neige, belles éclaircies au sud. Vent sensible. Froid",
+      "comment": "Ciel nuageux avec des faibles chutes de neige au fil de la journée, plus importantes en bordure de la Savoie. Possible jour blanc.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-21T06:00:00",
+          "time": "2026-12-22T06:00:00",
           "sky": 61,
-          "iso0_m": 1300,
-          "rain_snow_m": 1200,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 20
-            },
-            {
-              "dir": "NO",
-              "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2026-12-21T12:00:00",
-          "sky": 81,
-          "iso0_m": 1300,
-          "rain_snow_m": 1200,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 30
-            },
-            {
-              "dir": "NO",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-21T18:00:00",
-          "sky": 81,
-          "iso0_m": 1400,
-          "rain_snow_m": 1200,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 30
-            },
-            {
-              "dir": "NO",
-              "kmh": 35
-            }
-          ]
-        },
-        {
-          "time": "2026-12-22T00:00:00",
-          "sky": 2,
           "iso0_m": 1700,
-          "rain_snow_m": null,
+          "rain_snow_m": 900,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
+              "dir": "S",
               "kmh": 10
             },
             {
-              "dir": "O",
+              "dir": "NO",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-22T12:00:00",
+          "sky": 61,
+          "iso0_m": 1400,
+          "rain_snow_m": 900,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 10
+            },
+            {
+              "dir": "S",
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-22T18:00:00",
+          "sky": 61,
+          "iso0_m": 1400,
+          "rain_snow_m": 1000,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 15
+            },
+            {
+              "dir": "N",
               "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-23T00:00:00",
+          "sky": 61,
+          "iso0_m": 1400,
+          "rain_snow_m": 1000,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 15
+            },
+            {
+              "dir": "NE",
+              "kmh": 15
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "limits_m": {
         "north": 1200,
         "south": 1200
@@ -226,13 +226,13 @@
         },
         {
           "alt_m": 2000,
-          "N": 65,
-          "S": 40
+          "N": 75,
+          "S": 50
         },
         {
           "alt_m": 2500,
-          "N": 100,
-          "S": 70
+          "N": 110,
+          "S": 80
         }
       ],
       "icon_key": "snowpack",

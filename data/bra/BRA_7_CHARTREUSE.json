@@ -3,53 +3,65 @@
   "massif": "Chartreuse",
   "bulletin": {
     "id": 7,
-    "issued_at": "2026-12-20T16:00:00",
-    "valid_until": "2026-12-21T18:00:00",
+    "issued_at": "2026-12-21T16:00:00",
+    "valid_until": "2026-12-22T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Indice de risque limité.",
-      "spontaneous": "Nombreux départs de petites tailles possibles, rarement moyennes dans les secteurs froids d'altitude.",
-      "triggered": "Formation de nouvelles plaques à vent",
+      "max_level": 3,
+      "comment": "Au-dessus de 1700m indice de risque marqué, plus bas indice limité.",
+      "spontaneous": "Durant les plus fortes chutes de neige (mardi matin surtout), nombreuses avalanches poudreuses possibles, (de taille moyenne) parfois une cassure vers les sommets...",
+      "triggered": "Plaques poudreuses assez réactives à l'abord des crêtes, parfois dès les sorties de forêts : Vent de Sud-Sud-Ouest en fin de nuit de lundi/mardi, puis de Nord mardi après-midi.",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "none",
-        "threshold_m": null,
-        "split_axis": null,
-        "split_label": null,
+        "type": "altitude",
+        "threshold_m": 1700,
+        "split_axis": "horizontal",
+        "split_label": "1700m",
         "zones": [
           {
             "id": "zone1",
-            "loc": null,
+            "loc": "<1700",
             "risk": 2,
             "evolution_to": null,
-            "position": null
+            "position": "bottom"
+          },
+          {
+            "id": "zone2",
+            "loc": ">1700",
+            "risk": 3,
+            "evolution_to": null,
+            "position": "top"
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": null,
-          "label": null
+          "axis": "horizontal",
+          "label": "1700m"
         },
         "zones": {
-          "center": {
+          "bottom": {
             "text": "2",
             "risk": 2,
+            "evolution_to": null
+          },
+          "top": {
+            "text": "3",
+            "risk": 3,
             "evolution_to": null
           }
         }
       },
       "j2": {
-        "max_level": 3,
-        "date": "2026-12-22",
-        "label": "Indice de risque marqué",
-        "comment": "Risque sans évolution avec de nouvelles chutes de neige prévues.",
-        "trend": "up"
+        "max_level": 2,
+        "date": "2026-12-23",
+        "label": "Indice de risque limité",
+        "comment": "Mercredi, risque d'avalanches en légère baisse. Plus rares plaques (sommitales) sous le vent de Nord, au soleil des coulées/avalanches spontanées de neige récente...",
+        "trend": "down"
       }
     },
     "dangerous_aspects": {
@@ -57,13 +69,13 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": false,
-        "S": false,
-        "SW": false,
+        "SE": true,
+        "S": true,
+        "SW": true,
         "W": true,
         "NW": true
       },
-      "comment": "neige ventée",
+      "comment": "Au dessus forets",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_7_CHARTREUSE_rose-pentes.png",
@@ -72,22 +84,15 @@
     },
     "sat": {
       "primary": 1,
-      "secondary": 2,
+      "secondary": null,
       "labels": {
-        "1": "Neige fraîche",
-        "2": "Neige ventée"
+        "1": "Neige fraîche"
       },
       "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-17",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-18",
           "min_cm": 0,
@@ -105,110 +110,115 @@
         },
         {
           "date": "2026-12-21",
-          "min_cm": 15,
-          "max_cm": 20
+          "min_cm": 20,
+          "max_cm": 30
         },
         {
           "date": "2026-12-22",
-          "min_cm": 10,
-          "max_cm": 15
+          "min_cm": 5,
+          "max_cm": 10
+        },
+        {
+          "date": "2026-12-23",
+          "min_cm": 15,
+          "max_cm": 25
         }
       ],
       "totals": {
-        "last_48h_min_cm": 25,
+        "last_48h_min_cm": 20,
         "last_48h_max_cm": 35
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "NOUVELLE COUCHE DE NEIGE FRAICHE",
-      "text": "NOUVELLE COUCHE DE NEIGE FRAICHE\n\nLundi matin, 20/30 cm de neige fraîche possibles au-dessus de 1200/1300m sur la Chartreuse. Formations de nouvelles instabilités dans la neige récente.\n\nDéparts spontanés : En journée de lundi, présence d'une couche de neige soufflée en altitude parfois épaisse. Des départs spontanés de petites tailles ont lieu, possiblement une taille moyenne , notamment dans les secteurs d'altitude où les cumuls des dernières 48h peuvent dépasser 30/40cm.\n\nDéclenchements provoqués : Risque en augmentation après la nouvelle perturbation de cette nuit, de nouvelles plaques à vent présentes en tous versants au-dessus de 1400/1600m. \nElles sont facilement déclenchables mais restent de tailles limitées, présentes également à distance des crêtes et des cols.",
+      "title": "RISQUE DE PLAQUES FRIABLES PRES DES CRETES, DES MODESTE ALTITUDE...",
+      "text": "RISQUE DE PLAQUES FRIABLES PRES DES CRETES, DES MODESTE ALTITUDE...\n\nDes départs spontanés, et vers les crêtes un risque accidentel de plaques poudreuses, parfois dès modeste altitude.\nMardi du vent à l'aube, puis en matinée des chutes de neige assez fortes et froides, sans vent : 20/30 cm supplémentaires en peu de temps. L'après-midi vent de Nord vers les crêtes. \n\nDéparts spontanés :  Activité temporairement marquée au fil des intempéries.\nEn fin de nuit de lundi à mardi, sous le vent de Sud-Sud-Ouest, risque de cassure spontanée de plaque à l'abord des crêtes et sommets.\nMardi lors des chutes de neige assez fortes (le matin et sur l'Ouest du massif notamment) : Départs poudreux probables de taille moyenne, voire grande (localement 60 voire 80 cm de neige récente). Atténuation possible mardi en cours d'après-midi\n\nDéclenchements provoqués : Le matin risque difficile à déceler avec des chutes de neige poudreuses et peu ventées. Mais à l'aube le vent de SSW a pu créer des plaques friables réactives à l'abord des cols/crêtes, dès modeste altitude, sensible au passage d'une personne.\nMardi après-midi le vent de Nord peut souffler l'importante quantité de neige fraîche récente, également dès modeste altitude. Cassures potentielles assez conséquentes, parfois juste au dessus des forêts (neige froide facile à transporter)..\nIndices observables (surtout l'après-midi) : Chasse neige en cours, fissures sous les skis...",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  L'enneigement devient correct dès 1400/1500m et va nettement s'améliorer dans les prochains jours. Hautes crêtes et zones sommitales souvent dégarnies par le vent.\n\nDemain, lundi, de nouveaux cumuls de neige fraiche viennent améliorer cela dès 1300/1400m\nLimites skiables : Vers 1400/1500m, en baisse pour les prochains jours.\n\nQualité de la neige :  Couche de neige fraiche jusqu'à 20/30cm possible, souvent ventée vers les sommets. Formations de congères/plaques en altitude...",
+      "text": "Qualification de l'enneigement :  L'enneigement s'améliore à basses altitudes notamment en prairies/pistes forestières (guère de sous-couche plus bas que 1500m, et sous les sapins). Couvert plus irrégulier à l'abord des sommets entre congères et zones plus dégarnies...\nLimites skiables : Vers 1000/1300m (neige présente plus bas en Ouest Chartreuse )\n\nQualité de la neige :  Fraîche poudreuse dès 1200/1400m, épaisse dans les combes.\nPuis plus ventée l'après-midi vers les crêtes et sommets...",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Journée mitigée avec des précipitations, surtout la nuit puis plus faibles en cours de journée.",
+      "comment": "Vent temporaire SSW. Front neigeux actif mardi (notamment le matin en Ouest Chartreuse): 20/30 cm poudreux en peu de temps. Vent de Nord ensuite",
       "wind_altitudes_m": [
         1500,
         2000
       ],
       "periods": [
         {
-          "time": "2026-12-21T06:00:00",
-          "sky": 80,
+          "time": "2026-12-22T06:00:00",
+          "sky": 61,
           "iso0_m": 1400,
           "rain_snow_m": 1100,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "O",
-              "kmh": 15
+              "dir": "S",
+              "kmh": 35
             },
             {
-              "dir": "NO",
+              "dir": "S",
+              "kmh": 45
+            }
+          ]
+        },
+        {
+          "time": "2026-12-22T12:00:00",
+          "sky": 63,
+          "iso0_m": 1200,
+          "rain_snow_m": 800,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 20
+            },
+            {
+              "dir": "N",
               "kmh": 30
             }
           ]
         },
         {
-          "time": "2026-12-21T12:00:00",
+          "time": "2026-12-22T18:00:00",
           "sky": 63,
           "iso0_m": 1200,
           "rain_snow_m": 900,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
-              "kmh": 10
+              "dir": "Vrb",
+              "kmh": 30
             },
             {
-              "dir": "NO",
-              "kmh": 25
+              "dir": "N",
+              "kmh": 40
             }
           ]
         },
         {
-          "time": "2026-12-21T18:00:00",
-          "sky": 80,
+          "time": "2026-12-23T00:00:00",
+          "sky": 61,
           "iso0_m": 1300,
           "rain_snow_m": 1000,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "N",
-              "kmh": 5
+              "kmh": 35
             },
             {
-              "dir": "NO",
-              "kmh": 10
-            }
-          ]
-        },
-        {
-          "time": "2026-12-22T00:00:00",
-          "sky": 61,
-          "iso0_m": 1500,
-          "rain_snow_m": 1000,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "S",
-              "kmh": 10
-            },
-            {
-              "dir": "SO",
-              "kmh": 15
+              "dir": "N",
+              "kmh": 40
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "limits_m": {
         "north": 1200,
         "south": 1200

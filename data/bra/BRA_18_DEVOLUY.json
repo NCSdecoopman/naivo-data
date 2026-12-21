@@ -3,53 +3,41 @@
   "massif": "Devoluy",
   "bulletin": {
     "id": 18,
-    "issued_at": "2026-12-20T16:00:00",
-    "valid_until": "2026-12-21T18:00:00",
+    "issued_at": "2026-12-21T16:00:00",
+    "valid_until": "2026-12-22T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Au-dessus de 2000m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "quelques départs ponctuels ou en plaque en neige sèche",
-      "triggered": "structures de plaque, plus nombreuses en altitude, faciles à déclencher",
+      "comment": "Indice de risque marqué.",
+      "spontaneous": "quelques départs en pentes raides au cours des chutes le matin.",
+      "triggered": "nombreuses structures de plaque en place et en formation, faciles à déclencher.",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "altitude",
-        "threshold_m": 2000,
-        "split_axis": "horizontal",
-        "split_label": "2000m",
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2000",
-            "risk": 2,
-            "evolution_to": null,
-            "position": "bottom"
-          },
-          {
-            "id": "zone2",
-            "loc": ">2000",
+            "loc": null,
             "risk": 3,
             "evolution_to": null,
-            "position": "top"
+            "position": null
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": "horizontal",
-          "label": "2000m"
+          "axis": null,
+          "label": null
         },
         "zones": {
-          "bottom": {
-            "text": "2",
-            "risk": 2,
-            "evolution_to": null
-          },
-          "top": {
+          "center": {
             "text": "3",
             "risk": 3,
             "evolution_to": null
@@ -58,9 +46,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "label": "Indice de risque marqué",
-        "comment": "Maintien d'un risque marqué en altitude avec des plaques encore faciles à déclencher.",
+        "comment": "Des instabilités sont encore en place et faciles à déclencher. Maintien d'un indice de risque marqué.",
         "trend": "steady"
       }
     },
@@ -95,12 +83,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-17",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-18",
           "min_cm": 3,
           "max_cm": 5,
@@ -126,20 +108,26 @@
         },
         {
           "date": "2026-12-22",
-          "min_cm": 0,
+          "min_cm": 2,
           "max_cm": 5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "min_cm": 10,
+          "max_cm": 15,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 5,
-        "last_48h_max_cm": 15
+        "last_48h_min_cm": 12,
+        "last_48h_max_cm": 20
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "INSTABILITÉ MARQUÉE EN ALTITUDE DANS LA NEIGE FRAICHE",
-      "text": "INSTABILITÉ MARQUÉE EN ALTITUDE DANS LA NEIGE FRAICHE\n\nDéclenchements provoqués : structures de plaque dans la neige fraîche en toute orientation, plus nombreuses et épaisses dès 2000 m environ, même loin des crêtes et ruptures de pente. Instabilités faciles à déclencher. Elles peuvent être d’aspect poudreux ou durcies par le vent. Taille petite à moyenne, voire grande dans une pente bien chargée. Observables : activité avalancheuse récente, hauteur de neige fraîche, accumulations de neige, fissures devant les skis, woumfs. Facteur aggravant : dans les versants ombragés d’altitude (ouest / nord / est) correspondant aux pentes possiblement les plus chargées, une couche de neige sans cohésion (couche fragile persistante) peut être enfouie en haute altitude et facilite d’autant plus le déclenchement.\n\nDéparts spontanés : quelques possibles départs en neige fraiche en pentes raides. Départs ponctuels ou linéaires, possibles en toute orientation. Taille petite à moyenne, plus rarement en altitude grande dans une pente bien chargée. En effet, ces départs spontanés peuvent être occasionnés par les nouvelles chutes qui perdurent dimanche soir et nuit de dimanche à lundi, le transport par le vent en altitude ou les éclaircies lundi.",
+      "title": "INSTABILITÉ MARQUÉE DANS LA NEIGE FRAÎCHE",
+      "text": "INSTABILITÉ MARQUÉE DANS LA NEIGE FRAÎCHE\n\nDéclenchements provoqués : de nombreuses instabilités sont en place ou en formation avec les chutes de neige le matin. Elles sont potentiellement présentes en toute orientation, mais plus nombreuses et faciles à déclencher (même à distance) dans les orientations ouest, nord et est. En effet, dans ces orientations, la neige récente repose souvent sur une couche de neige sans cohésion (couche fragile persistante) qui facilite d'autant plus le déclenchement. Elles peuvent être d'aspect poudreux ou durcies par le vent. Elles engendrent des avalanches de taille petite à moyenne (taille 1 à 2) la plupart du temps, mais une avalanche de grande taille (taille 3) n'est pas exclue dans une pente chargée. \nObservables : activité avalancheuse récente, hauteur de neige fraîche, accumulations de neige, fissures devant les skis, woumfs.\n\nDéparts spontanés : quelques possibles départs en neige fraiche en pentes raides lors des chutes de neige modérées le matin. Avalanches de taille petite à moyenne (taille 1 à 2).",
       "sections": null,
       "icon_key": "stability"
     },
@@ -148,84 +136,84 @@
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Dégradé nord/sud. Plus nuageux vers l'Isère avec un peu de neige, belles éclaircies au sud. Vent sensible. Froid",
+      "comment": "Chutes de neige modérées le matin jusqu'à basse altitude (10/20 cm). Ciel nuageux en journée avec quelques flocons. Jour blanc.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-21T06:00:00",
-          "sky": 61,
-          "iso0_m": 1200,
-          "rain_snow_m": 1000,
+          "time": "2026-12-22T06:00:00",
+          "sky": 80,
+          "iso0_m": 1400,
+          "rain_snow_m": 700,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 30
+              "dir": "SE",
+              "kmh": 15
             },
             {
               "dir": "NO",
-              "kmh": 40
+              "kmh": 20
             }
           ]
         },
         {
-          "time": "2026-12-21T12:00:00",
-          "sky": 81,
-          "iso0_m": 1200,
-          "rain_snow_m": 1000,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 45
-            },
-            {
-              "dir": "N",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-21T18:00:00",
-          "sky": 81,
+          "time": "2026-12-22T12:00:00",
+          "sky": 63,
           "iso0_m": 1300,
-          "rain_snow_m": 1100,
+          "rain_snow_m": 900,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 40
+              "dir": "NO",
+              "kmh": 10
             },
             {
               "dir": "N",
-              "kmh": 60
+              "kmh": 25
             }
           ]
         },
         {
-          "time": "2026-12-22T00:00:00",
-          "sky": 6,
-          "iso0_m": 1600,
-          "rain_snow_m": null,
+          "time": "2026-12-22T18:00:00",
+          "sky": 61,
+          "iso0_m": 1400,
+          "rain_snow_m": 900,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
+              "dir": "NE",
               "kmh": 20
             },
             {
-              "dir": "NO",
-              "kmh": 30
+              "dir": "NE",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-23T00:00:00",
+          "sky": 61,
+          "iso0_m": 1600,
+          "rain_snow_m": 900,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 20
+            },
+            {
+              "dir": "SE",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "limits_m": {
         "north": 1400,
         "south": 1400
@@ -238,13 +226,13 @@
         },
         {
           "alt_m": 2000,
-          "N": 65,
-          "S": 30
+          "N": 75,
+          "S": 40
         },
         {
           "alt_m": 2500,
-          "N": 110,
-          "S": 85
+          "N": 120,
+          "S": 95
         }
       ],
       "icon_key": "snowpack",

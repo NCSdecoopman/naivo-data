@@ -3,34 +3,34 @@
   "massif": "Beaufortain",
   "bulletin": {
     "id": 5,
-    "issued_at": "2026-12-20T16:00:00",
-    "valid_until": "2026-12-21T18:00:00",
+    "issued_at": "2026-12-21T17:00:00",
+    "valid_until": "2026-12-22T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Au-dessus de 1900m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "Rares petites de fraiche dans les faces et couloirs les plus raides",
-      "triggered": "Nombreuses plaques poudreuses au dessus de 1900m, avec le facteur aggravant des couches fragiles persistantes  activables dans quelques pentes d'un large secteur Nord.",
+      "comment": "Au-dessus de 1800m indice de risque marqué, plus bas indice limité.",
+      "spontaneous": "rares départs dans les pentes raides.",
+      "triggered": "nombreuses plaques poudreuses, reposant parfois sur de couches fragiles persistantes dans quelques pentes d'un large secteur Nord.",
       "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 1900,
+        "threshold_m": 1800,
         "split_axis": "horizontal",
-        "split_label": "1900m",
+        "split_label": "1800m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<1900",
+            "loc": "<1800",
             "risk": 2,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">1900",
+            "loc": ">1800",
             "risk": 3,
             "evolution_to": null,
             "position": "top"
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "1900m"
+          "label": "1800m"
         },
         "zones": {
           "bottom": {
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "label": "Indice de risque marqué",
-        "comment": "Encore bouché avec de faibles chutes de neige en journée, le risque accidentel de déclencher une plaque baisse dans la neige fraiche mais se maintient encore en ce qui concerne les couches fragiles persistantes.",
+        "comment": "Risque stable, temps calme, début de stabilisation.",
         "trend": "steady"
       }
     },
@@ -95,12 +95,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-17",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-18",
           "min_cm": 0,
           "max_cm": 0,
@@ -120,45 +114,51 @@
         },
         {
           "date": "2026-12-21",
-          "min_cm": 5,
-          "max_cm": 10,
+          "min_cm": 15,
+          "max_cm": 20,
           "rain_mm": 0.0
         },
         {
           "date": "2026-12-22",
-          "min_cm": 5,
-          "max_cm": 10,
+          "min_cm": 7,
+          "max_cm": 15,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "min_cm": 0,
+          "max_cm": 0,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 10,
-        "last_48h_max_cm": 20
+        "last_48h_min_cm": 7,
+        "last_48h_max_cm": 15
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Manteau rendu instable par les chutes de neige récentes",
-      "text": "Manteau rendu instable par les chutes de neige récentes\n\nDéclenchements provoqués : Nombreuses plaques friables encore en place  dans la neige fraiche, suite aux chutes récentes et à venir. Présentes en tous versants plutôt au dessus de 1900m elles ne concernent que l'épaisseur de neige tombée depuis samedi soir et donnent des tailles 1 à 2.  Elles sont en cours de stabilisation mais resteront localement encore sensible ce lundi à la moindre surcharge. \nEn versant Est, Nord,  et Ouest ces plaques reposent par endroit sur des sous couches fragiles persistantes en faces planes,  les cassures sont alors plus épaisses mais surtout plus étendues en largeur . Taille 2 en générale mais certaines peuvent atteindre la Taille 3 . A noter qu'elles se situent le plus souvent loin des crêtes (trop soufflées ces derniers temps pour garder des  couches fragiles) mais plutôt en milieux de pente et sont de plus souvent bien cachées par les derniers cm tombés sans vent. Attention, elles sont donc piégeuses, certes  plus rares à déclencher que les petites plaques dans la neige fraiche mais ça peut partir bien plus gros. Déclenchement à distance possible.    \nDéparts spontanés :  Au vu des faibles chutes attendues ils vont se limiter à de rares et petites avalanches de poudreuse pendant les chutes attendues dans les faces et couloirs les plus raides, taille 1.",
+      "title": "Couche récente légère et instable.",
+      "text": "Couche récente légère et instable.\n\nDéclenchements provoqués : Nombreuses plaques friables cachées dans la neige fraiche, suite aux chutes récentes (encore en cours ce mardi), et aux variations de vent. Présentes en tous versants plutôt au dessus de 1800 m elles ne concernent que l'épaisseur de neige tombée depuis samedi soir et donnent des tailles 1 à 2. Elles sont encore sensibles ce mardi, car le vent et les chutes ralentissent leur stabilisation.\nEn versant Est, Nord, et Ouest, ces plaques reposent par endroit sur des couches fragiles persistantes en faces planes (aspect sucre/sel). Leur déclenchement est moins probable que les premières, mais les cassures sont plus épaisses et plus larges. Taille 2, rarement taille 3. Elles se situent le plus souvent loin des crêtes (trop soufflées ces derniers temps). Déclenchement à distance possible. \n\nDéparts spontanés : possibles surtout en fin de nuit de lundi à mardi avec le renforcement relatif et temporaire du vent de Sud-Ouest, puis dans une moindre mesure pendant les chutes et au gré des variations de vent. Essentiellement des petites avalanches (taille 1) de poudreuse dans les pentes très raides.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : excédentaire et excellent pour la saison, sauf au plus  basse altitude.\n\nLimite skiable  : en Nord dès 1200 m au cœur du massif, plutôt 1300/1400 m en terrain herbeux du coté sud du massif (côté Tarentaise). En sud 1500m pour attraper le sous couche  mais avec de la fraiche dès 1200m mais en trop faible quantité pour chausser sereinement  \n \nQualité de la neige lundi:\nSaupoudrage de neige fraiche sur neige fraiche humide sous 1600m. Au dessus poudreuse froide et assez profonde à l'abri du vent, poudreuse plus dense dans les secteurs ventés.  Cette fraiche reposant le plus souvent sur une neige dure: crouté ou durcie par le vent, il faudra savoir faire la différence pour juger du risque encouru",
+      "text": "Enneigement : excédentaire et excellent pour la saison, sauf aux plus basses altitude.\n\nLimites skiables : en Nord dès 1200 m au cœur du massif, plutôt 1300/1400 m en terrain herbeux du coté Sud du massif (côté Tarentaise). En Sud, 1500 m pour avoir une sous couche, malgré la présence de neige fraiche bien plus bas (trop peu pour skier).\n \nQualité de la neige : Saupoudrage de neige fraiche humide dès 800/900 m. Au-dessus de 1400 m, poudreuse froide et légère (que le vent transporte facilement), profonde à l'abri du vent, et plus dense dans les secteurs ventés.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Relief bouché une grande partie de la journée, faible chute de neige. Amélioration l'après midi avec fin des chutes et retour d'éclaircies en toute fin de journée",
+      "comment": "Chutes de neige devenant faibles et éparses à la mi-journée. Le vent ne cesse de changer de force et de direction.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-21T06:00:00",
+          "time": "2026-12-22T06:00:00",
           "sky": 61,
           "iso0_m": 1400,
-          "rain_snow_m": 1100,
+          "rain_snow_m": 700,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -166,85 +166,85 @@
               "kmh": 10
             },
             {
-              "dir": "NO",
+              "dir": "SO",
               "kmh": 25
             }
           ]
         },
         {
-          "time": "2026-12-21T12:00:00",
+          "time": "2026-12-22T12:00:00",
           "sky": 61,
-          "iso0_m": 1200,
-          "rain_snow_m": 900,
+          "iso0_m": 1400,
+          "rain_snow_m": 800,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "O",
-              "kmh": 15
+              "dir": "SO",
+              "kmh": 10
             },
             {
-              "dir": "NO",
+              "dir": "SO",
               "kmh": 25
             }
           ]
         },
         {
-          "time": "2026-12-21T18:00:00",
-          "sky": 80,
+          "time": "2026-12-22T18:00:00",
+          "sky": 81,
           "iso0_m": 1300,
           "rain_snow_m": 1000,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "O",
-              "kmh": 15
+              "dir": "N",
+              "kmh": 10
             },
             {
-              "dir": "NO",
-              "kmh": 15
+              "dir": "NE",
+              "kmh": 20
             }
           ]
         },
         {
-          "time": "2026-12-22T00:00:00",
-          "sky": 4,
-          "iso0_m": 1500,
+          "time": "2026-12-23T00:00:00",
+          "sky": 2,
+          "iso0_m": 1300,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "S",
+              "dir": "NE",
               "kmh": 10
             },
             {
-              "dir": "SO",
-              "kmh": 20
+              "dir": "E",
+              "kmh": 15
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "limits_m": {
-        "north": 1200,
-        "south": 1400
+        "north": 800,
+        "south": 800
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 70,
-          "S": 30
+          "N": 90,
+          "S": 50
         },
         {
           "alt_m": 2000,
-          "N": 140,
-          "S": 110
+          "N": 165,
+          "S": 135
         },
         {
           "alt_m": 2500,
-          "N": 180,
-          "S": 150
+          "N": 200,
+          "S": 170
         }
       ],
       "icon_key": "snowpack",
