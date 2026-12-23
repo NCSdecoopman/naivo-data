@@ -3,36 +3,36 @@
   "massif": "Capcir Puymorens",
   "bulletin": {
     "id": 73,
-    "issued_at": "2026-12-22T16:00:00",
-    "valid_until": "2026-12-23T18:00:00",
+    "issued_at": "2026-12-23T17:00:00",
+    "valid_until": "2026-12-24T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 4,
-      "comment": "Au-dessus de 2200m indice de risque fort évoluant en marqué, plus bas indice limité.",
-      "spontaneous": "Nombreuses avalanches de taille 1 à 2, quelques grandes possibles pendant et après les chutes au soleil.",
+      "max_level": 3,
+      "comment": "Au-dessus de 1800m indice de risque marqué, plus bas indice limité.",
+      "spontaneous": "Nombreuses avalanches de taille petites à moyenne, quelques grandes possibles pendant et après les chutes au soleil.",
       "triggered": "Structures de plaques facilement déclenchables en tout versant, localement épaisses sur le Capcir",
-      "notice": "FORT RISQUE D'AVALANCHE",
+      "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2200,
+        "threshold_m": 1800,
         "split_axis": "horizontal",
-        "split_label": "2200m",
+        "split_label": "1800m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2200",
+            "loc": "<1800",
             "risk": 2,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2200",
-            "risk": 4,
-            "evolution_to": 3,
+            "loc": ">1800",
+            "risk": 3,
+            "evolution_to": null,
             "position": "top"
           }
         ]
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2200m"
+          "label": "1800m"
         },
         "zones": {
           "bottom": {
@@ -50,18 +50,18 @@
             "evolution_to": null
           },
           "top": {
-            "text": "4→3",
-            "risk": 4,
-            "evolution_to": 3
+            "text": "3",
+            "risk": 3,
+            "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 3,
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "label": "Indice de risque marqué",
-        "comment": "Maintient d'un risque marqué en altitude",
-        "trend": "down"
+        "comment": "Maintien d'un risque marqué malgré une stabilisation en cours",
+        "trend": "steady"
       }
     },
     "dangerous_aspects": {
@@ -69,11 +69,11 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": true,
-        "S": true,
-        "SW": true,
-        "W": true,
-        "NW": true
+        "SE": false,
+        "S": false,
+        "SW": false,
+        "W": false,
+        "NW": false
       },
       "comment": null,
       "icon_key": "rose-aspects",
@@ -95,12 +95,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-19",
-          "min_cm": 0,
-          "max_cm": 1,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-20",
           "min_cm": 4,
           "max_cm": 8,
@@ -118,82 +112,53 @@
         },
         {
           "date": "2026-12-23",
-          "min_cm": 3,
+          "min_cm": 5,
           "max_cm": 10
         },
         {
           "date": "2026-12-24",
           "min_cm": 0,
           "max_cm": 0
+        },
+        {
+          "date": "2026-12-25",
+          "min_cm": 0,
+          "max_cm": 0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 3,
-        "last_48h_max_cm": 10
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 0
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Nombreuses instabilités le matin sur le Capcir, baisse du danger en journée...",
-      "text": "Nombreuses instabilités le matin sur le Capcir, baisse du danger en journée...\n\nDéclenchements provoqués :\nAvec le vent de Nord-Ouest qui ont accompagné les chutes de neige depuis ce Week-end, des structures de plaques sont en place. Elles ont pris pas mal d'épaisseur au fil des heures principalement sur le Capcir reposant sur des couches de neige parfois moins denses pouvant faire office d couche fragile temporaire. Dans certaines configurations, ces avalanches peuvent déclencher en altitude par effet de cascade une cassure plus épaisse en sollicitant une couche fragile plus profondément enfouie dans un large secteur Nord.\nQuelques avalanches de grandes tailles (taille 3) sont alors envisagées avec des cassures pouvant dépasser les 50 à 60 cm au dessus de 2000m environ dans le secteur du Carlit et des perics.(Danger niveau 4). L'instabilité dans la neige fraîche devrait baisser rapidement au fil des heures avec un tassement progressif du manteau neigeux.\nDans le secteurs du Puymorens, les chutes de neige sont moins abondantes. Les structures de plaques restent nombreuses et possibles en toute orientation mais les cassures devraient rester plus modestes (taille 1, rarement 2). \n \nObservables : Hauteur de neige fraiche critique (supérieure à 30cm), indice de transport par le vent et variation de qualité et quantité (crêtes et haut de couloir, verrou), fissures devant les skis. \n\nDéparts spontanés :\nDes départs sont attendus durant la journée de mercredi, principalement sous forme de purge de surface dans les pentes raides ensoleillées.",
+      "title": "Nombreuses instabilités, stabilisation en cours",
+      "text": "Nombreuses instabilités, stabilisation en cours\n\nDéclenchements provoqués :\nAvec le vent de Nord-Ouest qui a accompagné les chutes de neige depuis ce week-end, et du fait du transport de la neige par le vent de nord dans la nuit de mercredi à jeudi, des structures de plaques sont en place dans de nombreuses pentes ou contre-pentes, notamment côté Capcir. Elles sont d'épaisseur variable, reposant sur des couches de neige parfois moins denses pouvant faire office de couche fragile temporaire. Dans certaines configurations, ces avalanches peuvent déclencher en altitude par effet de cascade une cassure plus épaisse en sollicitant une couche fragile plus profondément enfouie dans un large secteur Nord.\nAu-dessus de 1800/2000m quelques avalanches de grande taille sont envisagées avec des cassures pouvant dépasser les 50 à 60 cm, notamment secteurs nord à est des  massifs du Carlit et des Pérics\nAu-dessous de 1800m, le manteau sous-jacent s'est humidifié lundi soir limitant le risque de déclenchement à la seule nouvelle neige de surface, d'où des avalanches plutôt de taille petite ou moyenne.\n \nObservables : Hauteur de neige fraiche critique (supérieure à 30cm), indice de transport par le vent et variation de qualité et quantité (crêtes et haut de couloir, verrou), fissures devant les skis. \n\nDéparts spontanés :\nDes départs sont attendus durant la journée de mercredi, principalement sous forme de purge de surface dans les pentes raides ensoleillées.  Au-dessus de 2000m la surcharge de la neige transportée par le vent pourra favoriser des départs spontanés linéaires de taille petite à moyenne.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement :\nL'enneigement débute dès les plateaux mercredi matin avec  une limite skiable dès 1400m le matin sur sol herbeux. Des cumuls supérieurs à 40cm sont présents en toute orientation dès 1800m avec de fortes variation à haute altitude en raison du vent soutenu de nord-ouest. Des congères ainsi que des corniches importantes sont en formation toute la journée.  \n\nQualité de la neige :\nMercredi matin, on trouve une neige rapidement froide et légère en surface dès 1300m. Elle est travaillée par le vent en prenant de l'altitude, ne restant poudreuse souvent que dans les combes bien abritées au dessus de 2000m d'altitude. A noter la formation probable de grosses corniches souvent fragiles près des crêtes et sommets.",
+      "text": "Enneigement :\nL'enneigement débute dès les plateaux. Des cumuls supérieurs à 40cm sont présents en toute orientation dès 1800m avec de fortes variations à haute altitude en raison du vent soutenu de nord-ouest à nord-est. Des congères ainsi que des corniches se sont formées.  \n\nQualité de la neige :\nOn trouve une neige croutée plus ou moins portante aux altitudes enneigées les plus basses mais rapidement froide et légère en surface dès 1300m à l'abri du vent. Elle est travaillée par le vent en prenant de l'altitude, ne restant poudreuse souvent que dans les combes bien abritées au dessus de 2000m d'altitude. En journée la neige s'humidifie sous 2200m dans les versants pentus franchement ensoleillés. A noter la présence d'accumulation de neige roulée tombée mercredi.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Retour du soleil dans la fraîcheur",
+      "comment": "Douceur et soleil généreux",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-23T06:00:00",
-          "sky": 80,
-          "iso0_m": 1200,
-          "rain_snow_m": 800,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 75
-            },
-            {
-              "dir": "N",
-              "kmh": 90
-            }
-          ]
-        },
-        {
-          "time": "2026-12-23T12:00:00",
-          "sky": 1,
-          "iso0_m": 1600,
+          "time": "2026-12-24T06:00:00",
+          "sky": 6,
+          "iso0_m": 2700,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
-              "kmh": 45
-            },
-            {
               "dir": "N",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-23T18:00:00",
-          "sky": 1,
-          "iso0_m": 2100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 55
+              "kmh": 60
             },
             {
               "dir": "N",
@@ -202,7 +167,7 @@
           ]
         },
         {
-          "time": "2026-12-24T00:00:00",
+          "time": "2026-12-24T12:00:00",
           "sky": 1,
           "iso0_m": 2800,
           "rain_snow_m": null,
@@ -210,18 +175,52 @@
           "wind": [
             {
               "dir": "N",
-              "kmh": 55
+              "kmh": 40
             },
             {
               "dir": "N",
-              "kmh": 65
+              "kmh": 55
+            }
+          ]
+        },
+        {
+          "time": "2026-12-24T18:00:00",
+          "sky": 6,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 30
+            },
+            {
+              "dir": "N",
+              "kmh": 40
+            }
+          ]
+        },
+        {
+          "time": "2026-12-25T00:00:00",
+          "sky": 6,
+          "iso0_m": 3200,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 25
+            },
+            {
+              "dir": "N",
+              "kmh": 35
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "limits_m": {
         "north": 1400,
         "south": 1400
@@ -229,18 +228,18 @@
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 25,
-          "S": 25
+          "N": 35,
+          "S": 35
         },
         {
           "alt_m": 2000,
-          "N": 45,
-          "S": 30
+          "N": 60,
+          "S": 45
         },
         {
           "alt_m": 2500,
-          "N": 50,
-          "S": 35
+          "N": 65,
+          "S": 50
         }
       ],
       "icon_key": "snowpack",
