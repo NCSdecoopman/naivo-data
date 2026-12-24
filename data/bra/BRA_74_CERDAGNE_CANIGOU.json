@@ -3,14 +3,14 @@
   "massif": "Cerdagne Canigou",
   "bulletin": {
     "id": 74,
-    "issued_at": "2026-12-23T17:00:00",
-    "valid_until": "2026-12-24T18:00:00",
+    "issued_at": "2026-12-24T16:00:00",
+    "valid_until": "2026-12-25T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Indice de risque limité.",
+      "max_level": 1,
+      "comment": "Indice de risque faible.",
       "spontaneous": "Très peu probables.",
       "triggered": "Rares plaques à vent en secteurs d'altitude.",
       "notice": null,
@@ -24,7 +24,7 @@
           {
             "id": "zone1",
             "loc": null,
-            "risk": 2,
+            "risk": 1,
             "evolution_to": null,
             "position": null
           }
@@ -38,30 +38,30 @@
         },
         "zones": {
           "center": {
-            "text": "2",
-            "risk": 2,
+            "text": "1",
+            "risk": 1,
             "evolution_to": null
           }
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2026-12-25",
-        "label": "Indice de risque limité",
-        "comment": "Maintien d'un risque marqué",
+        "max_level": 1,
+        "date": "2026-12-26",
+        "label": "Indice de risque faible",
+        "comment": "En l'absence de nouvelles chutes de neige, pas d'évolution du risque.",
         "trend": "steady"
       }
     },
     "dangerous_aspects": {
       "aspects": {
-        "N": true,
-        "NE": true,
-        "E": true,
-        "SE": true,
+        "N": false,
+        "NE": false,
+        "E": false,
+        "SE": false,
         "S": false,
         "SW": false,
         "W": false,
-        "NW": true
+        "NW": false
       },
       "comment": null,
       "icon_key": "rose-aspects",
@@ -71,22 +71,16 @@
       }
     },
     "sat": {
-      "primary": 2,
+      "primary": 6,
       "secondary": null,
       "labels": {
-        "2": "Neige ventée"
+        "6": "Pas de situation prédominante"
       },
-      "icon_key": "sat-2"
+      "icon_key": "sat-6"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-20",
-          "min_cm": 2,
-          "max_cm": 8,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-21",
           "min_cm": 2,
@@ -111,6 +105,11 @@
           "date": "2026-12-25",
           "min_cm": 0,
           "max_cm": 0
+        },
+        {
+          "date": "2026-12-26",
+          "min_cm": 0,
+          "max_cm": 0
         }
       ],
       "totals": {
@@ -121,30 +120,64 @@
     },
     "stability": {
       "title": "Massifs peu enneigés",
-      "text": "Massifs peu enneigés\n\nLe manteau neigeux est encore très peu épais notamment vers le Canigou, en général pas suffisant pour déclencher une avalanche significative.\n\nDéclenchements provoqués :\nLes quelques chutes de neige récentes ont pu former des structures de plaques peu épaisses par endroits sous l'action du vent. Hormis quelques rares configurations particulières (goulets, verrous, haut de couloir), un éventuel déclenchement reste rare et de petite taille, toutefois suffisant pour déséquilibrer ou faire chuter.\nSinon, les aspérités du terrain sont encore visibles, et sont autant de points d'ancrage qui défavorisent les déclenchements d'avalanches.\n\nDéparts spontanés :\nPeu probables.",
+      "text": "Massifs peu enneigés\n\nLe manteau neigeux est encore très peu épais notamment vers le Canigou ou sur le secteur du Puigmal, en général pas suffisant pour déclencher une avalanche significative.\n\nDéclenchements provoqués :\nLes quelques chutes de neige récentes ont pu former des structures de plaques peu épaisses par endroits sous l'action du vent. Hormis quelques configurations particulières et trés localisées  (goulets, verrous, hauts de couloirs), les conditions d'un déclenchement demeurent rares, avec peu de neige mobilisé.\nSinon, les aspérités du terrain sont encore visibles, et sont autant de points d'ancrage qui défavorisent les déclenchements d'avalanches.\n\nDéparts spontanés :\nPeu probables. Boulettes de neige humide en versants ensoleillés.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec un seul épisode neigeux significatif depuis le début de la saison.\n\nQualité de la neige :\nLa neige est souvent dure, seules les combes d'altitude abritées conservent un peu de neige légère. En journée la neige s'humidifie sous 2200m dans les versants pentus franchement ensoleillés.",
+      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec un seul épisode neigeux significatif depuis le début de la saison.\n\nQualité de la neige :\nLa neige est souvent dure, seules les combes d'altitude abritées conservent un peu de neige légère. Humidification quasi généralisée en journée au soleil.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Douceur et soleil généreux",
+      "comment": "Grand beau temps.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-24T06:00:00",
+          "time": "2026-12-25T06:00:00",
           "sky": 6,
-          "iso0_m": 2800,
+          "iso0_m": 3300,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
+              "dir": "NO",
+              "kmh": 30
+            },
+            {
+              "dir": "NO",
+              "kmh": 50
+            }
+          ]
+        },
+        {
+          "time": "2026-12-25T12:00:00",
+          "sky": 6,
+          "iso0_m": 3500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 40
+            },
+            {
+              "dir": "NO",
+              "kmh": 65
+            }
+          ]
+        },
+        {
+          "time": "2026-12-25T18:00:00",
+          "sky": 6,
+          "iso0_m": 3700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
               "kmh": 45
             },
             {
@@ -154,79 +187,45 @@
           ]
         },
         {
-          "time": "2026-12-24T12:00:00",
+          "time": "2026-12-26T00:00:00",
           "sky": 6,
-          "iso0_m": 2900,
+          "iso0_m": 3800,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 40
+              "dir": "NO",
+              "kmh": 35
             },
             {
               "dir": "N",
-              "kmh": 70
-            }
-          ]
-        },
-        {
-          "time": "2026-12-24T18:00:00",
-          "sky": 6,
-          "iso0_m": 3200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 30
-            },
-            {
-              "dir": "NE",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-25T00:00:00",
-          "sky": 6,
-          "iso0_m": 3300,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 30
-            },
-            {
-              "dir": "N",
-              "kmh": 50
+              "kmh": 55
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "limits_m": {
-        "north": 1400,
-        "south": 1400
+        "north": 1500,
+        "south": 1800
       },
       "levels_cm": [
         {
           "alt_m": 1500,
           "N": 2,
-          "S": 2
+          "S": 0
         },
         {
           "alt_m": 2000,
           "N": 10,
-          "S": 6
+          "S": 5
         },
         {
           "alt_m": 2500,
           "N": 20,
-          "S": 12
+          "S": 10
         }
       ],
       "icon_key": "snowpack",
