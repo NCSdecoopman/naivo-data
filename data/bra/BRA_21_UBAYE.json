@@ -3,65 +3,53 @@
   "massif": "Ubaye",
   "bulletin": {
     "id": 21,
-    "issued_at": "2026-12-24T16:00:00",
-    "valid_until": "2026-12-25T18:00:00",
+    "issued_at": "2026-12-25T16:00:00",
+    "valid_until": "2026-12-26T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 3,
-      "comment": "Au-dessus de 2200m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "plaques suite au transport de neige par le vent + neige humide au soleil.",
-      "triggered": "plaques faciles à déclencher dans les accumulation de neige transportée par le vent + neige humide en pentes raides bien exposées au soleil.",
+      "max_level": 2,
+      "comment": "Indice de risque limité.",
+      "spontaneous": "en neige humide selon la course du soleil + avalanches de glissement.",
+      "triggered": "quelques plaques encore faciles à déclencher dans les ubacs d'altitude.",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "altitude",
-        "threshold_m": 2200,
-        "split_axis": "horizontal",
-        "split_label": "2200m",
+        "type": "none",
+        "threshold_m": null,
+        "split_axis": null,
+        "split_label": null,
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2200",
+            "loc": null,
             "risk": 2,
             "evolution_to": null,
-            "position": "bottom"
-          },
-          {
-            "id": "zone2",
-            "loc": ">2200",
-            "risk": 3,
-            "evolution_to": null,
-            "position": "top"
+            "position": null
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": "horizontal",
-          "label": "2200m"
+          "axis": null,
+          "label": null
         },
         "zones": {
-          "bottom": {
+          "center": {
             "text": "2",
             "risk": 2,
-            "evolution_to": null
-          },
-          "top": {
-            "text": "3",
-            "risk": 3,
             "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 2,
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "label": "Indice de risque limité",
-        "comment": "Les plaques récentes dans la neige ventée se stabilisent progressivement, avec la baisse significative du vent.\nL'activité en neige humide reprend en cours de journée dans les pentes bien ensoleillées, suite aux températures remarquablement douces pour une fin décembre.",
-        "trend": "down"
+        "comment": "Quelques plaques se forment, avec le vent de nord-ouest puis nord qui devient fort. \nCes nouvelle instabilités devraient rester en nombre limité, compte tenu du manteau neigeux printanier dans de nombreuses orientations, ou déjà bien durci par le vent en pentes ombragées d'altitude (peu de neige encore meuble à transporter).",
+        "trend": "steady"
       }
     },
     "dangerous_aspects": {
@@ -95,12 +83,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-21",
-          "min_cm": 1,
-          "max_cm": 5,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-22",
           "min_cm": 0,
           "max_cm": 2,
@@ -129,6 +111,12 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-27",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
@@ -138,94 +126,94 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "INSTABILITÉ DU MANTEAU NEIGEUX PILOTÉE PAR LE VENT ET L'HUMIDIFICATION AU SOLEIL",
-      "text": "INSTABILITÉ DU MANTEAU NEIGEUX PILOTÉE PAR LE VENT ET L'HUMIDIFICATION AU SOLEIL\n\nDéclenchements provoqués : - des plaques faciles à déclencher sont en place dans les zones d'accumulation, suite à l'important transport de neige par le vent en altitude débuté le 24 décembre. Elles sont plus fréquentes au-dessus de 2200/2300 m. On les trouve sous les crêtes et sommets, mais parfois aussi derrière les bosses ou les ruptures de pente, à plus basse altitude. Avalanches petites à moyennes (taille 1 à 2). Facteur aggravant : dans les ubacs, déclenchements facilités par la présence de couches fragiles persistantes enfouies dans le manteau neigeux.\n- En cours d'après-midi, un skieur évoluant dans une pente raide bien exposée au soleil peut favoriser un départ de neige humide sous ses skis.\n\nDéparts spontanés : - quelques départs de plaques, uniquement dans les zones où le transport de neige par le vent reste efficace. Avalanches petites à moyennes (taille 1 à 2).\n- Dans les pentes raides ensoleillées, l'activité en neige humide augmente au fil des heures, notamment à partir de 2200/2500 m où la neige récente s'humidifie pour la première fois de façon significative. Départs facilités près des rochers, engendrant des avalanches petites à moyennes (taille 1 à 2).\n- Quelques avalanches de glissement possibles, dans les zones habituellement exposées (dalles rocheuses, pentes herbeuses).",
+      "title": "PLAQUES RÉSIDUELLES EN UBACS DE HAUTE ALTITUDE - ACTIVITÉ PRINTANIÈRE AU SOLEIL",
+      "text": "PLAQUES RÉSIDUELLES EN UBACS DE HAUTE ALTITUDE - ACTIVITÉ PRINTANIÈRE AU SOLEIL\n\nDéclenchements provoqués : dans les pentes ombragées au-dessus de 2300/2400 m, quelques plaques sont encore en place dans les accumulations de neige soufflée restée froide, en contrebas des crêtes/sommets, ou derrière les bosses et les ruptures de pente. Elle sont en cours de stabilisation, mais peuvent encore céder au passage d'un skieur, notamment dans les pentes raides bien à l'ombre. Avalanches petites à moyennes (taille 1 à 2). Observables : pentes chargées, zones d'accumulations, changement de texture de la neige sous les skis.\nFacteur aggravant : ponctuellement, un départ de plus grande largeur est possible, en cas de sollicitation d'une couche fragile enfouie dans le manteau neigeux. Les avalanches sont alors de taille moyenne (taille 2). Observables : test du bâton, woumfs.\n\nDéparts spontanés : - l'activité en neige humide augmente au fil de la journée, selon la course du soleil. Départs essentiellement près des rochers, engendrant des avalanches petites à moyennes (taille 1 à 2).\n- Quelques avalanches de glissement possibles à n'importe quelle heure du jour ou de la nuit, sur les secteurs habituellement exposés (dalles rocheuses, pentes herbeuses raides).",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : proche des normales pour une fin décembre.\nDonnées observées : 77 cm à la Nivôse de Restefond à 2550 m, 36 cm au dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : on peut chausser les skis à partir de 1500/1600 m en ubacs favorables, plutôt 1800/2000 m en adrets peu pentus. Les épaisseurs de neige restent modestes sous 1800 m en ubacs, sous 2200/2400 m en adrets.\n\nÉtat de la neige de surface : dans les adrets, neige plus ou moins croûtée sous 2200/2500 m en début de matinée. Elle s'humidifie au soleil en cours de journée jusqu'à plus de 2700/3000 m selon les orientations. \nDans les ubacs, la neige a été bien travaillée par le vent, la surface du manteau neigeux est changeante : cartonnée ou durcie, mais la neige est encore assez légère dans les quelques pentes bien à l'ombre et à l'abri du vent.\nLes plus hautes crêtes / sommets ont souvent été décapés par le vent tempétueux.",
+      "text": "Qualification de l'enneigement : proche des normales pour une fin décembre.\nDonnées observées : 74 cm à la Nivôse de Restefond à 2550 m, 35 cm au dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : la grande douceur et le vent réduisent rapidement l'enneigement à basse altitude. On peut encore chausser les skis à partir de 1500/1600 m en ubacs favorables, plutôt 1900/2000 m en adrets peu pentus. Les épaisseurs de neige restent très modestes sous 1800 m en ubacs, sous 2200/2400 m en adrets. Plus haut, l'enneigement est irrégulier suite aux épisodes de vent.\n\nÉtat de la neige de surface : neige en cycle printanier dans de nombreuses orientations et altitudes. Samedi matin, la neige est croûtée sous 2300 m environ en nord, sous 2600/2800 m en ouest et est, et jusqu'aux plus hautes altitudes du massif en sud suffisamment raide. Elle s'humidifie en cours de journée au soleil.\nOn trouve encore un peu de neige restée froide dans les pentes nord au-dessus de 2400/2500 m, mais elle est souvent cartonnée ou durcie par le vent. Elle reste encore assez légère seulement dans les combes de haute altitude bien abritées.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Grande douceur sous un ciel plus ou moins voilé selon les moments. Le vent de nord/nord-est, encore fort en début de matinée, faiblit progressivement mais reste sensible sur les crêtes/sommets.",
+      "comment": "Grand soleil et températures printanières : 8 à 11 °C l'après-midi à 2000 m.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-25T06:00:00",
-          "sky": 6,
-          "iso0_m": 3000,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 45
-            },
-            {
-              "dir": "N",
-              "kmh": 80
-            }
-          ]
-        },
-        {
-          "time": "2026-12-25T12:00:00",
-          "sky": 6,
-          "iso0_m": 3500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 25
-            },
-            {
-              "dir": "N",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-25T18:00:00",
-          "sky": 6,
-          "iso0_m": 3600,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 20
-            },
-            {
-              "dir": "N",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2026-12-26T00:00:00",
-          "sky": 6,
+          "time": "2026-12-26T06:00:00",
+          "sky": 0,
           "iso0_m": 3700,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "E",
-              "kmh": 10
+              "kmh": 15
             },
             {
               "dir": "N",
               "kmh": 35
             }
           ]
+        },
+        {
+          "time": "2026-12-26T12:00:00",
+          "sky": 0,
+          "iso0_m": 3700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "E",
+              "kmh": 5
+            },
+            {
+              "dir": "Vrb",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-26T18:00:00",
+          "sky": 0,
+          "iso0_m": 3700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-27T00:00:00",
+          "sky": 0,
+          "iso0_m": 3700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 10
+            },
+            {
+              "dir": "NO",
+              "kmh": 30
+            }
+          ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "limits_m": {
         "north": 1500,
         "south": 1800
@@ -243,8 +231,8 @@
         },
         {
           "alt_m": 2500,
-          "N": 85,
-          "S": 50
+          "N": 80,
+          "S": 45
         }
       ],
       "icon_key": "snowpack",
