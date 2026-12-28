@@ -3,8 +3,8 @@
   "massif": "Bauges",
   "bulletin": {
     "id": 4,
-    "issued_at": "2026-12-27T16:00:00",
-    "valid_until": "2026-12-28T18:00:00",
+    "issued_at": "2026-12-28T16:00:00",
+    "valid_until": "2026-12-29T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "label": "Indice de risque faible",
-        "comment": "Mardi, la journée plutôt ensoleillée, quelques nuages accrochent les pentes de moyenne montagne. \nPeu d'évolution du risque : le manteau neigeux est assez stabilisé.",
+        "comment": "Temps couvert et températures douces. Peu d'évolution : le manteau neigeux reste assez bien stabilisé.",
         "trend": "steady"
       }
     },
@@ -83,12 +83,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-24",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-25",
           "min_cm": 0,
           "max_cm": 0,
@@ -117,106 +111,112 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-30",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 2,
-        "last_48h_max_cm": 4
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 0
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Le vent crée des nouvelles instabilités dans la neige restée meuble.",
-      "text": "Le vent crée des nouvelles instabilités dans la neige restée meuble. \n\nDéparts spontanés :\n* Avalanche de glissement (=plaque de fond) : départ possible au dessus de 1700 m en tous versants. Possible à toute heure du jour et de la nuit dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 2 (moyenne).\n\nDéclenchements provoqués : \n* Rares plaques à vent : elles se sont formées sous le vent d'Ouest à Nord et continuent leur formation au fil de la journée sous le vent de Nord. Elles se sont formées dans le haut des combes à l'ombre où la neige restée légère. Taille 1 (petite).",
+      "title": "Manteau neigeux assez bien stabilisé.",
+      "text": "Manteau neigeux assez bien stabilisé.\n\nDéparts spontanés :\n* Quelques avalanches de glissement (=plaque de fond) : départ possible au-dessus de 1700 m en tous versants. Possible à toute heure du jour et de la nuit dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 2 (moyenne).\n\nDéclenchements provoqués : \n* Rares plaques à vent dans les combes W/N/E proches des sommets. Elles se sont formées sous le vent d'Ouest à Nord de ces derniers jours. Elles sont souvent difficilement sollicitables, mais le déclenchement par un skieur reste possible. Taille 1 (petite).",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : \nPour la saison, l’enneigement est normal à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300/1400 m. \nLes crêtes sont pelées. \n\nQualité de la neige ce lundi :\nLe matin, une fine croûte de regel, cassante sous les skis, repose sur un fond dense humidifié. \nEn journée, la croûte se ramollit. Enfoncement piéton de 10/20 cm. \nDe rares combes sont restées en neige froide assez légère vers les plus hauts sommets.",
+      "text": "Enneigement : \nPour la saison, l’enneigement est déficitaire vers 1500 m, dans les normales à partir de 1800 m.\nOn peut chausser les skis au-dessus de 1300/1400 m. \nLes crêtes sont pelées, laissant ressortir les rochers.\n\nQualité de la neige ce mardi :\nLe matin, croûte de regel cassante sous les skis, sur un fond dense humidifié. \nEn journée, la croûte se ramollit. Enfoncement piéton de 10/20 cm. \nDe rares combes sont restées en neige froide assez légère au-dessus de 2000 m.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Nombreux passages nuageux à différentes altitudes, quelques éclaircies surtout l'après-midi.",
+      "comment": "Temps ensoleillé et doux. Le ciel se couvre la nuit suivante. Températures à 1500 m : -2/3°C.",
       "wind_altitudes_m": [
         1500,
         2000
       ],
       "periods": [
         {
-          "time": "2026-12-28T06:00:00",
+          "time": "2026-12-29T06:00:00",
           "sky": 2,
-          "iso0_m": 1500,
+          "iso0_m": 2600,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "N",
-              "kmh": 25
+              "kmh": 20
             },
             {
-              "dir": "N",
-              "kmh": 30
+              "dir": "NE",
+              "kmh": 10
             }
           ]
         },
         {
-          "time": "2026-12-28T12:00:00",
-          "sky": 2,
-          "iso0_m": 1600,
+          "time": "2026-12-29T12:00:00",
+          "sky": 0,
+          "iso0_m": 2700,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "N",
-              "kmh": 15
+              "kmh": 10
             },
             {
-              "dir": "N",
-              "kmh": 20
+              "dir": "NE",
+              "kmh": 10
             }
           ]
         },
         {
-          "time": "2026-12-28T18:00:00",
-          "sky": 3,
-          "iso0_m": 2000,
+          "time": "2026-12-29T18:00:00",
+          "sky": 0,
+          "iso0_m": 2700,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 15
+              "dir": "Vrb",
+              "kmh": 5
             },
             {
-              "dir": "N",
-              "kmh": 20
+              "dir": "Vrb",
+              "kmh": 10
             }
           ]
         },
         {
-          "time": "2026-12-29T00:00:00",
-          "sky": 2,
-          "iso0_m": 2300,
+          "time": "2026-12-30T00:00:00",
+          "sky": 6,
+          "iso0_m": 2700,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "N",
-              "kmh": 15
+              "dir": "S",
+              "kmh": 5
             },
             {
-              "dir": "N",
-              "kmh": 20
+              "dir": "SO",
+              "kmh": 10
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "limits_m": {
         "north": 1100,
-        "south": 1200
+        "south": 1300
       },
       "levels_cm": [
         {

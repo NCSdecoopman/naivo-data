@@ -3,34 +3,34 @@
   "massif": "Orlu St-Barthelemy",
   "bulletin": {
     "id": 72,
-    "issued_at": "2026-12-27T16:00:00",
-    "valid_until": "2026-12-28T18:00:00",
+    "issued_at": "2026-12-28T20:00:00",
+    "valid_until": "2026-12-29T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
-      "comment": "Au-dessus de 2000m indice de risque limité, plus bas indice faible.",
-      "spontaneous": "Petites avalanches en neige humide dans les versants ensoleillés, rares moyennes",
-      "triggered": "Plaques anciennes large secteur nord et fines plaques peu épaisses récemment formées large secteur sud-est",
+      "comment": "Au-dessus de 2300m indice de risque limité, plus bas indice faible.",
+      "spontaneous": "Petites avalanches de glissement en neige humide dans les versants ensoleillés, rares moyennes",
+      "triggered": "Plaques anciennes large secteur nord et fines plaques peu épaisses récemment formées large secteur Nord à Est",
       "notice": null,
       "vigilance": null,
       "localization": {
         "type": "altitude",
-        "threshold_m": 2000,
+        "threshold_m": 2300,
         "split_axis": "horizontal",
-        "split_label": "2000m",
+        "split_label": "2300m",
         "zones": [
           {
             "id": "zone1",
-            "loc": "<2000",
+            "loc": "<2300",
             "risk": 1,
             "evolution_to": null,
             "position": "bottom"
           },
           {
             "id": "zone2",
-            "loc": ">2000",
+            "loc": ">2300",
             "risk": 2,
             "evolution_to": null,
             "position": "top"
@@ -41,7 +41,7 @@
         "template": "mf_mountain_risk_v1",
         "split": {
           "axis": "horizontal",
-          "label": "2000m"
+          "label": "2300m"
         },
         "zones": {
           "bottom": {
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 2,
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "label": "Indice de risque limité",
-        "comment": "Maintien d'un risque limité en l'absence d'évolution notable des conditions",
+        "comment": "RAS",
         "trend": "steady"
       }
     },
@@ -69,13 +69,13 @@
         "N": true,
         "NE": true,
         "E": true,
-        "SE": true,
-        "S": true,
+        "SE": false,
+        "S": false,
         "SW": false,
         "W": false,
-        "NW": false
+        "NW": true
       },
-      "comment": null,
+      "comment": "Secteur Orlu",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_72_ORLU_ST_BARTHELEMY_rose-pentes.png",
@@ -84,21 +84,16 @@
     },
     "sat": {
       "primary": 3,
-      "secondary": 4,
+      "secondary": 5,
       "labels": {
         "3": "Couche fragile persistante",
-        "4": "Neige humide"
+        "5": "Avalanches de glissement"
       },
       "icon_key": "sat-3"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-24",
-          "min_cm": 0,
-          "max_cm": 0
-        },
         {
           "date": "2026-12-25",
           "min_cm": 0,
@@ -124,84 +119,38 @@
           "date": "2026-12-29",
           "min_cm": 0,
           "max_cm": 0
+        },
+        {
+          "date": "2026-12-30",
+          "min_cm": 0,
+          "max_cm": 0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 2,
-        "last_48h_max_cm": 5
+        "last_48h_min_cm": 0,
+        "last_48h_max_cm": 0
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Plaques en latitude, radoucissement",
-      "text": "Plaques en latitude, radoucissement\n\nDéclenchements provoqués :\nDes sous-couches de neige de faible cohésion formées il y a plus d'une semaine sont encore présentes à la base du manteau neigeux dans les versants ou combes froides.  Une pente à plus de 30 degrés et un enneigement de seulement 50/60 cm peuvent être suffisants pour voir un déclenchement se produire au passage d'un skieur. Au-dessous de 2000 m, la faiblesse d'enneigement régulier préexistant avant les épisodes neigeux de la semaine passée,  limite cette possibilité de déclenchement, ou la réduit à de petites d'avalanches dans les configurations les plus défavorables. \nEn raison du récent fort vent de nord-ouest de nouvelles plaques plutôt fines se sont formées dans les versants Est à Sud au-dessus de 2000m et sont facilement déclenchables par un skieur. Un début d'humidification en surface peut par ailleurs masquer la présence de ces plaques.\n \nObservables : bruit d'effondrement d'une couche de neige, fissure se propageant loin au passage, pentes ne voyant manifestement pas le soleil de la journée. \n\nDéparts spontanés :\nAvec le retour de la douceur de petites avalanches en surface en départs ponctuels sont possibles das les versants ensoleillés suffisamment raides. Rarement elles peuvent être de taille moyenne en cas de départ linéaire dû à une humidification plus en profondeur.",
+      "title": "Plaques en altitude sur Orlu, printemps au soleil.",
+      "text": "Plaques en altitude sur Orlu, printemps au soleil.\n\nDéclenchements provoqués :\nDes sous-couches de neige de faible cohésion formées il y a plus d'une semaine sont encore présentes à la base du manteau neigeux dans les versants ou combes froides essentiellement en altitude sur le secteur d'Orlu.  Avec un enneigement de seulement 50/60 cm, ces couches fragiles persistantes peuvent être encore sollicitées au passage d'un skieur, rarement à distance. En effet, des structures de plaque se sont formées ces derniers jours, elles restent parfois friables en surface puis dures en prenant de l'altitude sur un vaste secteur Nord à Est.\n\n Au-dessous de 2200 m, le manteau neigeux s'est souvent humidifié en surface soit au soleil soit par les petites pluies survenues dimanche dernier. Un déclenchement semble peu probable.\n \nObservables : bruit d'effondrement d'une couche de neige (woumf), fissure se propageant devant les skis, pentes ne voyant manifestement pas le soleil de la journée, neige travaillée par le vent en surface. \n\nDéparts spontanés :\nAvec le retour de la douceur de petites avalanches en surface en départs ponctuels sont possibles dans les versants ensoleillés suffisamment raides. Elles peuvent être de taille moyenne en emportant l'ensemble du manteau neigeux.\n\nObservables : Gueules de baleine, reptation du manteau neigeux lourd et humide..",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Enneigement déficitaire en haute-montagne\nDans les versants restant à l'ombre toute la journée l'enneigement début au mieux vers 1000m sur surface herbeuse. Dans les versants ensoleillés l'enneigement débute plutôt vers 1400m mais reste souvent précaire jusqu'à 1800/2000m.\nAu-dessus de 1800/2000m l'enneigement est certes meilleur mais très irrégulier du fait du vent soutenu qui a favorisé les zones d'accumulation avec de cumuls supérieurs à 50 cm en versants nord, au détriment des zones d'érosion.\nEnfin des congères approchent le mètre d'épaisseur au-delà de 2000 m d'altitude en versants Est. \n\nQualité de la neige :\nAu lever du jour on trouve de la neige humide au-dessous de 2000/2200m. Plus haut on trouve de la neige sèche travaillée par le vent reposant dans les versants ensoleillés sur une neige plus ou moins humidifiée, sauf dans les combes restant à l'ombre toute la journée où on peut trouver de la neige restée légère. En journée l'humidification en versants ensoleillés dépendra de l'épaisseur du voile nuageux mais pourrait gagner la haute-montagne.",
+      "text": "Enneigement : Enneigement déficitaire en haute-montagne\nDans les versants restant à l'ombre toute la journée l'enneigement début au mieux vers 1000 à 1100 m sur surface herbeuse. Dans les versants ensoleillés l'enneigement débute plutôt vers 1400 à 1500m mais reste souvent précaire jusqu'à 1800/2000m.\nAu-dessus de 1800/2000m l'enneigement est certes meilleur mais très irrégulier du fait du vent soutenu qui a favorisé les zones d'accumulation avec de cumuls supérieurs à 50 cm en versants nord, au détriment des zones d'érosion.\nEnfin des congères approchent le mètre d'épaisseur au-delà de 2000 m d'altitude en versants Est. \n\nQualité de la neige :\nAu lever du jour on trouve de la neige humide regelée au-dessous de 2000/2200m en tout versant et jusqu'à 2500m en versant Sud. Plus haut on trouve de la neige sèche, travaillée par le vent dans les pentes exposées au vent d'Ouest à Nord-Ouest mais pouvant rester poudreuse dans les combes mieux abritées.\nLa crouté de regel présente à l'aube se transforme rapidement au soleil où nous retrouvons une neige printanière devenant lourde en journée en dessous de 2200m d'altitude.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Soleil parfois voilé au-dessus de 2000m",
+      "comment": "Belle journée ensoleillée",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-28T06:00:00",
-          "sky": 58,
-          "iso0_m": 2100,
-          "rain_snow_m": 1800,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 45
-            },
-            {
-              "dir": "N",
-              "kmh": 70
-            }
-          ]
-        },
-        {
-          "time": "2026-12-28T12:00:00",
-          "sky": 7,
-          "iso0_m": 3500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 35
-            },
-            {
-              "dir": "N",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-28T18:00:00",
-          "sky": 7,
-          "iso0_m": 3500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 35
-            },
-            {
-              "dir": "NO",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-29T00:00:00",
+          "time": "2026-12-29T06:00:00",
           "sky": 2,
           "iso0_m": 3400,
           "rain_snow_m": null,
@@ -213,28 +162,79 @@
             },
             {
               "dir": "N",
-              "kmh": 55
+              "kmh": 60
+            }
+          ]
+        },
+        {
+          "time": "2026-12-29T12:00:00",
+          "sky": 2,
+          "iso0_m": 3300,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 20
+            },
+            {
+              "dir": "NO",
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2026-12-29T18:00:00",
+          "sky": 2,
+          "iso0_m": 3500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 15
+            },
+            {
+              "dir": "NO",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-12-30T00:00:00",
+          "sky": 6,
+          "iso0_m": 3500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
+              "kmh": 10
+            },
+            {
+              "dir": "O",
+              "kmh": 15
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "limits_m": {
-        "north": 1000,
+        "north": 1100,
         "south": 1400
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 40,
-          "S": 10
+          "N": 30,
+          "S": 5
         },
         {
           "alt_m": 2000,
           "N": 75,
-          "S": 47
+          "S": 45
         },
         {
           "alt_m": 2500,
