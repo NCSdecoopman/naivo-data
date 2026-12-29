@@ -3,8 +3,8 @@
   "massif": "Cerdagne Canigou",
   "bulletin": {
     "id": 74,
-    "issued_at": "2026-12-28T20:00:00",
-    "valid_until": "2026-12-29T18:00:00",
+    "issued_at": "2026-12-29T16:00:00",
+    "valid_until": "2026-12-30T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -46,7 +46,7 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "label": "Indice de risque faible",
         "comment": "RAS",
         "trend": "steady"
@@ -54,14 +54,14 @@
     },
     "dangerous_aspects": {
       "aspects": {
-        "N": true,
-        "NE": true,
+        "N": false,
+        "NE": false,
         "E": false,
         "SE": false,
         "S": false,
         "SW": false,
         "W": false,
-        "NW": true
+        "NW": false
       },
       "comment": null,
       "icon_key": "rose-aspects",
@@ -81,11 +81,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-25",
-          "min_cm": 0,
-          "max_cm": 0
-        },
         {
           "date": "2026-12-26",
           "min_cm": 0,
@@ -110,6 +105,11 @@
           "date": "2026-12-30",
           "min_cm": 0,
           "max_cm": 0
+        },
+        {
+          "date": "2026-12-31",
+          "min_cm": 0,
+          "max_cm": 0
         }
       ],
       "totals": {
@@ -125,69 +125,18 @@
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec un seul épisode neigeux significatif depuis le début de la saison.\n\nQualité de la neige :\nLa neige est souvent dure, seules les combes d'altitude abritées conservent un peu de neige souvent tassée. Humidification quasi généralisée en journée au soleil. \nAttention à la présence de glace par regel sur les sentiers même à assez basse altitude.",
+      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec un seul épisode neigeux significatif depuis le début de la saison.\nLa plupart des sommets sont dépourvus de neige dans les pentes ensoleillées.\n\nQualité de la neige :\nLa neige est souvent dure, seules les combes d'altitude abritées conservent un peu de neige souvent tassée. Humidification quasi généralisée en journée au soleil aux endroits où il reste de la neige.\nAttention à la présence de glace par regel sur les sentiers même à assez basse altitude.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Belle journée, presque printanière",
+      "comment": "Soleil voilé et douceur",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-29T06:00:00",
-          "sky": 1,
-          "iso0_m": 3500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 30
-            },
-            {
-              "dir": "NO",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-29T12:00:00",
-          "sky": 1,
-          "iso0_m": 3200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SE",
-              "kmh": 15
-            },
-            {
-              "dir": "SO",
-              "kmh": 25
-            }
-          ]
-        },
-        {
-          "time": "2026-12-29T18:00:00",
-          "sky": 1,
-          "iso0_m": 3500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 10
-            },
-            {
-              "dir": "O",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-30T00:00:00",
+          "time": "2026-12-30T06:00:00",
           "sky": 6,
           "iso0_m": 3600,
           "rain_snow_m": null,
@@ -198,18 +147,69 @@
               "kmh": 10
             },
             {
+              "dir": "O",
+              "kmh": 20
+            }
+          ]
+        },
+        {
+          "time": "2026-12-30T12:00:00",
+          "sky": 6,
+          "iso0_m": 3500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
               "dir": "SO",
               "kmh": 15
+            },
+            {
+              "dir": "SO",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-30T18:00:00",
+          "sky": 6,
+          "iso0_m": 3300,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 20
+            },
+            {
+              "dir": "SO",
+              "kmh": 45
+            }
+          ]
+        },
+        {
+          "time": "2026-12-31T00:00:00",
+          "sky": 6,
+          "iso0_m": 2700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 15
+            },
+            {
+              "dir": "SO",
+              "kmh": 35
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "limits_m": {
         "north": 1700,
-        "south": 2000
+        "south": 2500
       },
       "levels_cm": [
         {
@@ -220,12 +220,12 @@
         {
           "alt_m": 2000,
           "N": 10,
-          "S": 3
+          "S": 0
         },
         {
           "alt_m": 2500,
           "N": 20,
-          "S": 8
+          "S": 5
         }
       ],
       "icon_key": "snowpack",

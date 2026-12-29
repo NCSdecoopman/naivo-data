@@ -3,16 +3,16 @@
   "massif": "Pays-Basque",
   "bulletin": {
     "id": 64,
-    "issued_at": "2026-12-28T16:00:00",
-    "valid_until": "2026-12-29T18:00:00",
+    "issued_at": "2026-12-29T16:00:00",
+    "valid_until": "2026-12-30T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 1,
       "comment": "Indice de risque faible.",
-      "spontaneous": "En neige humide dans la couche nuageuse",
-      "triggered": "Peu probable",
+      "spontaneous": "Rares, partant du sol",
+      "triggered": "Très peu probable",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "label": "Indice de risque faible",
-        "comment": "Pas d'évolution avant les prochaines chutes de neige",
+        "comment": "Fines plaques à vent, sans enjeux.",
         "trend": "steady"
       }
     },
@@ -71,23 +71,16 @@
       }
     },
     "sat": {
-      "primary": 4,
-      "secondary": 5,
+      "primary": 5,
+      "secondary": null,
       "labels": {
-        "4": "Neige humide",
         "5": "Avalanches de glissement"
       },
-      "icon_key": "sat-4"
+      "icon_key": "sat-5"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-25",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-26",
           "min_cm": 0,
@@ -117,106 +110,112 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-31",
+          "min_cm": 2,
+          "max_cm": 4,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 0,
-        "last_48h_max_cm": 0
+        "last_48h_min_cm": 2,
+        "last_48h_max_cm": 4
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "MANTEAU BIEN STABILISE, S'HUMIDIFIANT DANS LA JOURNEE",
-      "text": "MANTEAU BIEN STABILISE, S'HUMIDIFIANT DANS LA JOURNEE\n\n\n\nDéparts spontanés : \nDéparts ponctuels dans les pentes raides avec la neige s'humidifiant : - dans les pentes ensoleillées à la faveur de la course du soleil (d'abord Est, puis Sud et Ouest), \n                                                                                                                              - dans la couche nuageuse là où des nuages bas seront présents. \nDes fissures de reptations ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses.\nCes deux types d'avalanches restent de petite taille, mais sont suffisantes pour déstabiliser un skieur/randonneur. \n\nDéclenchements provoqués : Peu probables.\n\nAutres :",
+      "title": "MANTEAU BIEN STABILISE",
+      "text": "MANTEAU BIEN STABILISE\n\nDéparts spontanés : \n Des fissures de reptations ont aussi été observées localement et peuvent conduire à des avalanches de glissement sur les pentes raides herbeuses ou en roches lisses. Ces avalanches restent le plus souvent de petite taille, mais une taille 2 est possible dans les secteurs d'accumulations. \n\nDéclenchements provoqués : Peu probables, manteau stabilisé par humidification.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : enneigement encore correct grâce aux chutes de la semaine dernière, mais devenu un peu hétérogène après tassement et fonte à basse altitude de la neige récente.\n\nLimites d'enneigement skiables : premières traces de neige vers 1000m, on peut chausser skis et raquettes dès 1100/1200m, épaisseur confortable à partir de 1300/1400m avec une sous-couche maintenant constituée.\n\nQualité de la neige : Neige dure au lever du jour sous les éclaircie nocturnes, regel peu efficace sous les nuages. La neige  s'humidifie en journée avec la course du soleil. Crêtes et sommets souvent pelés, ou en neige dure à très dure.",
+      "text": "Enneigement : enneigement encore correct grâce aux chutes de la semaine dernière, mais devenu un peu hétérogène après tassement et fonte.\n\nLimites d'enneigement skiables : premières traces de neige vers 1000m, on peut chausser skis et raquettes dès 1200 m en nord et 1400 m en sud.\n\nQualité de la neige : Regel de la nuit peu efficace sous le voile d'altitude. La neige est souvent tendre dès le petit matin, ou légèrement crouté en surface. Crêtes et sommets fréquemment pelés. \nPrésence d'une sous-couche à partir de 1400 m en nord.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Variable avec nuages et éclaircies dans la douceur.",
+      "comment": "Le ciel est voilé. L'après-midi, des nuages viennent accrocher les plus haut sommets, et de faibles précipitation tombent en soiée. LPN en baisse.",
       "wind_altitudes_m": [
         1000,
         2000
       ],
       "periods": [
         {
-          "time": "2026-12-29T06:00:00",
-          "sky": 3,
-          "iso0_m": 3300,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 15
-            },
-            {
-              "dir": "NE",
-              "kmh": 35
-            }
-          ]
-        },
-        {
-          "time": "2026-12-29T12:00:00",
-          "sky": 2,
-          "iso0_m": 3400,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 15
-            },
-            {
-              "dir": "NE",
-              "kmh": 30
-            }
-          ]
-        },
-        {
-          "time": "2026-12-29T18:00:00",
-          "sky": 2,
-          "iso0_m": 3500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NE",
-              "kmh": 15
-            },
-            {
-              "dir": "NE",
-              "kmh": 20
-            }
-          ]
-        },
-        {
-          "time": "2026-12-30T00:00:00",
+          "time": "2026-12-30T06:00:00",
           "sky": 6,
           "iso0_m": 3400,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NE",
-              "kmh": 10
+              "dir": "S",
+              "kmh": 25
             },
             {
+              "dir": "SO",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2026-12-30T12:00:00",
+          "sky": 6,
+          "iso0_m": 3000,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
               "dir": "S",
-              "kmh": 15
+              "kmh": 30
+            },
+            {
+              "dir": "SO",
+              "kmh": 45
+            }
+          ]
+        },
+        {
+          "time": "2026-12-30T18:00:00",
+          "sky": 3,
+          "iso0_m": 2400,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 35
+            },
+            {
+              "dir": "SO",
+              "kmh": 55
+            }
+          ]
+        },
+        {
+          "time": "2026-12-31T00:00:00",
+          "sky": 61,
+          "iso0_m": 2100,
+          "rain_snow_m": 1700,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 35
+            },
+            {
+              "dir": "SO",
+              "kmh": 55
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "limits_m": {
         "north": 1100,
-        "south": 1200
+        "south": 1300
       },
       "levels_cm": [
         {

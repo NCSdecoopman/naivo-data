@@ -3,16 +3,16 @@
   "massif": "Vercors",
   "bulletin": {
     "id": 14,
-    "issued_at": "2026-12-28T15:00:00",
-    "valid_until": "2026-12-29T18:00:00",
+    "issued_at": "2026-12-29T16:00:00",
+    "valid_until": "2026-12-30T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 1,
-      "comment": "Indice de risque faible.",
-      "spontaneous": "Peu probables. L'après-midi si éclaircies rare coulée humide. En pentes herbeuses/secteur de reptation, rare avalanche de glissement ? .",
-      "triggered": "Peu probables...",
+      "max_level": 2,
+      "comment": "Indice de risque faible évoluant en limité.",
+      "spontaneous": "Peu probables le matin (neige durcie par regel). L'après-midi et le soir possibles coulées humides ponctuelles en faces Nord, sous 1800m ?  En pentes herbeuses, rares avalanches de glissement",
+      "triggered": "Peu probables, puis l'après-midi quelques minces plaques sommitales sous le vent de Sud. Sous 1800/2000m, possible coulée humide sous les skis, en pentes Nord.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -25,7 +25,7 @@
             "id": "zone1",
             "loc": null,
             "risk": 1,
-            "evolution_to": null,
+            "evolution_to": 2,
             "position": null
           }
         ]
@@ -38,32 +38,32 @@
         },
         "zones": {
           "center": {
-            "text": "1",
-            "risk": 1,
-            "evolution_to": null
+            "text": "1→2",
+            "risk": 2,
+            "evolution_to": 2
           }
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2026-12-30",
-        "label": "Indice de risque limité",
-        "comment": "Mercredi vent de Sud-Ouest doux et plus humide, risque d'avalanche locale en pentes Nord d'altitude, ruptures de petites corniches ?",
+        "max_level": 3,
+        "date": "2026-12-31",
+        "label": "Indice de risque marqué",
+        "comment": "Jeudi  perturbé/frais : 20 puis 25 cm de neige fraîche ventés sur les hauts du Vercors, risque de formations de (petites) plaques instables au passage de skieurs...",
         "trend": "up"
       }
     },
     "dangerous_aspects": {
       "aspects": {
-        "N": false,
-        "NE": false,
+        "N": true,
+        "NE": true,
         "E": false,
         "SE": false,
         "S": false,
         "SW": false,
         "W": false,
-        "NW": false
+        "NW": true
       },
-      "comment": "Rares, humides",
+      "comment": "Altitude/ap-midi",
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_14_VERCORS_rose-pentes.png",
@@ -71,22 +71,17 @@
       }
     },
     "sat": {
-      "primary": 6,
-      "secondary": null,
+      "primary": 4,
+      "secondary": 5,
       "labels": {
-        "6": "Pas de situation prédominante"
+        "4": "Neige humide",
+        "5": "Avalanches de glissement"
       },
-      "icon_key": "sat-6"
+      "icon_key": "sat-4"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-25",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-26",
           "min_cm": 0,
@@ -116,106 +111,112 @@
           "min_cm": 0,
           "max_cm": 0,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2026-12-31",
+          "min_cm": 10,
+          "max_cm": 20,
+          "rain_mm": 5.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 0,
-        "last_48h_max_cm": 0
+        "last_48h_min_cm": 10,
+        "last_48h_max_cm": 20
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "MANTEAU SOUVENT STABILISÉ, TRES RARE AVALANCHE DE GLISSEMENT...",
-      "text": "MANTEAU SOUVENT STABILISÉ, TRES RARE AVALANCHE DE GLISSEMENT...\n\nNeige dense, parfois durcie/croutée par regel (le matin notamment). Ski localement délicat, risque de glissade.\nDéparts spontanés :  Peu probables. \nEn pentes herbeuses, secteur de reptation rare (petite) avalanche de glissement (possible à toute heure). \nSi éclaircies l'après-midi, près des rochers, rare coulée humide ponctuelle ?\nDéclenchements provoqués : Peu probables.\n\nAutres : Des surfaces croutées par regel ou localement durcies/glacées près des hautes crêtes.",
+      "title": "MANTEAU STABILISÉ ;  PUIS QUELQUES MINI PLAQUES, PLUS BAS DE RARES COULEES OU AVALANCHES HUMIDES EN APRES-MIDI/SOIREE ...",
+      "text": "MANTEAU STABILISÉ ;  PUIS QUELQUES MINI PLAQUES, PLUS BAS DE RARES COULEES OU AVALANCHES HUMIDES EN APRES-MIDI/SOIREE ...\n\nPossible humidification en cours d'après-midi, déstabilisation locale des faces Nord... Le matin attention aux surfaces croutées ou durcies par regel.\n\nDéparts spontanés :  Peu probables le matin (manteau crouté par regel nocturne). \nPuis l'après-midi l'atmosphère s'adoucit sous le vent de Sud-Ouest, sous un ciel nuageux. L'humidification peut gagner les faces Nord jusque 1800m et favoriser quelques coulées humides ponctuelles.\nEn pentes herbeuses, secteur de reptation, rares avalanches de glissement (plus probables en fin de journée ou nuit suivante).\nDéclenchements provoqués : Peu de risque de plaque a priori, puis de mini plaques ponctuelles sous le vent de Sud, au dessus de 2000m environ ? \nPlus bas en pentes Nord humidifiées, la neige humide peut partir en coulée ponctuelle sous les skis (en pentes raides)... \n\nAutres :  Surfaces croutées par regel le matin, ou localement glacées près des hautes crêtes.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  L'enneigement s'est récemment dégradé (en Sud et en bas du massif), mais reste correct en combes d'altitude, sur l'Ouest et le Nord du massif...\nLimites skiables : Vers 1100 à 1600m, en prairies.\n\nQualité de la neige :  Neige humide dense, le matin croûtée par regel en altitude. Humidification partielle l'après-midi. En bas du massifs, fonte... En faces d'altitude, restes de congères/neige sculptée par le vent. \nVers les crêtes des zones tendues/glacées et quelques corniches...",
+      "text": "Qualification de l'enneigement :  L'enneigement s'est récemment dégradé (en Sud et en bas du massif), mais reste correct en combes d'altitude, sur l'Ouest et le Nord  du Vercors...\nLimites skiables : Vers 1100/1600m, hors sapins (avec précautions).\n\nQualité de la neige :  Neige humide dense, sans doute croûtée par regel le matin. Humidification l'après-midi jusqu'en faces Nord vers 1800/2000m. En bas du massif, fonte... Vers les crêtes quelques secteurs dégarnis, des zones tendues/glacées et de (petites) corniches...",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Mer de nuages jusque 2000m environ . Brouillard localement givrant en haut de ces brumes. Puis des chances d'éclaircies mardi après-midi ou soir.",
+      "comment": "Eclaircies possibles/regel à l'aube. Ciel voilé puis nuageux en altitude mercredi, vent de Sud-Sud-Ouest se renforçant l'après-midi/ le soir...",
       "wind_altitudes_m": [
         1500,
         2000
       ],
       "periods": [
         {
-          "time": "2026-12-29T06:00:00",
-          "sky": 38,
-          "iso0_m": 1900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 40
-            },
-            {
-              "dir": "NE",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-29T12:00:00",
-          "sky": 4,
-          "iso0_m": 3200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 25
-            },
-            {
-              "dir": "NE",
-              "kmh": 20
-            }
-          ]
-        },
-        {
-          "time": "2026-12-29T18:00:00",
-          "sky": 3,
-          "iso0_m": 3100,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "N",
-              "kmh": 15
-            },
-            {
-              "dir": "NE",
-              "kmh": 15
-            }
-          ]
-        },
-        {
-          "time": "2026-12-30T00:00:00",
-          "sky": 2,
+          "time": "2026-12-30T06:00:00",
+          "sky": 6,
           "iso0_m": 3000,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "E",
+              "dir": "NE",
               "kmh": 10
             },
             {
               "dir": "S",
-              "kmh": 10
+              "kmh": 15
+            }
+          ]
+        },
+        {
+          "time": "2026-12-30T12:00:00",
+          "sky": 6,
+          "iso0_m": 2800,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
+              "kmh": 20
+            },
+            {
+              "dir": "S",
+              "kmh": 25
+            }
+          ]
+        },
+        {
+          "time": "2026-12-30T18:00:00",
+          "sky": 4,
+          "iso0_m": 2600,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
+              "kmh": 40
+            },
+            {
+              "dir": "SO",
+              "kmh": 55
+            }
+          ]
+        },
+        {
+          "time": "2026-12-31T00:00:00",
+          "sky": 61,
+          "iso0_m": 2000,
+          "rain_snow_m": 1700,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
+              "kmh": 45
+            },
+            {
+              "dir": "SO",
+              "kmh": 60
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "limits_m": {
         "north": 1000,
-        "south": 1500
+        "south": 1600
       },
       "levels_cm": [
         {
@@ -226,12 +227,12 @@
         {
           "alt_m": 1500,
           "N": 40,
-          "S": 5
+          "S": 0
         },
         {
           "alt_m": 2000,
           "N": 90,
-          "S": 50
+          "S": 45
         }
       ],
       "icon_key": "snowpack",
