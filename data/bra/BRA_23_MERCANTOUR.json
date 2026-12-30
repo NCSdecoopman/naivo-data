@@ -3,16 +3,16 @@
   "massif": "Mercantour",
   "bulletin": {
     "id": 23,
-    "issued_at": "2026-12-29T16:00:00",
-    "valid_until": "2026-12-30T18:00:00",
+    "issued_at": "2026-12-30T16:00:00",
+    "valid_until": "2026-12-31T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 2,
       "comment": "Au-dessus de 2000m indice de risque limité, plus bas indice faible.",
-      "spontaneous": "rares avalanches de glissement.",
-      "triggered": "rares avalanches de plaque en altitude",
+      "spontaneous": "rares départs de neige fraiche ventée proches des crêtes.",
+      "triggered": "rares petites plaques dans la neige récente ventée en altitude, un peu plus épaisses en ubacs.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -57,11 +57,11 @@
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2026-12-31",
-        "label": "Indice de risque limité",
-        "comment": "Risque en hausse mais restant à priori limité. Formations de quelques plaques avec les faibles chutes de neige ventées.",
-        "trend": "steady"
+        "max_level": 3,
+        "date": "2027-01-01",
+        "label": "Indice de risque marqué",
+        "comment": "Risque limité en matinée, puis devenant marqué en soirée avec le retour de chutes de neige.",
+        "trend": "up"
       }
     },
     "dangerous_aspects": {
@@ -95,12 +95,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-26",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-27",
           "min_cm": 0,
           "max_cm": 0,
@@ -126,106 +120,112 @@
         },
         {
           "date": "2026-12-31",
-          "min_cm": 2,
-          "max_cm": 5,
+          "min_cm": 3,
+          "max_cm": 7,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2027-01-01",
+          "min_cm": 0,
+          "max_cm": 1,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 2,
-        "last_48h_max_cm": 5
+        "last_48h_min_cm": 3,
+        "last_48h_max_cm": 8
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "QUELQUES INSTABILITÉS RÉSIDUELLES EN ALTITUDE",
-      "text": "QUELQUES INSTABILITÉS RÉSIDUELLES EN ALTITUDE \n\nDéclenchements provoqués : au-dessus de 2000/2200 m environ, structures de plaque résiduelles dans les accumulations de neige ventée. Ces instabilités sont plus ou moins faciles à solliciter. En cas de rupture, avalanches souvent petites, plus rarement moyennes. Facteur aggravant : localement dans les versants ombragés, cassure possiblement plus large en cas de sollicitation d’une couche fragile persistante enfouie dans le manteau neigeux. Avalanche moyenne dans ce cas.\n\nDéparts spontanés : rares avalanches de glissement possibles à toute heure du jour et de la nuit, secteurs habituellement exposés (dalles rocheuses, pentes herbeuses raides).",
+      "title": "RARES PETITES INSTABILITÉS DANS LA NEIGE FRAICHE EN ALTITUDE, UN PEU PLUS ÉPAISSES EN UBACS",
+      "text": "RARES PETITES INSTABILITÉS DANS LA NEIGE FRAICHE EN ALTITUDE, UN PEU PLUS ÉPAISSES EN UBACS\n\nDéclenchements provoqués :  rares plaques en formation dans la petite couche de neige fraiche ventée, possibles en toutes orientations, principalement au-dessus de 1800/2000 m environ. Instabilités facile à déclencher par un skieur, générant des avalanches de petite taille. En versant nord-ouest, nord et nord-est, ainsi qu'en versant ouest et est au dessus de 2500 m, un départ de taille moyenne reste non exclus en cas de déstabilisation d'une plaque plus ancienne reposant sur des couche fragiles persistantes enfouies. \nObservables : zones travaillées par le vent, fissures. \n\nDéparts spontanés : rares départs de neige fraiche transportée par le vent à proximité des crêtes, restant de petite taille.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : déficitaire pour une fin décembre, plus particulièrement dans les adrets et à basse altitude.\nDonnées observées : 46 cm à Isola 2000 à 1900 m, 48 cm à la Nivôse de Millefonts à 2430 m.\n\nLimites de l'enneigement skiable : on peut encore chausser les skis à partir de 1700/1800 m en ubacs favorables, mais il faut monter au-delà de 2100/2300 m en adrets. Les épaisseurs de neige restent modestes sous 2000/2200 m en ubacs, ou à toute altitude dans les adrets. Rochers très peu enfouis sur l'ensemble du massif.\n\nÉtat de la neige de surface : le matin, neige croûtée sous 2100/2200 m environ en nord, sous 2500/2800 m en ouest et est, et jusqu'aux plus hautes altitudes du massif en sud suffisamment raide. Humidification limitée en cours de journée aux basses altitudes.\nDans les pentes ombragées d'altitude, le manteau neigeux encore froid a souvent été bien travaillé par le vent : neige dure/glacée ou cartonnée ; encore un peu de neige légère uniquement dans les quelques combes bien abritées.",
+      "text": "Qualification de l'enneigement : déficitaire pour une fin décembre, plus particulièrement dans les adrets et à basse altitude.\nDonnées observées : 44 cm à Isola 2000 à 1900 m, 44 cm à la Nivôse de Millefonts à 2430 m.\n\nLimites de l'enneigement skiable : on peut encore chausser les skis à partir de 1700/1800 m en ubacs favorables, mais il faut monter au-delà de 2100/2300 m en adrets. Les épaisseurs de neige restent modestes sous 2000/2200 m en ubacs, ou à toute altitude dans les adrets. Rochers très peu enfouis sur l'ensemble du massif.\n\nÉtat de la neige de surface : on retrouve le matin un petite couche de neige fraiche ventée reposant généralement sur de la neige dure/croutée, excepté dans certaines combes nord abritées du vent ou la couche de neige meuble est plus importante. \nCrête souvent pelées.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Ciel voilé à couvert en cours de journée. Neige attendue qu'en seconde partie de nuit de mercredi à jeudi. Renforcement du vent.",
+      "comment": "Chutes de neige continues dans la nuit, sous forme d'averses en journée. Cumuls en 24 h de l'ordre de 5/10 cm.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-30T06:00:00",
-          "sky": 6,
-          "iso0_m": 3200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 15
-            },
-            {
-              "dir": "O",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-30T12:00:00",
-          "sky": 6,
-          "iso0_m": 3200,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 10
-            },
-            {
-              "dir": "O",
-              "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2026-12-30T18:00:00",
-          "sky": 4,
-          "iso0_m": 2500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 15
-            },
-            {
-              "dir": "SO",
-              "kmh": 55
-            }
-          ]
-        },
-        {
-          "time": "2026-12-31T00:00:00",
-          "sky": 4,
+          "time": "2026-12-31T06:00:00",
+          "sky": 80,
           "iso0_m": 2000,
-          "rain_snow_m": null,
+          "rain_snow_m": 1600,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
-              "kmh": 30
+              "dir": "O",
+              "kmh": 35
             },
             {
               "dir": "SO",
               "kmh": 60
             }
           ]
+        },
+        {
+          "time": "2026-12-31T12:00:00",
+          "sky": 81,
+          "iso0_m": 1800,
+          "rain_snow_m": 1300,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 40
+            },
+            {
+              "dir": "O",
+              "kmh": 70
+            }
+          ]
+        },
+        {
+          "time": "2026-12-31T18:00:00",
+          "sky": 0,
+          "iso0_m": 1900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 45
+            },
+            {
+              "dir": "O",
+              "kmh": 70
+            }
+          ]
+        },
+        {
+          "time": "2027-01-01T00:00:00",
+          "sky": 0,
+          "iso0_m": 1500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 35
+            },
+            {
+              "dir": "NO",
+              "kmh": 65
+            }
+          ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "limits_m": {
         "north": 1500,
         "south": 1900
