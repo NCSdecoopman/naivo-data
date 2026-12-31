@@ -3,16 +3,16 @@
   "massif": "Chartreuse",
   "bulletin": {
     "id": 7,
-    "issued_at": "2026-12-30T16:00:00",
-    "valid_until": "2026-12-31T18:00:00",
+    "issued_at": "2026-12-31T16:00:00",
+    "valid_until": "2027-01-01T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
-      "comment": "Au-dessus de 1800m indice de risque marqué, plus bas indice limité.",
-      "spontaneous": "Durant les chutes de neige (nuit de mercredi à jeudi surtout), quelques coulées de fraîche/poudreuse, voire une avalanche en pentes/couloirs chargés par le vent",
-      "triggered": "Dès le matin, petites plaques réactives à l'abord des crêtes et sommets, un peu plus épaisses au fil des heures (vent Sud-Ouest puis Ouest)",
+      "comment": "Au-dessus de 1800m indice de risque marqué, plus bas indice limité évoluant en marqué.",
+      "spontaneous": "De plus en plus significatifs en fin d'échéance.",
+      "triggered": "Petites plaques réactives près des crêtes, devenant plus nombreuses et plus épaisses au fil des heures.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -25,7 +25,7 @@
             "id": "zone1",
             "loc": "<1800",
             "risk": 2,
-            "evolution_to": null,
+            "evolution_to": 3,
             "position": "bottom"
           },
           {
@@ -45,9 +45,9 @@
         },
         "zones": {
           "bottom": {
-            "text": "2",
+            "text": "2→3",
             "risk": 2,
-            "evolution_to": null
+            "evolution_to": 3
           },
           "top": {
             "text": "3",
@@ -58,9 +58,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "label": "Indice de risque marqué",
-        "comment": "Vendredi risque d'avalanche bien marqué en Chartreuse, avec 10 cm supplémentaires puis une tempête l'après-midi. Risque de plaques loin des crêtes, et des sommets pelés.\n\nNOTA : dans la nuit de vendredi à samedi 30/40 cm attendus en altitude...",
+        "comment": "Poursuite des chutes de neige samedi et risque de départ spontané en augmentation.",
         "trend": "steady"
       }
     },
@@ -70,12 +70,12 @@
         "NE": true,
         "E": true,
         "SE": true,
-        "S": false,
-        "SW": false,
-        "W": false,
+        "S": true,
+        "SW": true,
+        "W": true,
         "NW": true
       },
-      "comment": "Altitude/crêtes",
+      "comment": null,
       "icon_key": "rose-aspects",
       "image": {
         "filename": "BRA_7_CHARTREUSE_rose-pentes.png",
@@ -94,12 +94,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-27",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-28",
           "min_cm": 1,
@@ -121,112 +115,120 @@
         {
           "date": "2026-12-31",
           "min_cm": 10,
-          "max_cm": 20
+          "max_cm": 20,
+          "rain_mm": 0.0
         },
         {
           "date": "2027-01-01",
-          "min_cm": 8,
-          "max_cm": 15
+          "min_cm": 5,
+          "max_cm": 10,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "min_cm": 20,
+          "max_cm": 30,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 18,
-        "last_48h_max_cm": 35
+        "last_48h_min_cm": 25,
+        "last_48h_max_cm": 40
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "NEIGE FRAICHE VENTEE EN ALTITUDE,  RISQUE DE PLAQUES A L'ABORD DES CRETES...",
-      "text": "NEIGE FRAICHE VENTEE EN ALTITUDE,  RISQUE DE PLAQUES A L'ABORD DES CRETES...\n\nJeudi, 15/20 puis 25 cm de fraîche attendus sur les hauts de Chartreuse, soufflés vers les crêtes et sommets.\n\nDéclenchements provoqués : Risque accidentel  en altitude, notamment à proximité des crêtes, en pentes chargées par le vent de Sud-Ouest puis Ouest. Ces plaques sont en cours de formation jeudi et pourrait s'épaissir localement au fil des giboulées et du travail du vent... Structures peu volumineuses a priori mais temporairement instables et suffisantes pour bousculer un skieur.\nIndices observables : Chasse neige en cours, fissures sous les skis, proximités de secteurs dégarnis...\nPlus bas que 1800m environ, moins de vent et meilleure accroche attendue avec la sous-couche.\nDéparts spontanés :  Surtout durant les chutes de neige (nuit de mercredi à jeudi), des coulées poudreuses, voire une avalanche dans un couloir chargé par le vent.\nJeudi plutôt de fines coulées froides en altitude, vers les falaises, en pentes très raides...Lors d'éclaircies, quelques boules humides.\n\nAutres : vers hautes crêtes ressortent parfois des surfaces durcies/glacées.",
+      "title": "Manteau neigeux de plus en plus instable.",
+      "text": "Manteau neigeux de plus en plus instable.\n\nCe jeudi matin, on relève 15/20 cm de neige fraîche dans les pentes sommitales. Les averses vont déposer de nouveau 5/10 cm d'ici vendredi matin, avant la mise en place de chutes conséquentes à partir de la mi-journée de vendredi, accompagnées d'un vent tempétueux.\n\nDéclenchements provoqués : Jusqu'en mi-journée de vendredi, l'instabilité du manteau neigeux, due à la neige récente plus ou moins ventée, sera surtout présente au dessus de 1800 m. L'après-midi, le vent de sud-ouest à ouest tempétueux et les nouvelles chutes vont faire croître le risque de déclenchement à toutes les altitudes et dans toutes les orientations. Les plaques vont progressivement devenir plus réactives et mobiliser de plus grandes quantités de neige.\n\nDéparts spontanés :  Très peu d'activité jusqu'en début d'après-midi de vendredi. Ensuite, avec l'épaississement de la couche de neige fraîche au fil des heures,, les départs spontanés de neige poudreuse vont gagner en fréquence et en volume. Ce n'est qu'en milieu de nuit suivante que les premières grandes avalanches pourront se produire naturellement.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  L'enneigement va s'améliorer en moyenne montagne, mais restera faible plus bas que 1400/1700m (rochers affleurants ou juste recouverts).\nLimites skiables : Vers 1200/1600m, hors sapins.\n\nQualité de la neige :  Au dessus des forêts, neige poudreuse assez ventée (neige roulée en surface). Vers les crêtes quelques congères/plaques en formation. Plus bas que 1600m environ, neige légèrement humidifiée lors d'éclaircies, fraîche parfois collante...",
+      "text": "Qualification de l'enneigement :  L'enneigement est faible à basse altitude et à peine correct au dessus de 1800 m, mais il va nettement s'améliorer avec les chutes attendues samedi.\nLimites skiables : Vers 1300/1700 m selon les versants, \nQualité de la neige :  Au dessus des forêts, neige poudreuse souvent ventée (parfois neige roulée en surface). Vers les crêtes quelques congères sont visibles.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Front neigeux durant la nuit de mer/jeudi (15/20 cm ventés). Jeudi plus frais, nuageux, de brèves giboulées (5 cm locaux), vent d'Ouest en altitude",
+      "comment": null,
       "wind_altitudes_m": [
         1500,
         2000
       ],
       "periods": [
         {
-          "time": "2026-12-31T06:00:00",
-          "sky": 80,
-          "iso0_m": 2000,
-          "rain_snow_m": 1600,
+          "time": "2027-01-01T06:00:00",
+          "sky": 70,
+          "iso0_m": 1200,
+          "rain_snow_m": 700,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "SO",
-              "kmh": 45
+              "kmh": 35
             },
             {
-              "dir": "SO",
-              "kmh": 55
+              "dir": "O",
+              "kmh": 60
             }
           ]
         },
         {
-          "time": "2026-12-31T12:00:00",
-          "sky": 81,
+          "time": "2027-01-01T12:00:00",
+          "sky": 61,
+          "iso0_m": 1200,
+          "rain_snow_m": 600,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
+              "kmh": 45
+            },
+            {
+              "dir": "SO",
+              "kmh": 75
+            }
+          ]
+        },
+        {
+          "time": "2027-01-01T18:00:00",
+          "sky": 63,
+          "iso0_m": 1600,
+          "rain_snow_m": 1100,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
+              "kmh": 75
+            },
+            {
+              "dir": "SO",
+              "kmh": 90
+            }
+          ]
+        },
+        {
+          "time": "2027-01-02T00:00:00",
+          "sky": 63,
           "iso0_m": 1500,
           "rain_snow_m": 1100,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
-              "kmh": 40
+              "dir": "O",
+              "kmh": 35
             },
             {
               "dir": "O",
-              "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2026-12-31T18:00:00",
-          "sky": 80,
-          "iso0_m": 1300,
-          "rain_snow_m": 1000,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 30
-            },
-            {
-              "dir": "O",
-              "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2027-01-01T00:00:00",
-          "sky": 61,
-          "iso0_m": 1100,
-          "rain_snow_m": 800,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 30
-            },
-            {
-              "dir": "O",
-              "kmh": 55
+              "kmh": 75
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "limits_m": {
         "north": 1100,
-        "south": 1600
+        "south": 1500
       },
       "levels_cm": [
         {
@@ -236,13 +238,13 @@
         },
         {
           "alt_m": 1500,
-          "N": 30,
-          "S": 0
+          "N": 40,
+          "S": 5
         },
         {
           "alt_m": 2000,
-          "N": 90,
-          "S": 30
+          "N": 110,
+          "S": 50
         }
       ],
       "icon_key": "snowpack",
