@@ -3,17 +3,17 @@
   "massif": "Maurienne",
   "bulletin": {
     "id": 9,
-    "issued_at": "2026-12-30T16:00:00",
-    "valid_until": "2026-12-31T18:00:00",
+    "issued_at": "2026-12-31T16:00:00",
+    "valid_until": "2027-01-01T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 3,
-      "comment": "Indice de risque limité évoluant en marqué.",
-      "spontaneous": "Rares départs en cours/fin  de journée quand le cumul deviendra critique",
-      "triggered": "Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
-      "notice": null,
+      "max_level": 4,
+      "comment": "Indice de risque marqué évoluant en fort.",
+      "spontaneous": "En fin de journée une fois les forts cumuls atteint",
+      "triggered": "Plaques réactives en place dès le matin",
+      "notice": "FORT RISQUE D'AVALANCHE",
       "vigilance": null,
       "localization": {
         "type": "none",
@@ -24,8 +24,8 @@
           {
             "id": "zone1",
             "loc": null,
-            "risk": 2,
-            "evolution_to": 3,
+            "risk": 3,
+            "evolution_to": 4,
             "position": null
           }
         ]
@@ -38,17 +38,17 @@
         },
         "zones": {
           "center": {
-            "text": "2→3",
-            "risk": 3,
-            "evolution_to": 3
+            "text": "3→4",
+            "risk": 4,
+            "evolution_to": 4
           }
         }
       },
       "j2": {
-        "max_level": 3,
-        "date": "2027-01-01",
-        "label": "Indice de risque marqué",
-        "comment": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Fort cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces fortes chutes ventées.",
+        "max_level": 4,
+        "date": "2027-01-02",
+        "label": "Indice de risque fort",
+        "comment": "Poursuite des chutes de neige toute la journée mais avec des intensités de plus en plus faibles. Fort risque de départs spontanées pendant les chutes avec quelques enjeux routiers pouvant être atteint ou approcher en cours de journée au dessus de 1500m.",
         "trend": "steady"
       }
     },
@@ -72,21 +72,16 @@
     },
     "sat": {
       "primary": 1,
-      "secondary": null,
+      "secondary": 2,
       "labels": {
-        "1": "Neige fraîche"
+        "1": "Neige fraîche",
+        "2": "Neige ventée"
       },
       "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-27",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-28",
           "min_cm": 1,
@@ -108,7 +103,7 @@
         {
           "date": "2026-12-31",
           "min_cm": 10,
-          "max_cm": 20,
+          "max_cm": 25,
           "rain_mm": 0.0
         },
         {
@@ -116,122 +111,128 @@
           "min_cm": 10,
           "max_cm": 15,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2027-01-02",
+          "min_cm": 30,
+          "max_cm": 40,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 20,
-        "last_48h_max_cm": 35
+        "last_48h_min_cm": 40,
+        "last_48h_max_cm": 55
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques",
-      "text": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques\n\nDéclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(15/30 cm attendu  d''est en ouest à 2000m d'ici jeudi minuit)  Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin  après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en  tous versants  en cours de journée et surtout soirée avec l'intensification  des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 en cours de journée rare taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps  puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent )  On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
+      "title": "Risque 3 accidentel en journée devenant un risque 4 naturel en soirée et nuit suivante avec les forts cumuls attendus apporté par la tempête Eric",
+      "text": "Risque 3 accidentel en journée devenant un risque 4 naturel en soirée et nuit suivante avec les forts cumuls attendus apporté par la tempête Eric\n\nDéclenchements provoqués : Quelques  plaques en place formées par les chutes et le vent de ces dernières heures. Ces nouvelles plaques très réactives au passage d'un skieur se  trouvent  plutôt en versant  Est, Nord Est, et Nord. Elles sont assez dures dans les secteurs les plus ventés proche des crêtes et plus friables et d'aspect poudreux en dessous en milieu de pente. Les cassures commencent à être conséquente avec  30 à 50 cm dès ce vendredi matin donnant des Tailles 1 à 2 suivant la bonne étendue ou non de la propagation des cassures.  Les fortes chutes ventées arrivant en début d'après midi vont faire grossir ces plaques et en former de nouvelles.   \nDéparts spontanés : Peu probable  en matinée pendant la période sans précipitations. Par contre ensuite avec l'arrivée de la tempête Eric et ses fortes chutes de neige ( jusqu'à 7cm/h en fin d'après midi) les cumuls critiques de neige fraiche vont vite être atteint et ce dès le début de soirée donnant les premières avalanches spontanées de poudreuse dans les pentes et couloir raides.  Taille 2  puis  3 en soirée de vendredi. En soirée et nuit de vendredi à samedi  le risque devient alors Fort (risque 4) avec des routes d'altitude qui pourraient commencer à être touchées ou approchées au dessus de 1500m .",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Correct  pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes.\n\nLimites skiables : en nord dès 1300/1400 m  En sud, plutôt 1600 m.\n \nQualité de la neige : Ce jeudi matin on trouvera une saupoudrage  de fraiche dès 1300m,  5/10 cm à 1500m et 15/20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en de rares pentes  Nord-Ouest à Nord-Est abrité du vent  où elle reposera sur de la vielle poudre (couche fragile)",
+      "text": "Enneigement : Bon pour la saison au dessus de 1500m, faible en dessous même si blanc vendredi matin dès 800m. Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes.\n\nLimites skiables : en nord dès 1400 m . En sud, plutôt 1500/1600 m.\n \nQualité de la neige : Ce vendredi matin on trouvera une saupoudrage  de fraiche dès 800/1000m,  10/15 cm à 1500m et une bonne couche de poudre dans les zones protégées en bordure des arbres. Au dessus de la limite des arbres neige beaucoup plus travaillée par le vent avec de grosses accumulations et congères sous le vent et quelques coins bien pelés par ailleurs.   Avec les fortes chutes attendues dans l'après midi et soirée la neige va devenir profonde et lourde .",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Chute de neige dans la nuit, puis jeudi  en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi",
+      "comment": "Chute de neige modéré cette nuit puis accalmie ce vendredi matin  avant l'arrivée de la tempête en début d'après midi et ses fortes chutes et fortes rafales",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2026-12-31T06:00:00",
-          "sky": 80,
-          "iso0_m": 2100,
+          "time": "2027-01-01T06:00:00",
+          "sky": 61,
+          "iso0_m": 1300,
+          "rain_snow_m": 1100,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 40
+            },
+            {
+              "dir": "NO",
+              "kmh": 65
+            }
+          ]
+        },
+        {
+          "time": "2027-01-01T12:00:00",
+          "sky": 4,
+          "iso0_m": 1500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 55
+            },
+            {
+              "dir": "NO",
+              "kmh": 75
+            }
+          ]
+        },
+        {
+          "time": "2027-01-01T18:00:00",
+          "sky": 63,
+          "iso0_m": 1800,
           "rain_snow_m": 1400,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "SO",
-              "kmh": 45
+              "kmh": 55
             },
             {
               "dir": "O",
-              "kmh": 60
+              "kmh": 85
             }
           ]
         },
         {
-          "time": "2026-12-31T12:00:00",
-          "sky": 80,
-          "iso0_m": 1700,
-          "rain_snow_m": 1200,
+          "time": "2027-01-02T00:00:00",
+          "sky": 63,
+          "iso0_m": 1500,
+          "rain_snow_m": 1100,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
-              "kmh": 45
+              "dir": "O",
+              "kmh": 50
             },
             {
-              "dir": "NO",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2026-12-31T18:00:00",
-          "sky": 80,
-          "iso0_m": 1400,
-          "rain_snow_m": 800,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 40
-            },
-            {
-              "dir": "NO",
-              "kmh": 55
-            }
-          ]
-        },
-        {
-          "time": "2027-01-01T00:00:00",
-          "sky": 61,
-          "iso0_m": 1100,
-          "rain_snow_m": 700,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 40
-            },
-            {
-              "dir": "NO",
-              "kmh": 55
+              "dir": "O",
+              "kmh": 75
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "limits_m": {
-        "north": 1300,
-        "south": 1600
+        "north": 1200,
+        "south": 1300
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 35,
-          "S": 0
+          "N": 40,
+          "S": 10
         },
         {
           "alt_m": 2000,
-          "N": 70,
-          "S": 50
+          "N": 90,
+          "S": 70
         },
         {
           "alt_m": 2500,
-          "N": 110,
-          "S": 80
+          "N": 130,
+          "S": 100
         }
       ],
       "icon_key": "snowpack",
