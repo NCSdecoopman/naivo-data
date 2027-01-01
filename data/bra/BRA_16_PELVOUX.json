@@ -3,16 +3,16 @@
   "massif": "Pelvoux",
   "bulletin": {
     "id": 16,
-    "issued_at": "2026-12-31T16:00:00",
-    "valid_until": "2027-01-01T18:00:00",
+    "issued_at": "2027-01-01T16:00:00",
+    "valid_until": "2027-01-02T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 4,
-      "comment": "Indice de risque marqué évoluant en fort.",
-      "spontaneous": "avalanches de taille moyenne à grande au fil des chutes l'après-midi. Une rare très grande non exclue en soirée et nuit de vendredi à samedi.",
-      "triggered": "instabilités très facilement déclenchables dans la neige récente, de plus en plus nombreuses et épaisses au fil des chutes.",
+      "comment": "Indice de risque fort.",
+      "spontaneous": "avalanches de taille moyenne à grande en cours de nuit et samedi en journée. Une très grande possible dans certains couloirs.",
+      "triggered": "nombreuses instabilités très facilement déclenchables dans la neige fraîche et très épaisses.",
       "notice": "FORT RISQUE D'AVALANCHE",
       "vigilance": "ORANGE",
       "localization": {
@@ -24,8 +24,8 @@
           {
             "id": "zone1",
             "loc": null,
-            "risk": 3,
-            "evolution_to": 4,
+            "risk": 4,
+            "evolution_to": null,
             "position": null
           }
         ]
@@ -38,17 +38,17 @@
         },
         "zones": {
           "center": {
-            "text": "3→4",
+            "text": "4",
             "risk": 4,
-            "evolution_to": 4
+            "evolution_to": null
           }
         }
       },
       "j2": {
         "max_level": 4,
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "label": "Indice de risque fort",
-        "comment": "Maintien d'un risque fort. les chutes de neige se maintiennent en journée de samedi et apportent encore des cumuls significatifs. Manteau neigeux très instable.",
+        "comment": "Maintien d'un risque fort. Présence de nombreuses instabilités en toute orientation et très facilement déclenchables.",
         "trend": "steady"
       }
     },
@@ -72,22 +72,15 @@
     },
     "sat": {
       "primary": 1,
-      "secondary": 2,
+      "secondary": null,
       "labels": {
-        "1": "Neige fraîche",
-        "2": "Neige ventée"
+        "1": "Neige fraîche"
       },
       "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-28",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-29",
           "min_cm": 0,
@@ -117,40 +110,80 @@
           "min_cm": 40,
           "max_cm": 80,
           "rain_mm": 0.0
+        },
+        {
+          "date": "2027-01-03",
+          "min_cm": 15,
+          "max_cm": 30,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 47,
-        "last_48h_max_cm": 95
+        "last_48h_min_cm": 55,
+        "last_48h_max_cm": 110
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "MANTEAU NEIGEUX DEVENANT TRÈS INSTABLE – NOMBREUSES INSTABILITÉS EN FORMATION L'APRÈS-MIDI DANS LA NEIGE FRAÎCHE AVEC LES ABONDANTES CHUTES DE NEIGE",
-      "text": "MANTEAU NEIGEUX DEVENANT TRÈS INSTABLE – NOMBREUSES INSTABILITÉS EN FORMATION L'APRÈS-MIDI DANS LA NEIGE FRAÎCHE AVEC LES ABONDANTES CHUTES DE NEIGE\n\nDéparts spontanés : avalanches ponctuelles de neige fraîche, devenant de plus en plus nombreuses et grandes au fil des chutes de neige qui s’intensifient en cours d’après-midi. Avalanches de taille petite à moyenne (taille 1 à 2) l’après-midi devenant potentiellement grande à très grande (taille 3 à 4) en soirée et nuit de vendredi à samedi notamment dans les pentes les plus chargées en coeur de massif.\n\nDéclenchements provoqués : le matin, des instabilités sont en place formées par les chutes de neige ventées de la nuit de mercredi à jeudi et jeudi en journée. Elles sont facilement déclenchables, présentes en toute orientation et provoquent des avalanches de taille petite à moyenne.\nDès la mi-journée : instabilités en formation devenant très nombreuses avec les abondantes chutes de neige ventées vendredi après-midi et dans la nuit de vendredi à samedi. Elles sont présentes en toute orientation, très facilement déclenchables par un seul pratiquant et difficiles à détecter car dans la neige fraîche. Elles génèrent des avalanches de taille moyenne à grande (taille 2 à 3), voire très grande (taille 4) dans les fortes accumulations en altitude (jusqu’à 80 cm à 1 m de neige fraîche en coeur du massif) ou dans le cas de la sollicitation d'une couche fragile plus profondément enfouie présente dans les orientations ouest, nord et est.",
+      "title": "MANTEAU NEIGEUX TRÈS INSTABLE – NOMBREUSES INSTABILITÉS DANS LA NEIGE FRAÎCHE",
+      "text": "MANTEAU NEIGEUX TRÈS INSTABLE – NOMBREUSES INSTABILITÉS DANS LA NEIGE FRAÎCHE \n\nDéparts spontanés : avalanches ponctuelles de neige fraîche, nombreuses en cours de nuit de vendredi à samedi et samedi matin. Taille moyenne à grande (taille 2 à 3) la plupart du temps, mais une très grande avalanche est largement possible dans les couloirs bien chargés en coeur de massif et pouvant donc atteindre des infrastructures routières.\n\nDéclenchements provoqués : de très nombreuses instabilités sont en place formées par les abondantes chutes de neige. Elles sont présentes en toute orientation, très facilement déclenchables par un seul pratiquant, volumineuses, mais difficiles à détecter car dans la neige fraîche. Elles peuvent être localement durcies par le vent, notamment à proximité des crêtes et ruptures de pente. Elles génèrent des avalanches de taille moyenne à grande (taille 2 à 3), voire très grande (taille 4) dans les fortes accumulations en altitude (jusqu’à 80 cm à 1 m de neige fraîche) ou dans le cas de la sollicitation d'une couche fragile plus profondément enfouie présente dans les orientations ouest, nord et est.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  auparavant déficitaire pour une fin décembre avant les chutes de neige, et notamment en fond de vallée où il était quasi absent, il s'améliore avec les chutes de neige significatives la nuit de mercredi à jeudi et devient correct pour un début janvier.\nDonnées observées : 220 cm à la Nivôse des Écrins à 2970 m, 119 cm de neige totale au Pré de Mme Carle à 1900 m, valeur pas forcément représentative de tout le massif. \n\nLimite de l'enneigement skiable : vers 1400 m en ubacs, plutôt 1800/2000 m en adrets, ou un peu plus bas en alpages herbeux. La chute ce jeudi est encore un peu juste pour rendre tous les itinéraires en adrets de moyenne altitude sereinement skiables. \n\nÉtat de la neige de surface : vendredi matin, on retrouve une couche de neige fraîche de 10/20 cm, localement 30/40 cm, tombée dans la nuit de mercredi à jeudi et jeudi en journée sous forme d'averses, rapidement densifiée par le vent de nord-ouest en journée. Elle reste froide en toute orientation, très légère en forêts et secteurs bien abrités du vent. Cette neige fraîche repose sur un manteau généralement bien durci par le vent ou le regel.",
+      "text": "Qualification de l'enneigement :  enneigement s'améliorant nettement avec les fortes chutes de neige de ce début d'année. Il devient excédentaire à toute altitude, et même largement excédentaire à haute altitude. \nDonnées observées : 218 cm à la Nivôse des Écrins à 2970 m, 125 cm de neige totale au Pré de Mme Carle à 1900 m. \n\nLimite de l'enneigement skiable : en vallées avec les fortes chutes de neige. \n\nÉtat de la neige de surface : samedi matin, couche de neige fraîche significative jusqu'en vallées avec souvent 40/60 cm, localement 80 cm à 1 m en montagne au coeur des Écrins. Neige souvent légère en vallées et dans les secteurs abrités du vent, plus dense sur les crêtes et sommets exposés au vent.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Averses éparses le matin se généralisant à la mi-journée et s'intensifiant en cours d'après-midi et soirée. Cumuls abondants jusqu'en vallées (30/40 cm d’ici à samedi matin) et jusqu’à 60/80 cm voire 1 m en altitude.",
+      "comment": "Fortes chutes de neige la nuit et en matinée, s'atténuant à la mi-journée. Averses l'après-midi. Cumuls importants en montagne : 80 cm à 1 m.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2027-01-01T06:00:00",
-          "sky": 80,
-          "iso0_m": 1200,
-          "rain_snow_m": 800,
+          "time": "2027-01-02T06:00:00",
+          "sky": 63,
+          "iso0_m": 1600,
+          "rain_snow_m": 1000,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "O",
+              "kmh": 45
+            },
+            {
+              "dir": "O",
+              "kmh": 50
+            }
+          ]
+        },
+        {
+          "time": "2027-01-02T12:00:00",
+          "sky": 63,
+          "iso0_m": 1600,
+          "rain_snow_m": 1000,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "O",
+              "kmh": 25
+            },
+            {
+              "dir": "O",
+              "kmh": 40
+            }
+          ]
+        },
+        {
+          "time": "2027-01-02T18:00:00",
+          "sky": 61,
+          "iso0_m": 1200,
+          "rain_snow_m": 1200,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
               "kmh": 40
             },
             {
@@ -160,52 +193,18 @@
           ]
         },
         {
-          "time": "2027-01-01T12:00:00",
-          "sky": 61,
-          "iso0_m": 1200,
-          "rain_snow_m": 800,
+          "time": "2027-01-03T00:00:00",
+          "sky": 80,
+          "iso0_m": 700,
+          "rain_snow_m": 500,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
-              "kmh": 25
-            },
-            {
-              "dir": "SO",
+              "dir": "NO",
               "kmh": 40
-            }
-          ]
-        },
-        {
-          "time": "2027-01-01T18:00:00",
-          "sky": 63,
-          "iso0_m": 1500,
-          "rain_snow_m": 800,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 50
             },
             {
-              "dir": "SO",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T00:00:00",
-          "sky": 63,
-          "iso0_m": 1700,
-          "rain_snow_m": 1000,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 45
-            },
-            {
-              "dir": "SO",
+              "dir": "NO",
               "kmh": 65
             }
           ]
@@ -213,7 +212,7 @@
       ]
     },
     "snowpack": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "limits_m": {
         "north": 1000,
         "south": 1000
@@ -221,18 +220,18 @@
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 30,
-          "S": 15
+          "N": 35,
+          "S": 20
         },
         {
           "alt_m": 2000,
-          "N": 80,
-          "S": 40
+          "N": 90,
+          "S": 50
         },
         {
           "alt_m": 2500,
-          "N": 140,
-          "S": 100
+          "N": 150,
+          "S": 110
         }
       ],
       "icon_key": "snowpack",

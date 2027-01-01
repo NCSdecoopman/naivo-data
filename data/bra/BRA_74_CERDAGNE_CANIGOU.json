@@ -3,8 +3,8 @@
   "massif": "Cerdagne Canigou",
   "bulletin": {
     "id": 74,
-    "issued_at": "2026-12-31T17:00:00",
-    "valid_until": "2027-01-01T18:00:00",
+    "issued_at": "2027-01-01T16:00:00",
+    "valid_until": "2027-01-02T18:00:00",
     "amended": false
   },
   "evalbra": {
@@ -12,7 +12,7 @@
       "max_level": 1,
       "comment": "Indice de risque faible.",
       "spontaneous": "Très peu probables",
-      "triggered": "Peu de neige",
+      "triggered": "Peu de neige sur le massif",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 1,
-        "date": "2027-01-02",
+        "date": "2027-01-03",
         "label": "Indice de risque faible",
-        "comment": "A priori peu d'évolution à attendre ce samedi",
+        "comment": "Peu d'évolution à attendre sans nouvel apport vraiment significatif de neige.",
         "trend": "steady"
       }
     },
@@ -82,11 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-28",
-          "min_cm": 0,
-          "max_cm": 0
-        },
-        {
           "date": "2026-12-29",
           "min_cm": 0,
           "max_cm": 0
@@ -104,94 +99,65 @@
         {
           "date": "2027-01-01",
           "min_cm": 0,
-          "max_cm": 2
+          "max_cm": 1
         },
         {
           "date": "2027-01-02",
           "min_cm": 0,
           "max_cm": 0,
-          "rain_mm": 0.0
+          "rain_mm": 1.0
+        },
+        {
+          "date": "2027-01-03",
+          "min_cm": 1,
+          "max_cm": 3
         }
       ],
       "totals": {
-        "last_48h_min_cm": 0,
-        "last_48h_max_cm": 2
+        "last_48h_min_cm": 1,
+        "last_48h_max_cm": 3
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Maigre enneigement",
-      "text": "Maigre enneigement\n\nLe manteau neigeux est encore très peu épais que ce soit du côté du Canigou ou dans le secteur du Puigmal, en général insuffisamment épais pour provoquer une avalanche significative.\n\nDéclenchements provoqués :\nLes quelques chutes de neige récentes ont pu former des structures de plaques peu épaisses par endroits sous l'action du vent. Hormis quelques configurations particulières et très localisées  (goulets, verrous, hauts de couloirs), les conditions d'un déclenchement demeurent rares, avec peu de neige mobilisable.\nSinon, les aspérités du terrain sont encore visibles, et sont autant de points d'ancrage qui défavorisent les déclenchements d'avalanches.\n\nDéparts spontanés :\nPeu probables.",
+      "title": "Enneigement encore faible",
+      "text": "Enneigement encore faible\n\nLe manteau neigeux est encore très peu épais que ce soit du côté du Canigou ou dans le secteur du Puigmal, en général insuffisamment épais pour provoquer une avalanche.\n\nDéclenchements provoqués :\nPeu probables. Les aspérités du terrain sont encore visibles, et sont autant de points d'ancrage qui défavorisent les déclenchements d'avalanches. \nLes rares chutes de neige ventées ont pu former des structures de plaques très peu épaisses par endroits. Hormis quelques configurations particulières et très localisées (goulets, verrous, hauts de couloirs), les conditions d'un déclenchement sont rares, avec peu de neige mobilisable.\n\nDéparts spontanés :\nPeu probables.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec un seul épisode neigeux significatif depuis le début de la saison. La plupart des sommets sont dépourvus de neige dans les pentes ensoleillées. Les très modestes chutes de neige de ce jeudi n'y changent pas grand-chose pour le moment. \n\nQualité de la neige :\nLa neige est souvent dure, seules les combes d'altitude abritées conservent un peu de neige souvent tassée. Humidification quasi généralisée en journée au soleil aux endroits où il reste de la neige.\nAttention à la présence de glace par regel sur les sentiers même à assez basse altitude.",
+      "text": "Enneigement :\nL'enneigement est pour le moment bien maigre avec un seul épisode neigeux significatif depuis le début de la saison. La plupart des sommets sont dépourvus de neige dans les pentes ensoleillées. Les modestes chutes de neige récentes ne changent pas beaucoup la situation.\n\nQualité de la neige :\nLa neige déjà présente est souvent dense et tassée. Quelques faibles chutes de neige en journée vont venir redonner un aspect un peu plus hivernal aux montagnes jusqu'à basse altitude. \nAttention à la présence de glace par regel sur les sentiers même à assez basse altitude.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Venté; alternance de passages nuageux et d'éclaircies",
+      "comment": "Quelques maigres chutes de neige arrivant atténuées par l'ouest. Renforcement du vent de nord-ouest en cours de journée de samedi.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2027-01-01T06:00:00",
-          "sky": 6,
-          "iso0_m": 1500,
-          "rain_snow_m": null,
+          "time": "2027-01-02T06:00:00",
+          "sky": 3,
+          "iso0_m": 2700,
+          "rain_snow_m": 1900,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "O",
-              "kmh": 30
+              "dir": "SO",
+              "kmh": 35
             },
             {
-              "dir": "NO",
+              "dir": "SO",
               "kmh": 60
             }
           ]
         },
         {
-          "time": "2027-01-01T12:00:00",
-          "sky": 3,
-          "iso0_m": 1900,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 20
-            },
-            {
-              "dir": "O",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2027-01-01T18:00:00",
-          "sky": 6,
-          "iso0_m": 2500,
-          "rain_snow_m": null,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 45
-            },
-            {
-              "dir": "O",
-              "kmh": 85
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T00:00:00",
-          "sky": 6,
-          "iso0_m": 2600,
-          "rain_snow_m": null,
+          "time": "2027-01-02T12:00:00",
+          "sky": 81,
+          "iso0_m": 2300,
+          "rain_snow_m": 1700,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -200,14 +166,48 @@
             },
             {
               "dir": "O",
-              "kmh": 80
+              "kmh": 65
+            }
+          ]
+        },
+        {
+          "time": "2027-01-02T18:00:00",
+          "sky": 81,
+          "iso0_m": 2200,
+          "rain_snow_m": 1500,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 65
+            },
+            {
+              "dir": "NO",
+              "kmh": 85
+            }
+          ]
+        },
+        {
+          "time": "2027-01-03T00:00:00",
+          "sky": 81,
+          "iso0_m": 1600,
+          "rain_snow_m": 1100,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 65
+            },
+            {
+              "dir": "NO",
+              "kmh": 85
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "limits_m": {
         "north": 1500,
         "south": 2500
