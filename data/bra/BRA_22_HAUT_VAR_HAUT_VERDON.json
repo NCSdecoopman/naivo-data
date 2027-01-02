@@ -3,18 +3,18 @@
   "massif": "Haut-Var Haut-Verdon",
   "bulletin": {
     "id": 22,
-    "issued_at": "2027-01-01T16:00:00",
-    "valid_until": "2027-01-02T18:00:00",
+    "issued_at": "2027-01-02T16:00:00",
+    "valid_until": "2027-01-03T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 4,
       "comment": "Indice de risque fort.",
-      "spontaneous": "nombreux départs volumineux le matin, se raréfiant l'après-midi mais restant possible avec le transport par le vent.",
-      "triggered": "Nombreuses plaques épaisses dans la neige fraiches, possibles en toutes orientations.",
+      "spontaneous": "Nombreux sous l'effet du vent, de grande taille à haute altitude",
+      "triggered": "Nombreuses instabilités formées par le vent sur l'épaisse couche de neige fraîche",
       "notice": "FORT RISQUE D'AVALANCHE",
-      "vigilance": "ORANGE",
+      "vigilance": null,
       "localization": {
         "type": "none",
         "threshold_m": null,
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 4,
-        "date": "2027-01-03",
+        "date": "2027-01-04",
         "label": "Indice de risque fort",
-        "comment": "Maintien d'un risque accidentel fort avec toujours de nombreuses plaques épaisses faciles à déclencher dans la neige récente.",
+        "comment": "Lente stabilisation. Nombreuses instabilités encore facilement déclenchables et très volumineuses en altitude, notamment en Haut Verdon. Maintien probable en indice de risque fort.",
         "trend": "steady"
       }
     },
@@ -72,21 +72,16 @@
     },
     "sat": {
       "primary": 1,
-      "secondary": null,
+      "secondary": 2,
       "labels": {
-        "1": "Neige fraîche"
+        "1": "Neige fraîche",
+        "2": "Neige ventée"
       },
       "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-29",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-30",
           "min_cm": 0,
@@ -107,84 +102,54 @@
         },
         {
           "date": "2027-01-02",
-          "min_cm": 30,
+          "min_cm": 40,
           "max_cm": 70,
           "rain_mm": 0.0
         },
         {
           "date": "2027-01-03",
-          "min_cm": 1,
-          "max_cm": 20,
-          "rain_mm": 0.0
+          "min_cm": 10,
+          "max_cm": 30
+        },
+        {
+          "date": "2027-01-04",
+          "min_cm": 0,
+          "max_cm": 0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 31,
-        "last_48h_max_cm": 90
+        "last_48h_min_cm": 10,
+        "last_48h_max_cm": 30
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "FORTE CRUE AVALANCHEUSE EN MATINÉE AVEC DE NOMBREUX DÉPARTS VOLUMINEUX.",
-      "text": "FORTE CRUE AVALANCHEUSE EN MATINÉE AVEC DE NOMBREUX DÉPARTS VOLUMINEUX. \n\nDéparts spontanés : nombreux départs ponctuels pendant les chutes possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, même à basse altitude. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes sur le Haut-Verdon où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nDes routes ou infrastructures de montagne peuvent être touchés en altitude, sur le Haut-Verdon et autour d'Estenc. \nL'après-midi les départs spontanés se raréfient avec l'arrêt des précipitations, mais reste possibles en lien avec le transport par le vent de nord-ouest. \n\nDéclenchements provoqués :  nombreuses plaques très instables en place dans l'épaisse couche de neige fraiche, possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, dès 1600/1700 m en Ubacs. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations.\nPlaques d'aspect friable difficiles à détecter en général, plus évidentes dans les zones d'accumulations proches des crêtes.",
+      "title": "MANTEAU NEIGEUX ENCORE TRÈS INSTABLE, DÉPARTS POTENTIELLEMENT TRÈS VOLUMINEUX",
+      "text": "MANTEAU NEIGEUX ENCORE TRÈS INSTABLE, DÉPARTS POTENTIELLEMENT TRÈS VOLUMINEUX\n\nDéparts spontanés : nombreux départs de taille moyenne (taille 2), pilotés par le vent de nord. Des départs de grande taille (taille 3) sont possibles en Haut Verdon, et une très grande avalanche (taille 4) ne peut être exclue en cas de départ de plaque à vent en couloirs d'avalanches encore remplis de neige fraîche. Le cas échéant, ces très grandes avalanches pourront atteindre des altitudes remarquablement basses compte tenu de l'épais enneigement jusqu'en vallée. Cette activité naturelle tend à diminuer l'après-midi avec le ralentissement du vent et la lente stabilisation de l'épaisse couche de fraîche mobilisable.\n\nDéclenchements provoqués :  manteau neigeux très instable, notamment en Haut Verdon. La plupart des pentes sont concernées, y compris les ubacs de relativement basse altitude, sous 1800/2000 m. Un seul pratiquant peut déclencher une avalanche de taille moyenne à grande, et une avalanche de très grande taille (4) ne peut être exclue dans les ubacs de haute altitude chargés par le vent. Le vent fort de nord-ouest favorise la formation de nombreuses structures de plaques (neige ventée sur neige fraîche) ; dans les orientations nord de haute altitude, une première avalanche mobilisant cette neige récente peut solliciter en cascade une couche fragile enfouie et engendrer une avalanche de taille 4.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : devenant excédentaire à toutes altitude avec les importantes chutes de neige.\nDonnées observées le 01/01 à 12h : vers 2000 m en fond de vallon, 82 cm dans le Haut-Verdon, 64 cm dans le Haut-Var.\n\nLimites de l'enneigement skiable : possible dès les fonds de vallées sur le Haut-Verdon, à partir de 1400/1500 m sur le Haut-Var, mais sans sous couche sous 1500/1600 m en versant nord, 1900/2000 m en sud.\n\nÉtat de la neige de surface : 30/60 cm de neige récente sur le Haut-Var et jusqu'à 70/90 cm dans le Haut-Verdon, reposant généralement sur un fond dur, excepté dans certaines combes nords abritées du vent ou la couche de neige meuble est encore  plus importante. Neige fortement travaillé par le vent à proximité des crêtes.",
+      "text": "Qualification de l'enneigement : excédentaire avec les importantes chutes de neige récente, notamment en Haut Verdon.\nDonnées observées: vers 2000 m en fond de vallon, 142 cm dans le Haut-Verdon, 123 cm dans le Haut-Var.\n\nLimites de l'enneigement skiable : dès 1200 m en Haut Verdon et 1400 m en Haut Var,  peu ou pas de sous-couche sous 1900/2000 m en versant ensoleillé.\n\nÉtat de la neige de surface : 30 à 50 cm de neige récente à partir de 1500 m, 50 à 80 cm dès 1800/2000 m en Haut Verdon. Restée légère en forêts et dans les combes abritées du vent, plus souvent densifiée par le vent près des crêtes. La neige se tasse au soleil dans les adrets raides de moyenne altitude.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Chutes de neige encore soutenues le matin, s'atténuant à partir de la mi-journée avec le retour d'éclaircies.",
+      "comment": "Ensoleillé, très froid en altitude, isotherme -10°C à 2400 m, ressenti glacial avec le vent.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2027-01-02T06:00:00",
-          "sky": 63,
-          "iso0_m": 1500,
-          "rain_snow_m": 1100,
+          "time": "2027-01-03T06:00:00",
+          "sky": 1,
+          "iso0_m": 1200,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "O",
-              "kmh": 35
-            },
-            {
-              "dir": "O",
+              "dir": "N",
               "kmh": 55
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T12:00:00",
-          "sky": 63,
-          "iso0_m": 1700,
-          "rain_snow_m": 1400,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 30
-            },
-            {
-              "dir": "O",
-              "kmh": 50
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T18:00:00",
-          "sky": 81,
-          "iso0_m": 1700,
-          "rain_snow_m": 1400,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 50
             },
             {
               "dir": "NO",
@@ -193,45 +158,79 @@
           ]
         },
         {
-          "time": "2027-01-03T00:00:00",
+          "time": "2027-01-03T12:00:00",
+          "sky": 0,
+          "iso0_m": 1100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 45
+            },
+            {
+              "dir": "N",
+              "kmh": 55
+            }
+          ]
+        },
+        {
+          "time": "2027-01-03T18:00:00",
           "sky": 0,
           "iso0_m": 1200,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
-              "kmh": 45
+              "dir": "N",
+              "kmh": 35
             },
             {
-              "dir": "NO",
-              "kmh": 65
+              "dir": "N",
+              "kmh": 45
+            }
+          ]
+        },
+        {
+          "time": "2027-01-04T00:00:00",
+          "sky": 0,
+          "iso0_m": 1100,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "limits_m": {
-        "north": 1400,
-        "south": 1400
+        "north": 1200,
+        "south": 1200
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 15,
-          "S": 5
-        },
-        {
-          "alt_m": 2000,
-          "N": 60,
+          "N": 40,
           "S": 30
         },
         {
+          "alt_m": 2000,
+          "N": 120,
+          "S": 90
+        },
+        {
           "alt_m": 2500,
-          "N": 95,
-          "S": 60
+          "N": 160,
+          "S": 120
         }
       ],
       "icon_key": "snowpack",

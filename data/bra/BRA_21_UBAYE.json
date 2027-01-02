@@ -3,18 +3,18 @@
   "massif": "Ubaye",
   "bulletin": {
     "id": 21,
-    "issued_at": "2027-01-01T16:00:00",
-    "valid_until": "2027-01-02T18:00:00",
+    "issued_at": "2027-01-02T16:00:00",
+    "valid_until": "2027-01-03T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 4,
       "comment": "Indice de risque fort.",
-      "spontaneous": "nombreux départs volumineux le matin, se raréfiant l'après-midi mais restant possible avec le transport par le vent.",
-      "triggered": "Nombreuses plaques épaisses dans la neige fraiches, possibles en toutes orientations.",
+      "spontaneous": "Nombreux sous l'effet du vent, de grande taille à haute altitude",
+      "triggered": "Nombreuses instabilités formées par le vent sur l'épaisse couche de neige fraîche",
       "notice": "FORT RISQUE D'AVALANCHE",
-      "vigilance": "ORANGE",
+      "vigilance": null,
       "localization": {
         "type": "none",
         "threshold_m": null,
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 4,
-        "date": "2027-01-03",
+        "date": "2027-01-04",
         "label": "Indice de risque fort",
-        "comment": "Maintien d'un risque accidentel fort avec toujours de nombreuses plaques épaisses faciles à déclencher dans la neige récente.",
+        "comment": "Lente stabilisation. Nombreuses instabilités encore facilement déclenchables et très volumineuses en altitude. Maintien probable en indice de risque fort.",
         "trend": "steady"
       }
     },
@@ -72,21 +72,16 @@
     },
     "sat": {
       "primary": 1,
-      "secondary": null,
+      "secondary": 2,
       "labels": {
-        "1": "Neige fraîche"
+        "1": "Neige fraîche",
+        "2": "Neige ventée"
       },
       "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-29",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-30",
           "min_cm": 0,
@@ -108,81 +103,55 @@
         {
           "date": "2027-01-02",
           "min_cm": 40,
-          "max_cm": 60
+          "max_cm": 60,
+          "rain_mm": 0.0
         },
         {
           "date": "2027-01-03",
-          "min_cm": 10,
-          "max_cm": 15
+          "min_cm": 15,
+          "max_cm": 30,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2027-01-04",
+          "min_cm": 0,
+          "max_cm": 0,
+          "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 50,
-        "last_48h_max_cm": 75
+        "last_48h_min_cm": 15,
+        "last_48h_max_cm": 30
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "FORTE CRUE AVALANCHEUSE EN MATINÉE AVEC DE NOMBREUX DÉPARTS VOLUMINEUX.",
-      "text": "FORTE CRUE AVALANCHEUSE EN MATINÉE AVEC DE NOMBREUX DÉPARTS VOLUMINEUX. \n\nDéparts spontanés : nombreux départs ponctuels pendant les chutes possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, même à basse altitude. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nDes routes ou infrastructures de montagne peuvent être touchés en altitude, notamment au sud du massif. \nL'après-midi les départs spontanés se raréfient avec l'arrêt des précipitations, mais reste possibles en lien avec le transport par le vent de nord-ouest. \n\nDéclenchements provoqués :  nombreuses plaques très instables en place dans l'épaisse couche de neige fraiche, possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, dès 1600/1700 m en Ubacs. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations.\nPlaques d'aspect friable difficiles à détecter en général, plus évidentes dans les zones d'accumulations proches des crêtes.",
+      "title": "MANTEAU NEIGEUX ENCORE TRÈS INSTABLE, DÉPARTS POTENTIELLEMENT TRÈS VOLUMINEUX",
+      "text": "MANTEAU NEIGEUX ENCORE TRÈS INSTABLE, DÉPARTS POTENTIELLEMENT TRÈS VOLUMINEUX\n\nDéparts spontanés : nombreux départs de taille moyenne à grande (taille 2 à 3), pilotés par le vent de nord. Une très grande avalanche (taille 4) ne peut être exclue en cas de départ de plaque à vent en couloirs d'avalanches encore remplis de neige fraîche. Le cas échéant, ces très grandes avalanches pourront atteindre des altitudes remarquablement basses compte tenu de l'épais enneigement jusqu'en vallée. Cette activité naturelle tend à diminuer l'après-midi avec le ralentissement du vent et la lente stabilisation de l'épaisse couche de fraîche mobilisable.\n\nDéclenchements provoqués :  manteau neigeux très instable. La plupart des pentes sont concernées, y compris les ubacs de relativement basse altitude, sous 1800 m. Un seul pratiquant peut déclencher une avalanche de taille moyenne à grande, et une avalanche de très grande taille (4) ne peut être exclue dans les ubacs de haute altitude chargés par le vent. Le vent fort de nord-ouest favorise la formation de nombreuses structures de plaques (neige ventée sur neige fraîche) ; dans les orientations nord de haute altitude, une première avalanche mobilisant cette neige récente peut solliciter en cascade une couche fragile enfouie et engendrer une avalanche de taille 4.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement : devenant excédentaire à toutes altitude avec les importantes chutes de neige. \nDonnées observées le 01/01 à 12h : 109 cm à la Nivôse de Restefond à 2550 m, 44 cm en versant sud au-dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : possible dès les fonds de vallées mais sans sous couche sous 1500/1600 m en versant nord, 1900/2000 m en sud.\n\nÉtat de la neige de surface : 50 à 80 cm de neige récente, reposant généralement sur un fond dur, excepté dans certaines combes nords abritées du vent ou la couche de neige meuble est encore plus importante. Neige fortement travaillé par le vent à proximité des crêtes.",
+      "text": "Qualification de l'enneigement : largement excédentaire à toute altitude avec les importantes chutes de neige récente.\nDonnées observées: 160 cm à la Nivôse de Restefond à 2550 m, 95 cm à Pra Loup et au Sauze vers 2000 m, 90 cm versant sud au-dessus de Larche à 2270 m, 30 cm en fond de vallée à Barcelonnette.\n\nLimites de l'enneigement skiable : dès les fonds de vallées, peu ou pas de sous-couche sous 1900/2000 m en versant ensoleillé.\n\nÉtat de la neige de surface : 30 à 50 cm de neige récente dès les fonds de vallée où elle s'est un peu alourdie, 50 à 80 cm dès 1800/2000 m. Restée légère en forêts et dans les combes abritées du vent, plus souvent densifiée par le vent près des crêtes. La neige se tasse au soleil dans les adrets raides de moyenne altitude.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Chutes de neige encore soutenues le matin, s'atténuant à partir de la mi-journée avec le retour d'éclaircies.",
+      "comment": "Ensoleillé, très froid en altitude, isotherme -10°C à 2500 m, ressenti glacial avec le vent.",
       "wind_altitudes_m": [
         2000,
         3000
       ],
       "periods": [
         {
-          "time": "2027-01-02T06:00:00",
-          "sky": 63,
-          "iso0_m": 1300,
-          "rain_snow_m": 900,
+          "time": "2027-01-03T06:00:00",
+          "sky": 3,
+          "iso0_m": 900,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "O",
-              "kmh": 40
-            },
-            {
-              "dir": "O",
-              "kmh": 75
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T12:00:00",
-          "sky": 63,
-          "iso0_m": 1400,
-          "rain_snow_m": 900,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 30
-            },
-            {
-              "dir": "O",
+              "dir": "N",
               "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T18:00:00",
-          "sky": 81,
-          "iso0_m": 1400,
-          "rain_snow_m": 1100,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 50
             },
             {
               "dir": "NO",
@@ -191,45 +160,79 @@
           ]
         },
         {
-          "time": "2027-01-03T00:00:00",
-          "sky": 2,
-          "iso0_m": 800,
+          "time": "2027-01-03T12:00:00",
+          "sky": 0,
+          "iso0_m": 700,
           "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
+              "dir": "N",
               "kmh": 45
             },
             {
-              "dir": "NO",
-              "kmh": 65
+              "dir": "N",
+              "kmh": 60
+            }
+          ]
+        },
+        {
+          "time": "2027-01-03T18:00:00",
+          "sky": 0,
+          "iso0_m": 900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "N",
+              "kmh": 15
+            },
+            {
+              "dir": "N",
+              "kmh": 30
+            }
+          ]
+        },
+        {
+          "time": "2027-01-04T00:00:00",
+          "sky": 0,
+          "iso0_m": 900,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 10
+            },
+            {
+              "dir": "N",
+              "kmh": 15
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "limits_m": {
-        "north": 1100,
-        "south": 1100
+        "north": 900,
+        "south": 900
       },
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 15,
-          "S": 10
+          "N": 60,
+          "S": 50
         },
         {
           "alt_m": 2000,
-          "N": 50,
-          "S": 20
+          "N": 100,
+          "S": 60
         },
         {
           "alt_m": 2500,
-          "N": 85,
-          "S": 55
+          "N": 140,
+          "S": 110
         }
       ],
       "icon_key": "snowpack",
