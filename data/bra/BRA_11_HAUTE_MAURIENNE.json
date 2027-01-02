@@ -3,15 +3,15 @@
   "massif": "Haute-Maurienne",
   "bulletin": {
     "id": 11,
-    "issued_at": "2027-01-01T16:00:00",
-    "valid_until": "2027-01-02T18:00:00",
+    "issued_at": "2027-01-02T17:00:00",
+    "valid_until": "2027-01-03T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 4,
       "comment": "Indice de risque fort.",
-      "spontaneous": "Nombreux départs. Rare très grande avalanche possible.",
+      "spontaneous": "Quelques départs linéaires. Rare très grande avalanche possible.",
       "triggered": "Nombreuses instabilités réactives.",
       "notice": "FORT RISQUE D'AVALANCHE",
       "vigilance": "ORANGE",
@@ -45,11 +45,11 @@
         }
       },
       "j2": {
-        "max_level": 4,
-        "date": "2027-01-03",
-        "label": "Indice de risque fort",
-        "comment": "Risque stable, le froid et le vent en altitude ralentissent la stabilisation du manteau, le risque naturel est en baisse.",
-        "trend": "steady"
+        "max_level": 3,
+        "date": "2027-01-04",
+        "label": "Indice de risque marqué",
+        "comment": "Risque en baisse. La neige récente se tasse et le temps est calme, favorisant la neutralisation progressive des instabilités temporaires.",
+        "trend": "down"
       }
     },
     "dangerous_aspects": {
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-29",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-30",
           "min_cm": 0,
           "max_cm": 0,
@@ -107,112 +101,118 @@
         },
         {
           "date": "2027-01-02",
-          "min_cm": 20,
-          "max_cm": 50,
+          "min_cm": 30,
+          "max_cm": 60,
           "rain_mm": 0.0
         },
         {
           "date": "2027-01-03",
-          "min_cm": 3,
-          "max_cm": 10,
+          "min_cm": 7,
+          "max_cm": 15,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2027-01-04",
+          "min_cm": 0,
+          "max_cm": 0,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 23,
-        "last_48h_max_cm": 60
+        "last_48h_min_cm": 7,
+        "last_48h_max_cm": 15
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "La tempête Eric laisse un manteau épais et temporairement très instable.",
-      "text": "La tempête Eric laisse un manteau épais et temporairement très instable.\n\nDéclenchements provoqués : nombreuses plaques dans l'épaisse couche de neige récente, formées au passage de la tempête Eric. Elles sont souvent réactives. Près des crêtes, les plaques sont denses voire dures, et parfois très épaisse. Plus bas dans les pentes ou en forêt, elles sont d'aspect poudreux. Avalanches de taille 2 à 3 (moyenne à grande).\n\nDéparts spontanés :\n - Dans la nuit de vendredi à samedi et samedi matin, les départs spontanées sont nombreux, parfois avec des cassures linéaires (notamment près des crêtes). En cours de journée, ils sont de moins en moins fréquents avec l'affaiblissement des chutes de neige, mais le vent maintient le risque (surtout près des crêtes). On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est d'altitude.\n - Avec le léger redoux sous 1500 m dans la nuit de vendredi à samedi, quelques petites avalanches de neige s'humidifiant sont possibles dans les talus, notamment autour des routes et des pistes.",
+      "title": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.",
+      "text": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est à Sud; dans ce cas, le fond de vallée peut-être atteint.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Correct pour la saison grâce aux chutes récentes, bon au delà de 1800 m.\n\nLimites skiables : dès 1000/1200 m tant qu'on évite les champs de pierres.\n \nQualité de la neige : Neige récente dès les basses altitudes, souvent humide sous 1400 m. Épaisse couche de neige meuble, croissante avec l'altitude : 20/30 cm à 1500 m, 40/50 cm vers 2000 m (10/20 cm de plus secteur Bonneval); au-delà le vent a redistribué et travaillé la neige, on trouve donc de très épaisses accumulations et des zones durcies voire pelées près des crêtes.",
+      "text": "Enneigement : Correct pour la saison grâce aux chutes récentes, bon au delà de 1800 m.\n\nLimites skiables : à toute altitude, tant qu'on évite les champs de pierres.\n\nQualité de la neige : Neige récente dès les basses altitudes. Épaisse couche de neige meuble, croissante avec l'altitude : 40/50 cm à 1500 m, 60/70 cm vers 2000 m; au-delà le vent a redistribué et travaillé la neige, on trouve donc de très épaisses accumulations.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Chutes de neige perdant en intensité, devenant très faibles et intermittentes l'après-midi. Le vent reste sensible en altitude.",
+      "comment": "Relief encore souvent pris par les nuages, quelques flocons. Les éclaircies reviennent.",
       "wind_altitudes_m": [
         2500,
         3500
       ],
       "periods": [
         {
-          "time": "2027-01-02T06:00:00",
-          "sky": 63,
-          "iso0_m": 1800,
-          "rain_snow_m": 1100,
+          "time": "2027-01-03T06:00:00",
+          "sky": 81,
+          "iso0_m": 800,
+          "rain_snow_m": 400,
           "cloud_sea_m": null,
           "wind": [
-            {
-              "dir": "O",
-              "kmh": 55
-            },
-            {
-              "dir": "O",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T12:00:00",
-          "sky": 61,
-          "iso0_m": 1900,
-          "rain_snow_m": 1500,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 40
-            },
-            {
-              "dir": "O",
-              "kmh": 45
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T18:00:00",
-          "sky": 61,
-          "iso0_m": 1500,
-          "rain_snow_m": 1100,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 55
-            },
             {
               "dir": "NO",
-              "kmh": 60
-            }
-          ]
-        },
-        {
-          "time": "2027-01-03T00:00:00",
-          "sky": 61,
-          "iso0_m": 600,
-          "rain_snow_m": 300,
-          "cloud_sea_m": null,
-          "wind": [
+              "kmh": 45
+            },
             {
               "dir": "NO",
               "kmh": 50
-            },
+            }
+          ]
+        },
+        {
+          "time": "2027-01-03T12:00:00",
+          "sky": 2,
+          "iso0_m": 500,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
             {
               "dir": "NO",
-              "kmh": 55
+              "kmh": 40
+            },
+            {
+              "dir": "N",
+              "kmh": 50
+            }
+          ]
+        },
+        {
+          "time": "2027-01-03T18:00:00",
+          "sky": 2,
+          "iso0_m": 600,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 35
+            },
+            {
+              "dir": "N",
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2027-01-04T00:00:00",
+          "sky": 1,
+          "iso0_m": 700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 15
+            },
+            {
+              "dir": "N",
+              "kmh": 15
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "limits_m": {
         "north": 1000,
         "south": 1000
@@ -220,18 +220,18 @@
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 25,
-          "S": 15
+          "N": 60,
+          "S": 50
         },
         {
           "alt_m": 2000,
-          "N": 70,
-          "S": 40
+          "N": 100,
+          "S": 70
         },
         {
           "alt_m": 2500,
-          "N": 100,
-          "S": 80
+          "N": 130,
+          "S": 100
         }
       ],
       "icon_key": "snowpack",
