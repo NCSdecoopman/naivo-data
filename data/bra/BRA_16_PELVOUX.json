@@ -3,17 +3,17 @@
   "massif": "Pelvoux",
   "bulletin": {
     "id": 16,
-    "issued_at": "2027-01-01T16:00:00",
+    "issued_at": "2027-01-02T09:00:00",
     "valid_until": "2027-01-02T18:00:00",
-    "amended": false
+    "amended": true
   },
   "evalbra": {
     "risk": {
-      "max_level": 4,
-      "comment": "Indice de risque fort.",
-      "spontaneous": "avalanches de taille moyenne à grande en cours de nuit et samedi en journée. Une très grande possible dans certains couloirs.",
+      "max_level": 5,
+      "comment": "Indice de risque très fort évoluant en fort.",
+      "spontaneous": "avalanches de grande à très grande taille ce samedi jusqu'en milieu d'après-midi.",
       "triggered": "nombreuses instabilités très facilement déclenchables dans la neige fraîche et très épaisses.",
-      "notice": "FORT RISQUE D'AVALANCHE",
+      "notice": "TRES FORT RISQUE D'AVALANCHE",
       "vigilance": "ORANGE",
       "localization": {
         "type": "none",
@@ -24,8 +24,8 @@
           {
             "id": "zone1",
             "loc": null,
-            "risk": 4,
-            "evolution_to": null,
+            "risk": 5,
+            "evolution_to": 4,
             "position": null
           }
         ]
@@ -38,16 +38,16 @@
         },
         "zones": {
           "center": {
-            "text": "4",
-            "risk": 4,
-            "evolution_to": null
+            "text": "5→4",
+            "risk": 5,
+            "evolution_to": 4
           }
         }
       },
       "j2": {
-        "max_level": 4,
+        "max_level": 5,
         "date": "2027-01-03",
-        "label": "Indice de risque fort",
+        "label": "Indice de risque très fort",
         "comment": "Maintien d'un risque fort. Présence de nombreuses instabilités en toute orientation et très facilement déclenchables.",
         "trend": "steady"
       }
@@ -125,8 +125,8 @@
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "MANTEAU NEIGEUX TRÈS INSTABLE – NOMBREUSES INSTABILITÉS DANS LA NEIGE FRAÎCHE",
-      "text": "MANTEAU NEIGEUX TRÈS INSTABLE – NOMBREUSES INSTABILITÉS DANS LA NEIGE FRAÎCHE \n\nDéparts spontanés : avalanches ponctuelles de neige fraîche, nombreuses en cours de nuit de vendredi à samedi et samedi matin. Taille moyenne à grande (taille 2 à 3) la plupart du temps, mais une très grande avalanche est largement possible dans les couloirs bien chargés en coeur de massif et pouvant donc atteindre des infrastructures routières.\n\nDéclenchements provoqués : de très nombreuses instabilités sont en place formées par les abondantes chutes de neige. Elles sont présentes en toute orientation, très facilement déclenchables par un seul pratiquant, volumineuses, mais difficiles à détecter car dans la neige fraîche. Elles peuvent être localement durcies par le vent, notamment à proximité des crêtes et ruptures de pente. Elles génèrent des avalanches de taille moyenne à grande (taille 2 à 3), voire très grande (taille 4) dans les fortes accumulations en altitude (jusqu’à 80 cm à 1 m de neige fraîche) ou dans le cas de la sollicitation d'une couche fragile plus profondément enfouie présente dans les orientations ouest, nord et est.",
+      "title": "MANTEAU NEIGEUX TRÈS INSTABLE – RISQUE DE CRUE AVALANCHEUSE CE SAMEDI JUSQU'EN MILIEU D'APRES-MIDI",
+      "text": "MANTEAU NEIGEUX TRÈS INSTABLE – RISQUE DE CRUE AVALANCHEUSE CE SAMEDI JUSQU'EN MILIEU D'APRES-MIDI\n\nDéparts spontanés : instabilité du manteau neigeux généralisée ce samedi matin. Avalanches de neige fraiche nombreuses jusqu'en milieu d'après-midi de samedi, même sur des talus peu raides. Départs ponctuels ou linéaires emportant l'épaisse couche de neige récente. Grandes à très grandes avalanches attendues (taille 3 à 4) pouvant toucher les routes exposées et les infrastructures de montagne. L'activité naturelle diminue progressivement en fin d'après-midi de samedi, mais le risque de départ volumineux plus isolé persiste ensuite, notamment dans les zones où le transport par le vent est efficace.\n\nDéclenchements provoqués : de très nombreuses instabilités sont en place formées par les abondantes chutes de neige. Elles sont présentes en toute orientation, très facilement déclenchables par un seul pratiquant, volumineuses, mais difficiles à détecter car dans la neige fraîche. Elles peuvent être localement durcies par le vent, notamment à proximité des crêtes et ruptures de pente. Elles génèrent des avalanches de taille moyenne à grande (taille 2 à 3), voire très grande (taille 4) dans les fortes accumulations en altitude (jusqu’à 80 cm à 1 m de neige fraîche) ou dans le cas de la sollicitation d'une couche fragile plus profondément enfouie présente dans les orientations ouest, nord et est.",
       "sections": null,
       "icon_key": "stability"
     },
@@ -135,7 +135,7 @@
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Fortes chutes de neige la nuit et en matinée, s'atténuant à la mi-journée. Averses l'après-midi. Cumuls importants en montagne : 80 cm à 1 m.",
+      "comment": "Fortes chutes de neige la nuit et en matinée, s'atténuant à la mi-journée. Averses l'après-midi. Cumuls importants en montagne : 1m à 1m30.",
       "wind_altitudes_m": [
         2000,
         3000

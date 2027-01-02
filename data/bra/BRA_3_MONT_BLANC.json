@@ -3,18 +3,18 @@
   "massif": "Mont-Blanc",
   "bulletin": {
     "id": 3,
-    "issued_at": "2027-01-01T16:00:00",
-    "valid_until": "2027-01-02T18:00:00",
+    "issued_at": "2027-01-02T16:00:00",
+    "valid_until": "2027-01-03T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 4,
       "comment": "Indice de risque fort.",
-      "spontaneous": "Avalanches de neige fraîche pendant les chutes de neige. Grandes avalanches.",
+      "spontaneous": "Départs spontanés de moins en moins probables.",
       "triggered": "Instabilités très nombreuses dans la neige fraîche et ventée.",
       "notice": "FORT RISQUE D'AVALANCHE",
-      "vigilance": "ORANGE",
+      "vigilance": null,
       "localization": {
         "type": "none",
         "threshold_m": null,
@@ -45,11 +45,11 @@
         }
       },
       "j2": {
-        "max_level": 4,
-        "date": "2027-01-03",
-        "label": "Indice de risque fort",
-        "comment": "Le risque spontané diminue doucement en journée de dimanche avec l'arrêt des chutes de neige. Cependant, le risque accidentel est toujours fort, avec de grandes avalanches toujours possibles.",
-        "trend": "steady"
+        "max_level": 3,
+        "date": "2027-01-04",
+        "label": "Indice de risque marqué",
+        "comment": "Le risque naturel est en nette baisse avec l'arrêt complet des chutes de neige. Pour le risque accidentel, les plaques sont encore très réactives, mais perdent un peu en épaisseur.",
+        "trend": "down"
       }
     },
     "dangerous_aspects": {
@@ -82,12 +82,6 @@
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
         {
-          "date": "2026-12-29",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
-        {
           "date": "2026-12-30",
           "min_cm": 0,
           "max_cm": 0,
@@ -113,106 +107,112 @@
         },
         {
           "date": "2027-01-03",
-          "min_cm": 15,
-          "max_cm": 20,
+          "min_cm": 20,
+          "max_cm": 30,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2027-01-04",
+          "min_cm": 1,
+          "max_cm": 3,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 45,
-        "last_48h_max_cm": 60
+        "last_48h_min_cm": 21,
+        "last_48h_max_cm": 33
       },
       "icon_key": "snowfall"
     },
     "stability": {
       "title": "Très nombreuses instabilités dans la neige fraîche.",
-      "text": "Très nombreuses instabilités dans la neige fraîche.\n\nDéclenchements provoqués : \nTrès nombreuses plaques friables dans la neige fraîche. Ces dernières sont très réactives, à toutes altitudes et en toutes orientations. On les retrouve un peu plus loin des crêtes, sous le vent d'W/SW. Taille 2 et 3 (moyenne et grande). Une taille 4 n'est pas exclue (très grande avalanche). Les instabilités sont présentes également en forêt et dans les secteurs peu venté. En effet, cette neige fraîche repose sur une couche de neige récente qui présente une fragilité temporaire assez marquée, donnant une propagation importante. Cassure de 80 cm possible. Dans les zones d'accumulations, la cassure peut dépasser le mètre. Le risque se maintient tout au long de la journée avec les chutes de neige en cours.\n\nDéparts spontanés :\nDurant les chutes de neige, des avalanches de neige fraîche sont possibles à toutes altitudes et en toutes orientations. Ces avalanches peuvent être de grande taille (taille 3), et une très grande (taille 4) est possible. Au fil des chutes de neige, la taille possible des avalanches augmente. Un aérosol est possible.",
+      "text": "Très nombreuses instabilités dans la neige fraîche.\n\nDéclenchements provoqués : \nNombreuses plaques friables dans la neige fraîche. Ces dernières sont très réactives, à toutes altitudes et en toutes orientations. On les retrouve partout, même loin des crêtes. Le vent tourne et devient de secteur Nord, engendrant ainsi de nouvelles plaques. Principalement taille 2 et 3 (moyenne et grande). Les instabilités sont présentes également en forêt et dans les secteurs peu venté. Cependant, dans les secteurs ventés, les plaques sont dures et la propagation peut être importante avec des cassures de 80 cm possible. Dans les zones d'accumulations, la cassure peut dépasser le mètre.\nAttention, dans les couloirs/faces raides, la neige de surface peut couler sous les skis. Ces 10/20 cm de surface peuvent, en glissant, emporter plus de neige et finir par engendrer une avalanche qui peut bousculer des randonneurs. Taille 2 possible, 3 si la topographie le permet.\n\nDéparts spontanés :\nAvec la fin des chutes de neige, le manteau neigeux se tasse lentement, et ainsi, le risque de départs spontanés est en baisse par rapport à la veille. Attention toutefois, en cas de départ naturel, une avalanche de grande taille (3) est possible. Une très grande taille (4) n'est pas exclue, mais est rare. Un aérosol est possible.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement :\nPour la saison, l’enneigement est conforme à la moyenne à toutes altitudes.\nOn peut chausser les skis dès 900m, avec des sous-couches à partir de 1400m. Grosses corniches et congères. \n\nQualité de la neige ce samedi :\n* À toutes altitudes, on retrouve de la neige fraîche, avec 10/15 cm de neige fraîche dès 1000m, et 30/40 cm au-delà de 1500m.\n* Cette neige est ventée, et elle repose au-delà de 1400m sur 30 cm de neige froide et légère.\n* Avec le vent tempétueux, les crêtes et les sommets sont décapés.",
+      "text": "Enneigement :\nPour la saison, l’enneigement est excédentaire à toutes altitudes.\nOn peut chausser les skis dès 800m. Grosses corniches et congères. \n\nQualité de la neige ce samedi :\n* À toutes altitudes, on retrouve de la neige froide, avec 30/40 cm de neige fraîche dès 1000m, et 60/80 cm au-delà de 1500m.\n* Le vent a travaillé fortement la neige, donnant dans les secteurs ventés, de la neige cartonnée.\n* Avec le vent tempétueux, les crêtes et les sommets sont moins garnis.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Perturbé tout au long de la journée, avec des chutes de neige à basses altitudes (dès 800m). On attend 20 cm de neige en journée.",
+      "comment": "Rares averses de neige possible en matinée, ne venant pas faire de cumuls significatifs.",
       "wind_altitudes_m": [
         2000,
         4000
       ],
       "periods": [
         {
-          "time": "2027-01-02T06:00:00",
+          "time": "2027-01-03T06:00:00",
+          "sky": 3,
+          "iso0_m": 700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 25
+            },
+            {
+              "dir": "NO",
+              "kmh": 55
+            }
+          ]
+        },
+        {
+          "time": "2027-01-03T12:00:00",
           "sky": 80,
-          "iso0_m": 1600,
-          "rain_snow_m": 900,
+          "iso0_m": 500,
+          "rain_snow_m": 300,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
-              "kmh": 55
+              "dir": "NO",
+              "kmh": 20
             },
             {
-              "dir": "O",
-              "kmh": 90
+              "dir": "NO",
+              "kmh": 50
             }
           ]
         },
         {
-          "time": "2027-01-02T12:00:00",
-          "sky": 63,
-          "iso0_m": 1600,
-          "rain_snow_m": 800,
+          "time": "2027-01-03T18:00:00",
+          "sky": 3,
+          "iso0_m": 600,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
-              "kmh": 35
-            },
-            {
-              "dir": "O",
-              "kmh": 55
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T18:00:00",
-          "sky": 63,
-          "iso0_m": 1200,
-          "rain_snow_m": 700,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
+              "dir": "NO",
               "kmh": 15
             },
             {
               "dir": "NO",
-              "kmh": 50
+              "kmh": 40
             }
           ]
         },
         {
-          "time": "2027-01-03T00:00:00",
-          "sky": 61,
-          "iso0_m": 600,
-          "rain_snow_m": 200,
+          "time": "2027-01-04T00:00:00",
+          "sky": 1,
+          "iso0_m": 700,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NE",
+              "dir": "E",
               "kmh": 10
             },
             {
-              "dir": "NO",
-              "kmh": 50
+              "dir": "N",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "limits_m": {
         "north": 700,
         "south": 700
@@ -220,18 +220,18 @@
       "levels_cm": [
         {
           "alt_m": 1500,
-          "N": 110,
-          "S": 100
+          "N": 150,
+          "S": 140
         },
         {
           "alt_m": 2000,
-          "N": 160,
-          "S": 150
+          "N": 190,
+          "S": 180
         },
         {
           "alt_m": 2500,
-          "N": 240,
-          "S": 220
+          "N": 260,
+          "S": 240
         }
       ],
       "icon_key": "snowpack",
