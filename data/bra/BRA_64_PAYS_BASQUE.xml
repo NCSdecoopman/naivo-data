@@ -1,73 +1,67 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <?xml-stylesheet type="text/xsl" href="../web/bra.xslt"?>
-<BULLETINS_NEIGE_AVALANCHE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" TYPEBULLETIN="BRA" ID="64" MASSIF="Pays-Basque" DATEBULLETIN="2027-01-01T17:00:00" DATEECHEANCE="2027-01-02T18:00:00" DATEVALIDITE="2027-01-02T18:00:00" DATEDIFFUSION="2027-01-01T16:45:00" AMENDEMENT="false">
-  <DateValidite>2027-01-02T18:00:00</DateValidite>
+<BULLETINS_NEIGE_AVALANCHE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" TYPEBULLETIN="BRA" ID="64" MASSIF="Pays-Basque" DATEBULLETIN="2027-01-02T16:00:00" DATEECHEANCE="2027-01-03T18:00:00" DATEVALIDITE="2027-01-03T18:00:00" DATEDIFFUSION="2027-01-02T16:28:00" AMENDEMENT="false">
+  <DateValidite>2027-01-03T18:00:00</DateValidite>
   <CARTOUCHERISQUE>
-    <RISQUE RISQUE1="2" EVOLURISQUE1="" LOC1="" ALTITUDE="" RISQUE2="" EVOLURISQUE2="" LOC2="" RISQUEMAXI="2" COMMENTAIRE="Indice de risque limité." RISQUEMAXIJ2="2" DATE_RISQUE_J2="2027-01-03T00:00:00"/>
+    <RISQUE RISQUE1="2" EVOLURISQUE1="" LOC1="&lt;1600" ALTITUDE="1600" RISQUE2="3" EVOLURISQUE2="" LOC2="&gt;1600" RISQUEMAXI="3" COMMENTAIRE="Au-dessus de 1600m indice de risque marqué, plus bas indice limité." RISQUEMAXIJ2="3" DATE_RISQUE_J2="2027-01-04T00:00:00"/>
     <PENTE NE="true" E="true" SE="true" S="true" SW="true" W="true" NW="true" N="true" COMMENTAIRE=""/>
-    <ACCIDENTEL><![CDATA[Plaques à vent en formation samedi.]]></ACCIDENTEL>
-    <NATUREL><![CDATA[Départs ponctuels en neige humide samedi matin.]]></NATUREL>
-    <RESUME><![CDATA[Départs spontanés : Départs ponctuels en neige humide samedi matin.
-Déclenchements skieurs : Plaques à vent en formation samedi.]]></RESUME>
-    <RisqueJ2><![CDATA[Indice de risque limité]]></RisqueJ2>
-    <CommentaireRisqueJ2><![CDATA[Quelques cm s'ajoutent, mais sans faire monter le risque à priori. ]]></CommentaireRisqueJ2>
+    <ACCIDENTEL><![CDATA[plaques à l'abri du vent]]></ACCIDENTEL>
+    <NATUREL><![CDATA[en neige fraîche, ponctuels ou linéaires]]></NATUREL>
+    <RESUME><![CDATA[Départs spontanés : en neige fraîche, ponctuels ou linéaires
+Déclenchements skieurs : plaques à l'abri du vent]]></RESUME>
+    <RisqueJ2><![CDATA[Indice de risque marqué]]></RisqueJ2>
+    <CommentaireRisqueJ2><![CDATA[Lent tassement des plaques, retour d'un vent assez fort]]></CommentaireRisqueJ2>
     <AVIS/>
     <VIGILANCE/>
     <ImageRisque>montagne_risques_64.png</ImageRisque>
     <ImagePente>rose_pentes_64.png</ImagePente>
   </CARTOUCHERISQUE>
   <STABILITE>
-    <SitAvalTyp SAT1="4" SAT2="2"/>
-    <TITRE><![CDATA[HUMIDIFICATION ET PLAQUES EN FORMATION SAMEDI]]></TITRE>
+    <SitAvalTyp SAT1="1" SAT2="2"/>
+    <TITRE><![CDATA[Plaques nombreuses en haut du massif, avec déclenchements spontanés possibles]]></TITRE>
     <TEXTESANSTITRE><![CDATA[Déclenchements provoqués : 
-Samedi, au fil de la journée de fines plaques à vent se forment sous le vent d'ouest, nord-ouest. Ces plaques peuvent se former même loin des crêtes. On les trouve essentiellement dans les pentes nord-est, est et sud. Elles deviennent assez sensibles dans l'après-midi, mais n'engendre que de petites avalanches pouvant déstabiliser un skieur.
+Des plaques à vent se forment dans la nuit de samedi à dimanche. On les trouve plutôt dans un large secteur est, mais elles sont possibles en toutes orientations à l'abri du vent, jusqu'à bonne distance des crêtes et cols, à cause des chutes de neige assez conséquentes et du transport important par le vent fort. Reposant sur une sous-couche humidifiée et bien tassée, elles peuvent néanmoins être facilement déclenchables, avec une couche fragile dans la neige fraîche. Les avalanches engendrées peuvent atteindre une taille moyenne, en particulier au-dessus de 1600m où la neige a remplacé la pluie plus tôt, donnant des cumuls plus importants.
 
 Départs spontanés : 
-La nuit de vendredi à samedi et samedi matin, des départs spontanés se produisent en toutes orientations. Ils sont généralement de petite taille. En effet, les pluies de ce vendredi après-midi jusqu'au samedi matin vont gorger d'eau le manteau neigeux jusqu'à 2000 m. Dans les zones d'accumulation (surtout les pentes Est), une rare avalanche spontanée de plaques peu atteindre une taille 2 (taille moyenne).]]></TEXTESANSTITRE>
-    <TEXTE><![CDATA[HUMIDIFICATION ET PLAQUES EN FORMATION SAMEDI
+Les plaques à vent décrites ci-dessus peuvent quelquefois être déclenchées spontanément par surcharge de neige par le vent ou par les précipitations, engendrant des avalanches de taille moyenne au-dessus de 1600m, plutôt petite plus bas. Des départs ponctuels sont aussi attendus, plus nombreux mais de petite taille. Départs plus fréquents en versants est, mais possibles dans les autres expositions. Risque en baisse dimanche après-midi avec la fin des chutes de neige et la baisse du vent.]]></TEXTESANSTITRE>
+    <TEXTE><![CDATA[Plaques nombreuses en haut du massif, avec déclenchements spontanés possibles
 
 Déclenchements provoqués : 
-Samedi, au fil de la journée de fines plaques à vent se forment sous le vent d'ouest, nord-ouest. Ces plaques peuvent se former même loin des crêtes. On les trouve essentiellement dans les pentes nord-est, est et sud. Elles deviennent assez sensibles dans l'après-midi, mais n'engendre que de petites avalanches pouvant déstabiliser un skieur.
+Des plaques à vent se forment dans la nuit de samedi à dimanche. On les trouve plutôt dans un large secteur est, mais elles sont possibles en toutes orientations à l'abri du vent, jusqu'à bonne distance des crêtes et cols, à cause des chutes de neige assez conséquentes et du transport important par le vent fort. Reposant sur une sous-couche humidifiée et bien tassée, elles peuvent néanmoins être facilement déclenchables, avec une couche fragile dans la neige fraîche. Les avalanches engendrées peuvent atteindre une taille moyenne, en particulier au-dessus de 1600m où la neige a remplacé la pluie plus tôt, donnant des cumuls plus importants.
 
 Départs spontanés : 
-La nuit de vendredi à samedi et samedi matin, des départs spontanés se produisent en toutes orientations. Ils sont généralement de petite taille. En effet, les pluies de ce vendredi après-midi jusqu'au samedi matin vont gorger d'eau le manteau neigeux jusqu'à 2000 m. Dans les zones d'accumulation (surtout les pentes Est), une rare avalanche spontanée de plaques peu atteindre une taille 2 (taille moyenne).]]></TEXTE>
+Les plaques à vent décrites ci-dessus peuvent quelquefois être déclenchées spontanément par surcharge de neige par le vent ou par les précipitations, engendrant des avalanches de taille moyenne au-dessus de 1600m, plutôt petite plus bas. Des départs ponctuels sont aussi attendus, plus nombreux mais de petite taille. Départs plus fréquents en versants est, mais possibles dans les autres expositions. Risque en baisse dimanche après-midi avec la fin des chutes de neige et la baisse du vent.]]></TEXTE>
   </STABILITE>
   <QUALITE>
-    <TEXTE><![CDATA[Enneigement : Enneigement correct pour la saison, malgré le tassement des derniers jours. 
+    <TEXTE><![CDATA[Enneigement : Aspect à nouveau hivernal après la fonte de vendredi et samedi. Enneigement correct pour la saison, débutant dimanche matin vers 1000m, avec une sous-couche tassée dès 1200/1300m.
 
-Limites d'enneigement skiables : Premières traces de neige vers 1000 m, on peut chausser à partir de 1200/1300 m.
-
-Qualité de la neige : Samedi matin, la neige est tassée et humidifiée jusqu'au sol par les pluies. Une nouvelle couche de neige fraiche se forme par-dessus au fil de la journée.]]></TEXTE>
+Qualité de la neige : Dimanche, neige fraîche en surface, mais souvent dense, de plus en plus travaillée par le vent à mesure qu'on gagne en altitude. Crêtes et cols souvent en neige dure ou pelés, en particulier en expositions ouest.]]></TEXTE>
   </QUALITE>
-  <ENNEIGEMENT DATE="2027-01-01T00:00:00" LimiteSud="1000" LimiteNord="1000">
-    <NIVEAU ALTI="1000" N="1" S="1"/>
-    <NIVEAU ALTI="1500" N="45" S="40"/>
-    <NIVEAU ALTI="2000" N="80" S="70"/>
+  <ENNEIGEMENT DATE="2027-01-02T00:00:00" LimiteSud="1100" LimiteNord="1100">
+    <NIVEAU ALTI="1000" N="0" S="0"/>
+    <NIVEAU ALTI="1500" N="35" S="30"/>
+    <NIVEAU ALTI="2000" N="85" S="75"/>
     <ImageEnneigement>montagne_enneigement_64.png</ImageEnneigement>
   </ENNEIGEMENT>
   <NEIGEFRAICHE ALTITUDESS="1800">
-    <NEIGE24H DATE="2026-12-29T00:00:00" SS24Min="0" SS24Max="0" RR24="1"/>
     <NEIGE24H DATE="2026-12-30T00:00:00" SS24Min="0" SS24Max="0" RR24="0"/>
     <NEIGE24H DATE="2026-12-31T00:00:00" SS24Min="0" SS24Max="2" RR24="0"/>
     <NEIGE24H DATE="2027-01-01T00:00:00" SS24Min="5" SS24Max="10" RR24="0"/>
-    <NEIGE24H DATE="2027-01-02T00:00:00" SS24Min="5" SS24Max="10" RR24="20"/>
-    <NEIGE24H DATE="2027-01-03T00:00:00" SS24Min="20" SS24Max="25" RR24="20"/>
+    <NEIGE24H DATE="2027-01-02T00:00:00" SS24Min="0" SS24Max="3" RR24="20"/>
+    <NEIGE24H DATE="2027-01-03T00:00:00" SS24Min="20" SS24Max="35" RR24=""/>
+    <NEIGE24H DATE="2027-01-04T00:00:00" SS24Min="18" SS24Max="20" RR24=""/>
     <ImageNeigeFraiche>graphe_neige_fraiche_64.png</ImageNeigeFraiche>
   </NEIGEFRAICHE>
   <METEO ALTITUDEVENT1="1000" ALTITUDEVENT2="2000">
-    <COMMENTAIRE>Il pleut en début de journée juqu'à 1900 m environ, puis, peu  à peu la LNP descend. Le vent est encore tempétueux le matin et baisse d'un cran l'AP. </COMMENTAIRE>
-    <ECHEANCE DATE="2027-01-02T06:00:00" FF1="80" DD1="SO" FF2="100" DD2="SO" ISO0="2300" PLUIENEIGE="1900" TEMPSSENSIBLE="71" MERNUAGES="-1"/>
-    <ECHEANCE DATE="2027-01-02T12:00:00" FF1="70" DD1="O" FF2="80" DD2="SO" ISO0="2100" PLUIENEIGE="1700" TEMPSSENSIBLE="61" MERNUAGES="-1"/>
-    <ECHEANCE DATE="2027-01-02T18:00:00" FF1="45" DD1="NO" FF2="75" DD2="NO" ISO0="1600" PLUIENEIGE="1300" TEMPSSENSIBLE="63" MERNUAGES="-1"/>
-    <ECHEANCE DATE="2027-01-03T00:00:00" FF1="40" DD1="NO" FF2="65" DD2="NO" ISO0="1300" PLUIENEIGE="1000" TEMPSSENSIBLE="63" MERNUAGES="-1"/>
+    <COMMENTAIRE>Chutes de neige faiblissant en matinée, quelques éclaircies puis retour l'après-midi de chutes de neige modérées avec un léger redoux temporaire</COMMENTAIRE>
+    <ECHEANCE DATE="2027-01-03T06:00:00" FF1="35" DD1="N" FF2="70" DD2="NO" ISO0="1300" PLUIENEIGE="1000" TEMPSSENSIBLE="80" MERNUAGES="-1"/>
+    <ECHEANCE DATE="2027-01-03T12:00:00" FF1="20" DD1="NO" FF2="40" DD2="NO" ISO0="1200" PLUIENEIGE="900" TEMPSSENSIBLE="81" MERNUAGES="-1"/>
+    <ECHEANCE DATE="2027-01-03T18:00:00" FF1="20" DD1="SO" FF2="40" DD2="SO" ISO0="1300" PLUIENEIGE="1000" TEMPSSENSIBLE="61" MERNUAGES="-1"/>
+    <ECHEANCE DATE="2027-01-04T00:00:00" FF1="25" DD1="S" FF2="35" DD2="SO" ISO0="1700" PLUIENEIGE="1500" TEMPSSENSIBLE="61" MERNUAGES="-1"/>
     <ImageMeteo>apercu_meteo_64.png</ImageMeteo>
   </METEO>
   <BSH>
     <METEO>
-      <ECHEANCE DATE="2026-12-26T06:00:00" FF1="5" DD1="E" FF2="15" DD2="SO" ISO0="3800" PLUIENEIGE="-1" TEMPSSENSIBLE="1"/>
-      <ECHEANCE DATE="2026-12-26T12:00:00" FF1="5" DD1="N" FF2="10" DD2="S" ISO0="3800" PLUIENEIGE="-1" TEMPSSENSIBLE="1"/>
-      <ECHEANCE DATE="2026-12-26T18:00:00" FF1="10" DD1="N" FF2="35" DD2="NO" ISO0="3800" PLUIENEIGE="-1" TEMPSSENSIBLE="6"/>
-      <ECHEANCE DATE="2026-12-27T00:00:00" FF1="15" DD1="N" FF2="50" DD2="N" ISO0="3500" PLUIENEIGE="-1" TEMPSSENSIBLE="6"/>
       <ECHEANCE DATE="2026-12-27T06:00:00" FF1="20" DD1="Vrb" FF2="60" DD2="N" ISO0="2400" PLUIENEIGE="2100" TEMPSSENSIBLE="51"/>
       <ECHEANCE DATE="2026-12-27T12:00:00" FF1="25" DD1="N" FF2="65" DD2="N" ISO0="1600" PLUIENEIGE="1300" TEMPSSENSIBLE="61"/>
       <ECHEANCE DATE="2026-12-27T18:00:00" FF1="20" DD1="N" FF2="70" DD2="N" ISO0="1800" PLUIENEIGE="1500" TEMPSSENSIBLE="61"/>
@@ -92,13 +86,12 @@ Qualité de la neige : Samedi matin, la neige est tassée et humidifiée jusqu'a
       <ECHEANCE DATE="2027-01-01T12:00:00" FF1="70" DD1="S" FF2="100" DD2="SO" ISO0="1800" PLUIENEIGE="1500" TEMPSSENSIBLE="61"/>
       <ECHEANCE DATE="2027-01-01T18:00:00" FF1="80" DD1="SO" FF2="100" DD2="SO" ISO0="2200" PLUIENEIGE="1800" TEMPSSENSIBLE="58"/>
       <ECHEANCE DATE="2027-01-02T00:00:00" FF1="80" DD1="SO" FF2="100" DD2="SO" ISO0="2300" PLUIENEIGE="1900" TEMPSSENSIBLE="51"/>
+      <ECHEANCE DATE="2027-01-02T06:00:00" FF1="80" DD1="SO" FF2="100" DD2="SO" ISO0="2300" PLUIENEIGE="1900" TEMPSSENSIBLE="71"/>
+      <ECHEANCE DATE="2027-01-02T12:00:00" FF1="50" DD1="O" FF2="75" DD2="SO" ISO0="2100" PLUIENEIGE="1800" TEMPSSENSIBLE="58"/>
+      <ECHEANCE DATE="2027-01-02T18:00:00" FF1="50" DD1="NO" FF2="85" DD2="NO" ISO0="1700" PLUIENEIGE="1400" TEMPSSENSIBLE="63"/>
+      <ECHEANCE DATE="2027-01-03T00:00:00" FF1="40" DD1="NO" FF2="65" DD2="NO" ISO0="1300" PLUIENEIGE="1000" TEMPSSENSIBLE="63"/>
     </METEO>
     <ENNEIGEMENTS>
-      <ENNEIGEMENT DATE="2026-12-26T00:00:00" LimiteSud="1000" LimiteNord="900">
-        <NIVEAU ALTI="1000" N="10" S="5"/>
-        <NIVEAU ALTI="1500" N="50" S="50"/>
-        <NIVEAU ALTI="2000" N="80" S="75"/>
-      </ENNEIGEMENT>
       <ENNEIGEMENT DATE="2026-12-27T00:00:00" LimiteSud="1100" LimiteNord="1000">
         <NIVEAU ALTI="1000" N="5" S="0"/>
         <NIVEAU ALTI="1500" N="45" S="40"/>
@@ -129,23 +122,28 @@ Qualité de la neige : Samedi matin, la neige est tassée et humidifiée jusqu'a
         <NIVEAU ALTI="1500" N="45" S="40"/>
         <NIVEAU ALTI="2000" N="80" S="70"/>
       </ENNEIGEMENT>
+      <ENNEIGEMENT DATE="2027-01-02T00:00:00" LimiteSud="1100" LimiteNord="1100">
+        <NIVEAU ALTI="1000" N="0" S="0"/>
+        <NIVEAU ALTI="1500" N="35" S="30"/>
+        <NIVEAU ALTI="2000" N="85" S="75"/>
+      </ENNEIGEMENT>
     </ENNEIGEMENTS>
     <NEIGEFRAICHE ALTITUDESS="1800">
-      <NEIGE24H DATE="2026-12-27T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-28T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-29T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-30T00:00:00" SS24Min="0" SS24Max="0"/>
       <NEIGE24H DATE="2026-12-31T00:00:00" SS24Min="0" SS24Max="2"/>
       <NEIGE24H DATE="2027-01-01T00:00:00" SS24Min="5" SS24Max="10"/>
+      <NEIGE24H DATE="2027-01-02T00:00:00" SS24Min="0" SS24Max="3"/>
     </NEIGEFRAICHE>
     <RISQUES>
-      <RISQUE DATE="2026-12-26T00:00:00" RISQUEMAXI="2"/>
       <RISQUE DATE="2026-12-27T00:00:00" RISQUEMAXI="2"/>
       <RISQUE DATE="2026-12-28T00:00:00" RISQUEMAXI="1"/>
       <RISQUE DATE="2026-12-29T00:00:00" RISQUEMAXI="1"/>
       <RISQUE DATE="2026-12-30T00:00:00" RISQUEMAXI="1"/>
       <RISQUE DATE="2026-12-31T00:00:00" RISQUEMAXI="1"/>
       <RISQUE DATE="2027-01-01T00:00:00" RISQUEMAXI="2"/>
+      <RISQUE DATE="2027-01-02T00:00:00" RISQUEMAXI="2"/>
     </RISQUES>
     <Image7derniersjours>sept_derniers_jours_64.png</Image7derniersjours>
     <Image7derniersjours_portrait>sept_derniers_jours_portrait_64.png</Image7derniersjours_portrait>

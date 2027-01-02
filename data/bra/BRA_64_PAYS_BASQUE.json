@@ -3,52 +3,64 @@
   "massif": "Pays-Basque",
   "bulletin": {
     "id": 64,
-    "issued_at": "2027-01-01T17:00:00",
-    "valid_until": "2027-01-02T18:00:00",
+    "issued_at": "2027-01-02T16:00:00",
+    "valid_until": "2027-01-03T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
-      "max_level": 2,
-      "comment": "Indice de risque limité.",
-      "spontaneous": "Départs ponctuels en neige humide samedi matin.",
-      "triggered": "Plaques à vent en formation samedi.",
+      "max_level": 3,
+      "comment": "Au-dessus de 1600m indice de risque marqué, plus bas indice limité.",
+      "spontaneous": "en neige fraîche, ponctuels ou linéaires",
+      "triggered": "plaques à l'abri du vent",
       "notice": null,
       "vigilance": null,
       "localization": {
-        "type": "none",
-        "threshold_m": null,
-        "split_axis": null,
-        "split_label": null,
+        "type": "altitude",
+        "threshold_m": 1600,
+        "split_axis": "horizontal",
+        "split_label": "1600m",
         "zones": [
           {
             "id": "zone1",
-            "loc": null,
+            "loc": "<1600",
             "risk": 2,
             "evolution_to": null,
-            "position": null
+            "position": "bottom"
+          },
+          {
+            "id": "zone2",
+            "loc": ">1600",
+            "risk": 3,
+            "evolution_to": null,
+            "position": "top"
           }
         ]
       },
       "pictogram": {
         "template": "mf_mountain_risk_v1",
         "split": {
-          "axis": null,
-          "label": null
+          "axis": "horizontal",
+          "label": "1600m"
         },
         "zones": {
-          "center": {
+          "bottom": {
             "text": "2",
             "risk": 2,
+            "evolution_to": null
+          },
+          "top": {
+            "text": "3",
+            "risk": 3,
             "evolution_to": null
           }
         }
       },
       "j2": {
-        "max_level": 2,
-        "date": "2027-01-03",
-        "label": "Indice de risque limité",
-        "comment": "Quelques cm s'ajoutent, mais sans faire monter le risque à priori.",
+        "max_level": 3,
+        "date": "2027-01-04",
+        "label": "Indice de risque marqué",
+        "comment": "Lent tassement des plaques, retour d'un vent assez fort",
         "trend": "steady"
       }
     },
@@ -71,23 +83,17 @@
       }
     },
     "sat": {
-      "primary": 4,
+      "primary": 1,
       "secondary": 2,
       "labels": {
-        "4": "Neige humide",
+        "1": "Neige fraîche",
         "2": "Neige ventée"
       },
-      "icon_key": "sat-4"
+      "icon_key": "sat-1"
     },
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-29",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 1.0
-        },
         {
           "date": "2026-12-30",
           "min_cm": 0,
@@ -108,131 +114,135 @@
         },
         {
           "date": "2027-01-02",
-          "min_cm": 5,
-          "max_cm": 10,
+          "min_cm": 0,
+          "max_cm": 3,
           "rain_mm": 20.0
         },
         {
           "date": "2027-01-03",
           "min_cm": 20,
-          "max_cm": 25,
-          "rain_mm": 20.0
+          "max_cm": 35
+        },
+        {
+          "date": "2027-01-04",
+          "min_cm": 18,
+          "max_cm": 20
         }
       ],
       "totals": {
-        "last_48h_min_cm": 25,
-        "last_48h_max_cm": 35
+        "last_48h_min_cm": 38,
+        "last_48h_max_cm": 55
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "HUMIDIFICATION ET PLAQUES EN FORMATION SAMEDI",
-      "text": "HUMIDIFICATION ET PLAQUES EN FORMATION SAMEDI\n\nDéclenchements provoqués : \nSamedi, au fil de la journée de fines plaques à vent se forment sous le vent d'ouest, nord-ouest. Ces plaques peuvent se former même loin des crêtes. On les trouve essentiellement dans les pentes nord-est, est et sud. Elles deviennent assez sensibles dans l'après-midi, mais n'engendre que de petites avalanches pouvant déstabiliser un skieur.\n\nDéparts spontanés : \nLa nuit de vendredi à samedi et samedi matin, des départs spontanés se produisent en toutes orientations. Ils sont généralement de petite taille. En effet, les pluies de ce vendredi après-midi jusqu'au samedi matin vont gorger d'eau le manteau neigeux jusqu'à 2000 m. Dans les zones d'accumulation (surtout les pentes Est), une rare avalanche spontanée de plaques peu atteindre une taille 2 (taille moyenne).",
+      "title": "Plaques nombreuses en haut du massif, avec déclenchements spontanés possibles",
+      "text": "Plaques nombreuses en haut du massif, avec déclenchements spontanés possibles\n\nDéclenchements provoqués : \nDes plaques à vent se forment dans la nuit de samedi à dimanche. On les trouve plutôt dans un large secteur est, mais elles sont possibles en toutes orientations à l'abri du vent, jusqu'à bonne distance des crêtes et cols, à cause des chutes de neige assez conséquentes et du transport important par le vent fort. Reposant sur une sous-couche humidifiée et bien tassée, elles peuvent néanmoins être facilement déclenchables, avec une couche fragile dans la neige fraîche. Les avalanches engendrées peuvent atteindre une taille moyenne, en particulier au-dessus de 1600m où la neige a remplacé la pluie plus tôt, donnant des cumuls plus importants.\n\nDéparts spontanés : \nLes plaques à vent décrites ci-dessus peuvent quelquefois être déclenchées spontanément par surcharge de neige par le vent ou par les précipitations, engendrant des avalanches de taille moyenne au-dessus de 1600m, plutôt petite plus bas. Des départs ponctuels sont aussi attendus, plus nombreux mais de petite taille. Départs plus fréquents en versants est, mais possibles dans les autres expositions. Risque en baisse dimanche après-midi avec la fin des chutes de neige et la baisse du vent.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Enneigement : Enneigement correct pour la saison, malgré le tassement des derniers jours. \n\nLimites d'enneigement skiables : Premières traces de neige vers 1000 m, on peut chausser à partir de 1200/1300 m.\n\nQualité de la neige : Samedi matin, la neige est tassée et humidifiée jusqu'au sol par les pluies. Une nouvelle couche de neige fraiche se forme par-dessus au fil de la journée.",
+      "text": "Enneigement : Aspect à nouveau hivernal après la fonte de vendredi et samedi. Enneigement correct pour la saison, débutant dimanche matin vers 1000m, avec une sous-couche tassée dès 1200/1300m.\n\nQualité de la neige : Dimanche, neige fraîche en surface, mais souvent dense, de plus en plus travaillée par le vent à mesure qu'on gagne en altitude. Crêtes et cols souvent en neige dure ou pelés, en particulier en expositions ouest.",
       "icon_key": "snow-quality"
     },
     "weather": {
-      "comment": "Il pleut en début de journée juqu'à 1900 m environ, puis, peu  à peu la LNP descend. Le vent est encore tempétueux le matin et baisse d'un cran l'AP.",
+      "comment": "Chutes de neige faiblissant en matinée, quelques éclaircies puis retour l'après-midi de chutes de neige modérées avec un léger redoux temporaire",
       "wind_altitudes_m": [
         1000,
         2000
       ],
       "periods": [
         {
-          "time": "2027-01-02T06:00:00",
-          "sky": 71,
-          "iso0_m": 2300,
-          "rain_snow_m": 1900,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 80
-            },
-            {
-              "dir": "SO",
-              "kmh": 100
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T12:00:00",
-          "sky": 61,
-          "iso0_m": 2100,
-          "rain_snow_m": 1700,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "O",
-              "kmh": 70
-            },
-            {
-              "dir": "SO",
-              "kmh": 80
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T18:00:00",
-          "sky": 63,
-          "iso0_m": 1600,
-          "rain_snow_m": 1300,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "NO",
-              "kmh": 45
-            },
-            {
-              "dir": "NO",
-              "kmh": 75
-            }
-          ]
-        },
-        {
-          "time": "2027-01-03T00:00:00",
-          "sky": 63,
+          "time": "2027-01-03T06:00:00",
+          "sky": 80,
           "iso0_m": 1300,
           "rain_snow_m": 1000,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "NO",
-              "kmh": 40
+              "dir": "N",
+              "kmh": 35
             },
             {
               "dir": "NO",
-              "kmh": 65
+              "kmh": 70
+            }
+          ]
+        },
+        {
+          "time": "2027-01-03T12:00:00",
+          "sky": 81,
+          "iso0_m": 1200,
+          "rain_snow_m": 900,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NO",
+              "kmh": 20
+            },
+            {
+              "dir": "NO",
+              "kmh": 40
+            }
+          ]
+        },
+        {
+          "time": "2027-01-03T18:00:00",
+          "sky": 61,
+          "iso0_m": 1300,
+          "rain_snow_m": 1000,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "SO",
+              "kmh": 20
+            },
+            {
+              "dir": "SO",
+              "kmh": 40
+            }
+          ]
+        },
+        {
+          "time": "2027-01-04T00:00:00",
+          "sky": 61,
+          "iso0_m": 1700,
+          "rain_snow_m": 1500,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "S",
+              "kmh": 25
+            },
+            {
+              "dir": "SO",
+              "kmh": 35
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "limits_m": {
-        "north": 1000,
-        "south": 1000
+        "north": 1100,
+        "south": 1100
       },
       "levels_cm": [
         {
           "alt_m": 1000,
-          "N": 1,
-          "S": 1
+          "N": 0,
+          "S": 0
         },
         {
           "alt_m": 1500,
-          "N": 45,
-          "S": 40
+          "N": 35,
+          "S": 30
         },
         {
           "alt_m": 2000,
-          "N": 80,
-          "S": 70
+          "N": 85,
+          "S": 75
         }
       ],
       "icon_key": "snowpack",

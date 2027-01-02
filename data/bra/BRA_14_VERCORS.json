@@ -3,16 +3,16 @@
   "massif": "Vercors",
   "bulletin": {
     "id": 14,
-    "issued_at": "2027-01-01T16:00:00",
-    "valid_until": "2027-01-02T18:00:00",
+    "issued_at": "2027-01-02T16:00:00",
+    "valid_until": "2027-01-03T18:00:00",
     "amended": false
   },
   "evalbra": {
     "risk": {
       "max_level": 3,
       "comment": "Indice de risque marqué.",
-      "spontaneous": "Recrudescence d'avalanches de poudreuse de la soirée de vendredi à la mi-journée de samedi.",
-      "triggered": "Nombreuses plaques en formation.",
+      "spontaneous": "De moins en moins fréquents.",
+      "triggered": "Nombreuses plaques de neige plus ou moins soufflée.",
       "notice": null,
       "vigilance": null,
       "localization": {
@@ -46,9 +46,9 @@
       },
       "j2": {
         "max_level": 3,
-        "date": "2027-01-03",
+        "date": "2027-01-04",
         "label": "Indice de risque marqué",
-        "comment": "Dimanche, la stabilisation du manteau n'aura pas encore commencé. Les giboulées de neige et le transport dû au vent de nord-ouest pourrait entraîner encore quelques départs spontanés. Les déclenchements de plaques dans les versants chargés resteront faciles.",
+        "comment": "Lente stabilisation, retardée même à basse altitude, en raison de l'épisode de froid attendu lundi et mardi.",
         "trend": "steady"
       }
     },
@@ -58,7 +58,7 @@
         "NE": true,
         "E": true,
         "SE": true,
-        "S": false,
+        "S": true,
         "SW": false,
         "W": false,
         "NW": true
@@ -82,12 +82,6 @@
     "precip_cumulated": {
       "reference_altitude_m": 1800,
       "fresh_snow_24h": [
-        {
-          "date": "2026-12-29",
-          "min_cm": 0,
-          "max_cm": 0,
-          "rain_mm": 0.0
-        },
         {
           "date": "2026-12-30",
           "min_cm": 0,
@@ -114,25 +108,31 @@
         },
         {
           "date": "2027-01-03",
-          "min_cm": 10,
-          "max_cm": 15,
+          "min_cm": 15,
+          "max_cm": 20,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2027-01-04",
+          "min_cm": 2,
+          "max_cm": 5,
           "rain_mm": 0.0
         }
       ],
       "totals": {
-        "last_48h_min_cm": 30,
-        "last_48h_max_cm": 45
+        "last_48h_min_cm": 17,
+        "last_48h_max_cm": 25
       },
       "icon_key": "snowfall"
     },
     "stability": {
-      "title": "Manteau neigeux de plus en plus instable.",
-      "text": "Manteau neigeux de plus en plus instable.\n\nImportantes chutes de neige en cours (on attend 30/40 cm d'ici samedi soir), accompagnées d'un vent violent de sud-ouest à ouest jusqu'en fin de nuit prochaine.\n\nDéclenchements provoqués : le vent violent déplace la neige meuble précédemment en place ainsi que les chutes actuellement en cours, créant de grosses accumulations. Samedi, toutes les pentes ainsi chargées seront sensibles au passage d'un skieur, avec potentiellement des cassures épaisses. La neige qui tombera samedi sera moins ventée et empêchera parfois de détecter les zones les plus toxiques.\n\nDéparts spontanés :  Avec l'épaississement de la couche de neige fraîche au fil des heures,, les départs spontanés de neige poudreuse vont gagner en fréquence et en volume. C'est en milieu de nuit prochaine que les premières grandes avalanches pourront se produire naturellement. Le risque se maintiendra jusqu'à samedi matin avant de décroître sensiblement vers la mi-journée.",
+      "title": "Neige fraîche ventée mal stabilisée.",
+      "text": "Neige fraîche ventée mal stabilisée.\n\nLa neige récente (40/50 cm) est encore mal stabilisée dans de nombreuses pentes.\n\nDéclenchements provoqués : Le vent violent d'ouest à sud-ouest a formé de grosses accumulations qui peuvent partir facilement au passage d'un skieur. Des plaques plus fines mais tout aussi réactives vont se former dans la nuit sous l'effet du vent de nord-ouest. La rupture d'une de ces plaques pourraient faire céder le manteau plus en profondeur, entraînant alors de gros volumes de neige.\n\nDéparts spontanés :  Activité en très nette baisse dans les prochaines heures, mais un départ volumineux reste encore possible ponctuellement dans une zone raide chargée par le vent.",
       "sections": null,
       "icon_key": "stability"
     },
     "snow_quality": {
-      "text": "Qualification de l'enneigement :  L'enneigement est faible à basse altitude et à peine correct au dessus de 1800 m, mais il va nettement s'améliorer avec les chutes en cours.\nLimites skiables : les chutes de neige vont permettre de chausser les skis vers 1200 m environ.\nQualité de la neige : neige poudreuse dans les combes abritées ou fortement travaillée par le vent dans les zones exposées au vent d'ouest à sud-ouest. Corniches en formation.",
+      "text": "Qualification de l'enneigement :  L'enneigement s'est nettement amélioré grâce aux chutes de neige des dernières 24 heures.\nLimites skiables : on peut chausser les skis vers 1000/1200 m environ, mais sans véritable sous couche en dessous de 1500/1700 m.\nQualité de la neige : neige poudreuse dans les combes abritées ou fortement travaillée par le vent dans les zones exposées au vent de sud-ouest à nord-ouest. Corniches en place.",
       "icon_key": "snow-quality"
     },
     "weather": {
@@ -143,44 +143,27 @@
       ],
       "periods": [
         {
-          "time": "2027-01-02T06:00:00",
-          "sky": 63,
-          "iso0_m": 1600,
-          "rain_snow_m": 1200,
-          "cloud_sea_m": null,
-          "wind": [
-            {
-              "dir": "SO",
-              "kmh": 60
-            },
-            {
-              "dir": "SO",
-              "kmh": 70
-            }
-          ]
-        },
-        {
-          "time": "2027-01-02T12:00:00",
+          "time": "2027-01-03T06:00:00",
           "sky": 61,
-          "iso0_m": 1700,
-          "rain_snow_m": 1400,
+          "iso0_m": 800,
+          "rain_snow_m": 500,
           "cloud_sea_m": null,
           "wind": [
             {
-              "dir": "SO",
-              "kmh": 40
+              "dir": "N",
+              "kmh": 45
             },
             {
-              "dir": "SO",
-              "kmh": 45
+              "dir": "N",
+              "kmh": 50
             }
           ]
         },
         {
-          "time": "2027-01-02T18:00:00",
-          "sky": 80,
-          "iso0_m": 1300,
-          "rain_snow_m": 900,
+          "time": "2027-01-03T12:00:00",
+          "sky": 61,
+          "iso0_m": 600,
+          "rain_snow_m": 300,
           "cloud_sea_m": null,
           "wind": [
             {
@@ -189,50 +172,67 @@
             },
             {
               "dir": "N",
-              "kmh": 45
+              "kmh": 40
             }
           ]
         },
         {
-          "time": "2027-01-03T00:00:00",
-          "sky": 61,
-          "iso0_m": 800,
-          "rain_snow_m": 400,
+          "time": "2027-01-03T18:00:00",
+          "sky": 2,
+          "iso0_m": 700,
+          "rain_snow_m": null,
           "cloud_sea_m": null,
           "wind": [
             {
               "dir": "N",
-              "kmh": 40
+              "kmh": 30
             },
             {
               "dir": "N",
-              "kmh": 45
+              "kmh": 35
+            }
+          ]
+        },
+        {
+          "time": "2027-01-04T00:00:00",
+          "sky": 2,
+          "iso0_m": 700,
+          "rain_snow_m": null,
+          "cloud_sea_m": null,
+          "wind": [
+            {
+              "dir": "NE",
+              "kmh": 15
+            },
+            {
+              "dir": "NE",
+              "kmh": 25
             }
           ]
         }
       ]
     },
     "snowpack": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "limits_m": {
-        "north": 1100,
-        "south": 1100
+        "north": 700,
+        "south": 700
       },
       "levels_cm": [
         {
           "alt_m": 1000,
-          "N": 0,
-          "S": 0
+          "N": 20,
+          "S": 20
         },
         {
           "alt_m": 1500,
-          "N": 50,
-          "S": 10
+          "N": 70,
+          "S": 30
         },
         {
           "alt_m": 2000,
-          "N": 120,
-          "S": 70
+          "N": 150,
+          "S": 100
         }
       ],
       "icon_key": "snowpack",
